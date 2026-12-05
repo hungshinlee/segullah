@@ -422,6 +422,37 @@ kbd {
 }
 .reader .note p { margin: 0 0 0.5rem; }
 .reader .note p:last-child { margin-bottom: 0; }
+/* 譯文裡的表格（例：《上帝的歸家》第 9 章） */
+.reader table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.5rem;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.reader th {
+  font-weight: 700;
+  color: var(--lapis);
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 2px solid var(--line);
+  vertical-align: bottom;
+}
+.reader td {
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.reader th:last-child,
+.reader td:last-child { padding-right: 0; }
+
+/* 目錄：有分「部」的書（例：《上帝的歸家》），每一部一組 */
+.toc-part {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin: 2rem 0 0.5rem;
+}
+h2 + .toc-part { margin-top: 0.5rem; }
 
 /* 上一章／目錄／下一章 */
 .pager {

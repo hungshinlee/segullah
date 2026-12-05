@@ -22,6 +22,9 @@ book-club/elijah/book.pdf               全書 PDF（加密，開啟需要密碼
 book-club/elijah/translation/           譯本（2026-11-19 起）：目錄 index.html、引言 intro.html、每章 chNN.html，全部加密，輸入密碼才看得到內容。
                                         由 Church-Hub 的 books/make_translation_pages.py 從 book.md 產生，不要手改；明文不放進這個 repo
 book-club/elijah/YYYY-MM-DD/            每一次一個資料夾（摘要與討論題頁面）；之後讀別本書，在 book-club/ 下另開一個英文資料夾
+book-club/homecoming/index.html         讀書會：《上帝的歸家》（2026-12-05 加）。目前只有作者、書名、譯本三行，還沒有進度表；
+                                        要放時照 elijah/index.html 的表格加（頁面裡的 HTML 註解有說明）
+book-club/homecoming/translation/       譯本，做法同 elijah/translation/（目錄依「部」分組，每章一頁，加密）。不要手改
 timothy-group/index.html                提摩太小組（首頁「其他」底下，2026-11-15 加）：每一次一列（日期、主題、經文、資料）
 timothy-group/YYYY-MM-DD/               每一次一個資料夾
 scripts/check.py                        發布前檢查
