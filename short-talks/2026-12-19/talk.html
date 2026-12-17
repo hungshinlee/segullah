@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0" />
+  <title>為你降生的救主｜2026 聖誕音樂會短講</title>
+  <style>
+    :root {
+      --bg: #faf7f2;
+      --surface: #ffffff;
+      --surface-soft: #f4eee4;
+      --text: #22201d;
+      --muted: #6b645b;
+      --accent: #9b2c2c;
+      --accent-soft: #fdf2f2;
+      --gold: #9a6b25;
+      --gold-soft: #fbf5e8;
+      --cue-bg: #eef4f7;
+      --cue-text: #2b5468;
+      --border: #e6dfd3;
+      --shadow: 0 2px 10px rgba(34, 32, 29, 0.06);
+      --font-size: 18px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #12151a;
+      --surface: #1b2028;
+      --surface-soft: #232a35;
+      --text: #eceae4;
+      --muted: #a1a7b3;
+      --accent: #e57373;
+      --accent-soft: #2e1d20;
+      --gold: #e6b86a;
+      --gold-soft: #2b2418;
+      --cue-bg: #1e2d38;
+      --cue-text: #8ec5e8;
+      --border: #2c3442;
+      --shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+      font-size: var(--font-size);
+      line-height: 1.85;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    /* Sticky Top Toolbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      padding: 10px 12px;
+    }
+
+    .topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 4px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 600;
+      padding: 8px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--surface);
+      color: var(--accent);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ctrl-btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .ctrl-btn:active {
+      transform: scale(0.96);
+    }
+
+    .timer-box {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timer-display {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--gold);
+      min-width: 52px;
+      text-align: center;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 18px 16px 80px;
+    }
+
+    /* Header Card */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 18px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-badge {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 8px;
+    }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: 1.55em;
+      line-height: 1.3;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .pillar-chip {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .scripture-box {
+      margin-top: 14px;
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 0.96em;
+    }
+
+    .scripture-ref {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.85em;
+      font-weight: 700;
+      color: var(--gold);
+    }
+
+    /* Quick Jump Pills */
+    .jump-nav {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .jump-nav a {
+      flex: 0 0 auto;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+
+    /* Section Cards */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 112px;
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 1.15em;
+      color: var(--accent);
+      line-height: 1.4;
+    }
+
+    .time-pill {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      background: var(--gold-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* Cue Card List */
+    .cue-list {
+      margin: 0;
+      padding-left: 1.25em;
+    }
+
+    .cue-list li {
+      margin-bottom: 10px;
+    }
+
+    .cue-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .cue-sub {
+      margin: 6px 0 0;
+      padding-left: 1.2em;
+      color: var(--text);
+    }
+
+    .cue-sub li {
+      margin-bottom: 5px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.8em;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1px 7px;
+      border-radius: 6px;
+      margin-right: 4px;
+      vertical-align: baseline;
+    }
+
+    /* Script Mode Elements */
+    .script-body p {
+      margin: 0 0 14px;
+    }
+
+    .script-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .stage-cue {
+      display: inline-block;
+      font-size: 0.82em;
+      font-weight: 600;
+      color: var(--cue-text);
+      background: var(--cue-bg);
+      padding: 1px 8px;
+      border-radius: 6px;
+      margin: 0 2px;
+      vertical-align: baseline;
+    }
+
+    .key-line {
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .quote-block {
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin: 14px 0;
+      font-weight: 600;
+    }
+
+    .prayer-block {
+      background: var(--surface-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 14px 0;
+    }
+
+    .prayer-block p {
+      margin: 0 0 10px;
+    }
+
+    .prayer-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .parallel-list {
+      margin: 12px 0 16px;
+      padding-left: 1.25em;
+    }
+
+    .parallel-list li {
+      margin-bottom: 10px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* Print optimization */
+    @media print {
+      .topbar, .jump-nav {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+        color: #111;
+        font-size: 13pt;
+        line-height: 1.6;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      .hero, .section-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+      }
+    }
+    .credit {
+      margin: 24px 0 0;
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Topbar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="mode-tabs" role="tablist">
+        <button class="tab-btn active" id="tab-cue" role="tab" aria-selected="true" onclick="switchMode('cue')">
+          📋 上台提詞卡
+        </button>
+        <button class="tab-btn" id="tab-script" role="tab" aria-selected="false" onclick="switchMode('script')">
+          📖 完整口語稿
+        </button>
+      </div>
+      <div class="controls">
+        <div class="ctrl-group">
+          <button class="ctrl-btn" onclick="changeFont(-2)" aria-label="縮小字體">A-</button>
+          <button class="ctrl-btn" onclick="changeFont(2)" aria-label="放大字體">A+</button>
+          <button class="ctrl-btn" id="theme-btn" onclick="toggleTheme()" aria-label="切換深淺模式">🌙 深色</button>
+        </div>
+        <div class="timer-box">
+          <span class="timer-display" id="timer-display">00:00</span>
+          <button class="ctrl-btn" id="timer-toggle" onclick="toggleTimer()">▶ 計時</button>
+          <button class="ctrl-btn" onclick="resetTimer()" aria-label="重設計時">↺</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="hero-badge">2026/12/19 聖誕音樂會福音短講｜25 分鐘｜無投影片</span>
+      <h1>為你降生的救主</h1>
+      <p class="hero-meta">對象：未信主親友（臺灣聽眾）｜風格：輕鬆幽默敘事＋溫和祝福禱告收尾</p>
+      <div class="pillars">
+        <span class="pillar-chip">一、為你</span>
+        <span class="pillar-chip">二、生了（降生）</span>
+        <span class="pillar-chip">三、救主</span>
+      </div>
+      <div class="scripture-box">
+        「那天使對他們說：『不要懼怕！我報給你們大喜的信息，是關乎萬民的；因今天在大衛的城裏，<strong>為你們生了救主</strong>，就是主基督。』」
+        <span class="scripture-ref">—— 路加福音 2:10–11（和合本）</span>
+      </div>
+    </section>
+
+    <!-- ================= MODE 1: CUE CARD ================= -->
+    <div id="view-cue">
+      <nav class="jump-nav" aria-label="段落快速跳轉">
+        <a href="#cue-0">開場 0:00</a>
+        <a href="#cue-1">一、為你 3:30</a>
+        <a href="#cue-2">二、生了 9:30</a>
+        <a href="#cue-3">三、救主 14:30</a>
+        <a href="#cue-4">收尾禱告 22:00</a>
+      </nav>
+
+      <article class="section-card" id="cue-0">
+        <div class="section-header">
+          <h2 class="section-title">開場破冰：到底在過誰的生日？</h2>
+          <span class="time-pill">0:00–3:30</span>
+        </div>
+        <ul class="cue-list">
+          <li>謝謝樂團 → 歡迎「半推半就」被揪來的新朋友（放心：門沒鎖、不點名、不刷卡）</li>
+          <li>
+            <span class="tag">破冰笑點</span> <strong>聖誕老人三階段</strong>
+            <ol class="cue-sub">
+              <li>小時候：真心相信有聖誕老人</li>
+              <li>長大點：發現塞襪子的是你爸</li>
+              <li>結了婚有小孩：<span class="stage-cue">停頓 1 秒</span> <strong>自己變聖誕老人！</strong>白髮、大肚、<strong>所有的帳單都是你在付！</strong></li>
+            </ol>
+          </li>
+          <li><strong>轉場</strong>：把「基督」拿掉只剩交換禮物、週年慶、耶誕城塞車 → 慢讀<strong>路 2:10–11</strong> → 預告三大關鍵詞：<strong>「為你」、「生了（降生）」、「救主」</strong></li>
+        </ul>
+      </article>
+
+      <article class="section-card" id="cue-1">
+        <div class="section-header">
+          <h2 class="section-title">一、關鍵詞一：「為你」</h2>
+          <span class="time-pill">3:30–9:30</span>
+        </div>
+        <ul class="cue-list">
+          <li><strong>第一時間通知誰？</strong> 不是皇帝、名流、百萬網紅，而是曠野裡<strong>值大夜班的牧羊人</strong>（社會底層，班表沒寫「今晚 11 點遇見神的榮耀」）</li>
+          <li><strong>「關乎萬民」</strong>：不必先變聖人，上帝在你加班、洗碗、哄小孩時主動來找你</li>
+          <li><span class="tag">臺灣共鳴</span> <strong>為什麼我們這麼常求「平安」？</strong>：安太歲、過火、拜文昌、星座運勢 → 拼命求平安，正暴露心裡的「懼怕」與深夜孤單</li>
+          <li>
+            <span class="tag">動人故事</span> <strong>國王與小女孩</strong>
+            <ul class="cue-sub">
+              <li>大君王駕臨小鎮、萬人空巷，小女孩躲在角落啜泣 → <strong>「老師，我看見國王了。可是，國王沒有看見我。」</strong><span class="stage-cue">停頓 2 秒</span></li>
+              <li>回扣「為你」：萬王之王沒只坐在馬車裡揮手，祂停下馬車走進黑夜對你說：<strong>「我看見你了，我是為你來的！」</strong>（寫著你名字的好消息）</li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+
+      <article class="section-card" id="cue-2">
+        <div class="section-header">
+          <h2 class="section-title">二、關鍵詞二：「生了（降生）」</h2>
+          <span class="time-pill">9:30–14:30</span>
+        </div>
+        <ul class="cue-list">
+          <li><strong>出生在哪裡？</strong> 不在皇宮、五星級月子中心，而在又冷又亂的<strong>馬槽</strong></li>
+          <li><span class="tag">金句比喻</span> <strong>「IG 版的人生」vs.「馬槽版的人生」</strong>：外頭報喜不報憂，關起房門其實一團亂 → <strong>上帝不嫌棄你的凌亂，直接走進馬槽</strong></li>
+          <li><span class="tag">金句</span> 「<strong>歷史的轉軸，就掛在伯利恆的一扇門上</strong>」（西元 2026 年的起點）</li>
+          <li><strong>「以馬內利」＝神與我們同在</strong></li>
+          <li><span class="tag">金句對比</span> 所有宗教教人<strong>蓋梯子往上爬</strong>；唯有聖誕節是<strong>神親自走下梯子</strong>，來到你面前找你</li>
+        </ul>
+      </article>
+
+      <article class="section-card" id="cue-3">
+        <div class="section-header">
+          <h2 class="section-title">三、關鍵詞三：「救主」</h2>
+          <span class="time-pill">14:30–22:00</span>
+        </div>
+        <ul class="cue-list">
+          <li>回應 OS：「我沒殺人放火、捷運讓座、捐發票，哪需要救主？」</li>
+          <li>
+            <span class="tag">王牌 1</span> <strong>《你的一生》IMAX 電影院</strong>
+            <ul class="cue-sub">
+              <li>一刀未剪＋即時彈幕中文字幕（禮拜五 5:30 老闆加班、開車遇三寶）＋「該做卻沒做」的片段</li>
+              <li>天使拍肩：「<strong>剛剛只是試映會！10 分鐘後『公開放映』，爸媽、另一半、同事、全場都買票進來看！</strong>」<span class="stage-cue">停頓 3 秒！</span></li>
+            </ul>
+          </li>
+          <li>
+            <span class="tag">王牌 2</span> <strong>銀行透支帳戶</strong>
+            <ul class="cue-sub">
+              <li>你負一千萬、朋友負八百萬、我也紅字 → 透支的人救不了透支的人</li>
+              <li>拼命做好人只是繳「<strong>最低應繳金額</strong>」→ 除非有無限正餘額的那一位說：「<strong>全部算我的！</strong>」</li>
+            </ul>
+          </li>
+          <li>
+            <span class="tag">王牌 3</span> <strong>人類最大的需要排比</strong>
+            <ul class="cue-sub">
+              <li>資訊知識 → 教育家（AI）｜科技醫療 → 科學家｜金錢繁榮 → 經濟學家（報明牌）｜開心消遣 → 娛樂家／網紅</li>
+              <li><strong>最深需要是寬恕、和好、把殘缺電影洗白 → 派「救主」！</strong></li>
+            </ul>
+          </li>
+          <li><strong>GPS 導航「重新規劃路線」</strong>：上帝不是紅筆扣分教官；轉錯彎時溫柔說「<strong>重新規劃路線中</strong>」（副駕另當別論😄）</li>
+          <li>
+            <span class="tag">回馬槍</span> <strong>馬槽到十字架＋呼應開場聖誕老人</strong>
+            <ul class="cue-sub">
+              <li>馬槽是起點，十字架才是目的；耶穌付清人生帳單、復活勝過黑暗</li>
+              <li>聖誕老人要乖小孩、帳單爸爸付；救主不等你完美，<strong>你扛了一輩子的帳單，祂已全額付清！</strong></li>
+            </ul>
+          </li>
+        </ul>
+      </article>
+
+      <article class="section-card" id="cue-4">
+        <div class="section-header">
+          <h2 class="section-title">收尾：拆開禮物與溫和祝福禱告</h2>
+          <span class="time-pill">22:00–25:00</span>
+        </div>
+        <ul class="cue-list">
+          <li><span class="tag">金句</span> 「<strong>人生最重要的兩天：出生的那天，以及明白為什麼出生的那天。</strong>」</li>
+          <li><strong>未拆封的禮物</strong>：名字寫好、帳單付清，別只拍照打卡不拆開</li>
+          <li><strong>牧羊人的行動</strong>：沒留在原地開檢討會稱讚合唱團，而是說「<strong>我們往伯利恆去看看！</strong>」→ 回家跟朋友聊一句，或在心裡說「我願意認識你」</li>
+          <li><strong>1 分鐘溫和祝福禱告</strong>（無壓力閉眼）：感謝神走下梯子降生 → 看見大家的辛苦與懼怕 → 賜下「不要懼怕」的平安與「重新規劃路線」的引導 → 領受寫著自己名字、已付清代價的愛</li>
+          <li>結尾微笑：「祝大家聖誕快樂、新年平安！」</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- ================= MODE 2: FULL SCRIPT ================= -->
+    <div id="view-script" class="hidden script-body">
+      <nav class="jump-nav" aria-label="講稿快速跳轉">
+        <a href="#scr-0">開場 0:00</a>
+        <a href="#scr-1">一、為你 3:30</a>
+        <a href="#scr-2">二、生了 9:30</a>
+        <a href="#scr-3">三、救主 14:30</a>
+        <a href="#scr-4">收尾禱告 22:00</a>
+      </nav>
+
+      <article class="section-card" id="scr-0">
+        <div class="section-header">
+          <h2 class="section-title">開場破冰：到底在過誰的生日？</h2>
+          <span class="time-pill">0:00–3:30</span>
+        </div>
+        <p><span class="stage-cue">微笑走上台，不急著開口，先環顧全場，眼神友善地掃過前中後排</span></p>
+        <p>大家晚安！剛才的音樂是不是非常棒？我們再一次把熱烈的掌聲，送給今天所有的樂手、歌手和幕後團隊，謝謝他們！<span class="stage-cue">帶頭鼓掌，等掌聲落下</span></p>
+
+        <p>非常高興今天晚上能跟大家一起度過這個溫馨的夜晚。不過，我也要先跟在場很多第一次來的新朋友說一聲「辛苦了」。</p>
+
+        <p>我知道，今晚現場有很多人，其實是被你旁邊那位非常熱心的家人、同事、或是好朋友，「半推半就」揪來的，對不對？<span class="stage-cue">語氣輕鬆，微微笑</span> 你出門前心裡可能還在犯嘀咕：「欸，去教會聽音樂會喔？等一下會不會把大門鎖起來啊？會不會強迫我受洗？會不會要我掏出信用卡？」</p>
+
+        <p>放心！門絕對沒鎖，等一下沒有要推銷你買任何東西，更不會突然把燈打開點名。<span class="stage-cue">停頓 1 秒，等笑聲</span> 你今天晚上只需要做一件事——放鬆心情，當作來聽一場很棒的音樂會，順便聽我像老朋友一樣跟你聊聊天。</p>
+
+        <p>講到聖誕節，大家喜不喜歡過聖誕節？<span class="stage-cue">微笑掃視全場，不強迫舉手</span> 在臺灣，十二月一到，大街小巷都是聖誕樹，百貨公司也在推聖誕大餐、交換禮物。不知道在場的男生有沒有同感，我非常喜歡英國一位演講家講過的一句話，他說：每一個男人的一生，都會經歷三個關於聖誕老人的階段。</p>
+
+        <p>第一階段，小時候，你真心相信世界上有聖誕老人；<br />
+        第二階段，長大一點，你不相信有聖誕老人了，因為你發現半夜把禮物塞進襪子裡的，其實是你爸；<br />
+        第三階段，等你結了婚、有了小孩——<span class="stage-cue">停頓 1 秒，帶點無奈的微笑</span> <span class="key-line">你自己變成了聖誕老人！</span> 頭髮慢慢變白、肚子慢慢變大，而且最悲慘的是——<span class="stage-cue">停頓 0.5 秒</span> <span class="key-line">所有的帳單都是你在付！</span> <span class="stage-cue">停頓 2 秒，讓現場大笑</span></p>
+
+        <p>現場的爸爸們，如果你覺得被說中了，不用點頭，免得旁邊的太太瞪你。</p>
+
+        <p><span class="stage-cue">等笑聲自然收斂，語氣轉為溫和而有好奇心</span></p>
+
+        <p>開完這個小玩笑，其實我想邀請大家一起想一個問題。<br />
+        有人開過一個很貼切的玩笑：如果把聖誕節 <em>Christmas</em> 裡的「基督」拿掉，放到臺灣大概只剩下交換禮物、百貨週年慶，還有去耶誕城塞車。<br />
+        把燈飾和派對通通拿掉之後，兩千年前的第一個聖誕夜，到底發生了什麼事？</p>
+
+        <p>今天音樂會的主題叫<span class="key-line">《為你降生的救主》</span>。這句話來自聖經《路加福音》第二章第 10 到 11 節，是第一個聖誕夜裡，天使向人間發布的第一則公告。我慢慢唸一遍給大家聽：<span class="stage-cue">放慢語速，清晰朗讀</span></p>
+
+        <div class="quote-block">
+          「那天使對他們說：『不要懼怕！我報給你們大喜的信息，是關乎萬民的；因今天在大衛的城裏，為你們生了救主，就是主基督。』」
+        </div>
+
+        <p><span class="stage-cue">停頓 2 秒</span></p>
+
+        <p>今天晚上我們沒有投影片，但很好記——我就順著我們的主題和這句經文，帶大家拆解裡頭最核心的三個關鍵詞：<span class="key-line">第一、「為你」；第二、「生了（降生）」；第三、「救主」。</span></p>
+      </article>
+
+      <article class="section-card" id="scr-1">
+        <div class="section-header">
+          <h2 class="section-title">一、關鍵詞一：「為你」</h2>
+          <span class="time-pill">3:30–9:30</span>
+        </div>
+        <p>先看第一個關鍵詞：<span class="key-line">「為你們」——也就是「為你」</span>。</p>
+
+        <p>你知道第一個聖誕夜，這則史上最重大的「突發新聞」，天使第一時間通知的是誰嗎？<br />
+        如果今天是國王的王子出生，一定會先發新聞稿給各大媒體、邀請政商名流和百萬網紅來喝滿月酒，對吧？<br />
+        但上帝完全不按牌理出牌。天使沒有去敲羅馬皇帝的門，也沒有去敲當時最德高望重的宗教領袖的門；天使出現在黑漆漆的曠野裡，第一個告訴了一群<span class="key-line">值大夜班的牧羊人</span>。</p>
+
+        <p>在兩千年前，牧羊人是社會最底層的勞工，整天跟羊待在一起，身上都是羊騷味，甚至連上法庭作證都沒人採信。<br />
+        那天晚上對他們來說，就是一個再普通不過的大夜班。沒有任何一個牧羊人的班表上，會寫著「<span class="key-line">今晚十一點：遇見神的榮耀</span>」。<span class="stage-cue">微笑</span> 他們上一秒還在吹冷風、抓落跑的羊，下一秒整個夜空突然亮起來！</p>
+
+        <p>天使對這群最不起眼、最疲憊的普通人說：「不要懼怕！我報給你們大喜的信息，是<span class="key-line">關乎萬民的</span>——<span class="key-line">為你們</span>生了救主！」</p>
+
+        <p>這兩個字「為你」，有兩層特別溫暖的意思：<br />
+        第一，<span class="key-line">上帝不看頭銜，不看你夠不夠完美</span>。你不需要先變成聖人、不需要先懂聖經才夠格遇見他。他是在你加班、在廚房洗碗、半夜哄小孩、覺得自己很普通的時候，主動來找你。</p>
+
+        <p>第二，<span class="key-line">這句話直接回應了我們心裡最深的「懼怕」</span>。<br />
+        各位朋友，我常常覺得，我們臺灣人可能是全世界最愛講「平安」的民族之一。過年要安太歲、點光明燈；買新車要過火；考試前要拜文昌；沒事滑手機也要看一下星座運勢；連見面打招呼都問「最近平安嗎？」</p>
+
+        <p>我完全尊重每個人的文化習慣，但我常常想：<span class="key-line">我們之所以這麼拼命求平安，是不是恰恰說明了，我們心裡其實有很多說不出口的「懼怕」？</span><br />
+        白天在公司看起來都很鎮定，但夜深人靜的時候，我們怕體檢報告多了一個紅字、怕景氣反轉或 AI 更新讓飯碗不保、怕孩子走偏、怕父母老去、也怕那種手機聯絡人有幾百個，真出事卻不知道半夜兩點該打給誰的孤單。</p>
+
+        <p>我曾經聽過一個很動人的故事。<span class="stage-cue">語氣放柔，放慢語速</span></p>
+
+        <p>有一回，一位威嚴顯赫的大君王駕臨一座小鎮，主持新建醫院的奠基典禮。整個小鎮張燈結綵、萬人空巷，數千名學童穿著整齊的制服列隊在街道兩旁，放聲高歌迎接御駕。華麗的馬車緩緩駛過人群，國王微笑著向兩旁揮手致意，全場頓時爆發出如雷的歡呼。</p>
+
+        <p>隊伍剛過、人潮正要散去時，一位老師卻發現有個小女孩獨自站在角落裡低頭啜泣。老師連忙蹲下身，溫柔地問她：「孩子，你為什麼哭呢？是不是站得太後面，沒有看見國王？」<br />
+        小女孩抽噎著抬起滿是淚痕的臉，小聲地回答：<span class="stage-cue">停頓 0.5 秒，輕柔而有力量</span> <span class="key-line">「老師，我看見國王了。可是，國王沒有看見我。」</span></p>
+
+        <p><span class="stage-cue">停頓 2 秒，讓這句話在全場安靜沉澱</span></p>
+
+        <p>各位朋友，有時候我們活在這麼擁擠、這麼忙碌的世界裡，心裡是不是也住著那個站在角落的小女孩？過聖誕節很熱鬧、滿街都是聖誕樹，甚至我們遠遠聽過很多關於上帝的故事，但心裡總覺得：「這位神那麼偉大，我只是茫茫人海裡一個普通人，祂哪裡看得見我？」</p>
+
+        <p>但第一個聖誕夜，天使宣告的那句「不要懼怕！<span class="key-line">因今天為你生了救主</span>」，就是在回答那個小女孩的眼淚——兩千年前的那位萬王之王，沒有只坐在華麗的馬車裡，遠遠對著人潮揮手致意；<span class="key-line">祂停下馬車、走進黑夜、第一個找上最不起眼的牧羊人，對你說：「我看見你了。而且今天，我是為你來的。」</span><br />
+        歷史上有很多偉人，但沒有哪一位偉人出生時，天使宣告說「他是<span class="key-line">為你</span>生的」。這不是別人的宗教故事，這是一份寫了你名字的好消息。</p>
+      </article>
+
+      <article class="section-card" id="scr-2">
+        <div class="section-header">
+          <h2 class="section-title">二、關鍵詞二：「生了（降生）」</h2>
+          <span class="time-pill">9:30–14:30</span>
+        </div>
+        <p>接著，看第二個關鍵詞：<span class="key-line">「生了」——也就是「降生」</span>。</p>
+
+        <p>你有沒有想過，創造宇宙的上帝如果要來人間，祂大可以選擇降生在金碧輝煌的皇宮裡，躺在五星級月子中心的頂級嬰兒床上。但祂沒有。因為客店沒有空房，耶穌出生在一個借來的角落，一出生就被包著布，放在<span class="key-line">馬槽</span>裡——也就是動物吃草料的食槽。</p>
+
+        <p>你仔細想想這個畫面。如果耶穌生在皇宮裡，像我們這樣的平凡人，連大門口的警衛都過不去；但祂選擇「降生」在一個又冷、又吵、甚至有點臭的馬槽裡。</p>
+
+        <p>為什麼？<span class="key-line">因為上帝不嫌棄我們凌亂、不完美的人生現場。</span></p>
+
+        <p>我們臺灣人很習慣在外面展現「<span class="key-line">IG 版的人生</span>」——打卡要找最美的角度，過年被親戚問起都說「還不錯啦，挺好的」。但只有你自己關起房門的時候才知道，我們每個人心裡，其實都有一個「<span class="key-line">馬槽版的人生</span>」：有點累、有點焦慮、有時候一團亂、有很多不想讓別人看見的脆弱。</p>
+
+        <p>聖誕節的好消息就是：上帝沒有等你把自己整理得漂漂亮亮才來看你；<span class="key-line">祂親自降生，直接走進了你的馬槽。</span></p>
+
+        <p>而且，這個看似悄悄發生在伯利恆小鎮的降生，卻成了整個人類歷史的中心。有句話我很喜歡：<span class="key-line">「歷史的轉軸，就掛在伯利恆的一扇門上。」</span> 連我們今天手機顯示的 2026 年，都是從這個嬰孩的降生開始算起的。</p>
+
+        <p>在聖經《馬太福音》裡，天使給這個降生的嬰孩取了一個很美的名字，叫做「<span class="key-line">以馬內利</span>」，翻成中文就是「<span class="key-line">神與我們同在</span>」。</p>
+
+        <p>各位朋友，這就是基督信仰跟世界上所有宗教最不一樣的地方。<br />
+        <span class="key-line">世界上所有的宗教，某種程度上都在教我們怎麼拼命蓋一座梯子，一步一步往上爬，希望能爬到神那裡去；唯有聖誕節告訴我們：我們爬不上去，於是，神親自走下梯子，降生在馬槽裡，來到你面前找你。</span></p>
+
+        <p>白天你在公司撐住專業，回家在孩子面前撐住堅強，在父母面前報喜不報憂；但「降生」的意思是——從第一個聖誕夜開始，你不用再一個人單打獨鬥了。創造宇宙的上帝懂得你的眼淚、懂得你的疲憊，祂願意坐進你的平凡裡，陪你一起走過去。</p>
+      </article>
+
+      <article class="section-card" id="scr-3">
+        <div class="section-header">
+          <h2 class="section-title">三、關鍵詞三：「救主」</h2>
+          <span class="time-pill">14:30–22:00</span>
+        </div>
+        <p>前面兩個詞，「為你」讓我們感到被愛，「降生」讓我們感到被陪伴。但最後這第三個關鍵詞——<span class="key-line">「救主」</span>，卻是最容易讓大家心裡打上問號的兩個字。</p>
+
+        <p><span class="stage-cue">向前走一小步，語氣變得非常坦誠、貼近人心</span></p>
+
+        <p>老實說，每次聽到「救主」，我們臺灣朋友心裡通常會冒出一個非常誠實的 OS：「等一下，我哪需要什麼『救主』？我這輩子沒殺人、沒放火、也沒搞詐騙集團！我平常搭捷運會讓座、買東西捐發票、對爸媽算孝順，需要救主的應該是新聞上那些壞人吧，我又沒有罪！」</p>
+
+        <p><span class="stage-cue">微笑點頭，表達充分理解</span></p>
+
+        <p>如果你心裡剛才閃過這個念頭，你非常正常！我以前也跟你想得一模一樣，因為在中文裡，一聽到「罪」，腦袋自動就會浮現手銬跟坐牢。</p>
+
+        <p>所以今天我不跟你談法律，我邀請大家跟我玩一個想像遊戲。</p>
+
+        <p>想像有一天人生走到終點，你走進一間超大 IMAX 電影院，裡面空無一人，只有你坐在正中間。燈光暗下來，銀幕亮起——上面開始播放一部紀錄片，片名就叫<span class="key-line">《你的一生》</span>。</p>
+
+        <p>這不是你精挑細選的精彩回顧，而是<span class="key-line">一刀未剪的完整版</span>。裡面重播了你這輩子做過的每一件事、說過的每一句話——包括你心情不好時，對最愛你的家人脫口而出、講完自己也後悔的那句重話；包括你在背後跟著大家一起酸某個同事的閒話。</p>
+
+        <p>更可怕的是，這部電影還附帶「即時彈幕」跟「中文字幕」，把你心裡想過的每一個念頭，全都清清楚楚打在銀幕上！<span class="stage-cue">帶點苦笑</span> 想像一下：禮拜五下午五點半，老闆突然走過來說要加班時，你嘴上笑著說「沒問題」，但銀幕上打出了你心裡真正想的那句話……<span class="stage-cue">等笑聲</span> 或者開車遇到不打方向燈直接切進來的「三寶」時，你腦海裡飄過的那整排字幕……<span class="stage-cue">等笑聲</span></p>
+
+        <p>而且，它還剪進了那些「<span class="key-line">該做，卻沒有做</span>」的片段——那通一直說「忙完再打」卻始終沒打出去的關心電話；那個明明知道自己錯了、卻因為拉不下臉沒說出口的「對不起」。</p>
+
+        <p>各位，老實問自己就好：如果這部一刀未剪版現在要在這面牆上播出來，你敢坐著從頭看到尾嗎？我自己先投降，我大概播到第五分鐘就想找個洞鑽進去了。</p>
+
+        <p><span class="stage-cue">語氣放輕，準備丟出關鍵轉折</span></p>
+
+        <p>就在你嚇出一身冷汗、心想「呼，好險只有我一個人看」的時候——突然有位天使走過來，親切地拍拍你的肩膀，笑著對你說：</p>
+
+        <div class="quote-block">
+          「別緊張！剛剛這場只是試映會。十分鐘之後，還有第二場——公開放映！你的爸媽、另一半、小孩、同事，還有今天晚上坐在現場的每一個人，都會買票進來一起看喔！」
+        </div>
+
+        <p><span class="stage-cue">停頓 3 秒！完全安靜，讓全場先爆出笑聲，再沉澱成會心沉默</span></p>
+
+        <p>你看，根本不需要牧師站在台上指著你說「你有罪」。只要想到那場「公開放映」，我們心裡最誠實的良心就會承認：原來，我沒有自己以為的那麼完美。</p>
+
+        <p>聖經說的「罪」，指的不只是殺人放火，而是一種「跟上帝斷線」的狀態——我們明明知道什麼是良善，卻常常因為自私、驕傲或軟弱偏離了方向，留下一堆自己修補不了的裂痕與虧欠。</p>
+
+        <p>有人會說：「那我以後多做好事、多捐錢，不就可以『功過相抵』了嗎？」<br />
+        這就像你今天去刷存摺，發現銀行帳戶嚴重透支，寫著<span class="key-line">「負一千萬」</span>。你轉頭向旁邊的朋友求救，結果他也打開網銀——負八百萬！再看台上的我，我的帳戶也是紅字。<span class="key-line">一個同樣透支的人，救不了另一個透支的人。</span><br />
+        而就算你從明天起非常乖、一毛不亂花，去問銀行經理就知道：這個月不亂刷卡，不代表上個月刷爆的那一千萬就會自動歸零。很多時候，我們拼命做個好人，只是勉強在繳一張永遠還不完的「<span class="key-line">最低應繳金額</span>」。</p>
+
+        <p>要徹底解決透支的帳戶，只有一種可能：除非有一個人，祂的帳戶裡沒有半點負債，反而擁有無限的正餘額——而且，祂竟然願意親自走進銀行，對行員說：<span class="key-line">「這個人所有的透支，全部算我的。」</span></p>
+
+        <p><span class="stage-cue">語氣轉為穩健、深情，帶出經典排比</span></p>
+
+        <p>這就是為什麼，有一段流傳很廣的話，把「為什麼是救主」講得一針見血：</p>
+
+        <ul class="parallel-list">
+          <li>如果人類最大的需要是<strong>資訊與知識</strong>，上帝會派一位<strong>教育家</strong>（或者給我們更強的 AI）；</li>
+          <li>如果人類最大的需要是<strong>科技與醫療</strong>，上帝會派一位<strong>科學家</strong>；</li>
+          <li>如果人類最大的需要是<strong>金錢與繁榮</strong>，上帝會派一位<strong>經濟學家</strong>（最好還能幫我們報明牌）；</li>
+          <li>如果人類最大的需要是<strong>開心與消遣</strong>，上帝會派一位<strong>娛樂家或超級網紅</strong>；</li>
+          <li><span class="key-line">但人類最深層、也最無能為力的需要，是寬恕、是和好、是把那部殘缺的人生電影徹底洗白——所以，上帝派來了一位「救主」！</span></li>
+        </ul>
+
+        <p><span class="stage-cue">停頓 2 秒</span></p>
+
+        <p>很多人不敢靠近上帝，是把上帝想成站在天上的嚴厲教官，拿著紅筆整天等著記過。<br />
+        其實上帝比較像你車上的 <span class="key-line">GPS 導航</span>。你分心轉錯彎、開進死巷時，導航從來不會破口大罵「你這笨蛋怎麼又開錯！」（除非副駕駛座坐的是你另一半，那我就不敢保證了！）<span class="stage-cue">輕鬆一笑</span> 導航永遠只會溫柔地對你說：<span class="key-line">「重新規劃路線中。」</span></p>
+
+        <p>而耶穌不只是溫柔地陪你重新規劃路線，祂更是從<span class="key-line">馬槽</span>走上了<span class="key-line">十字架</span>。<br />
+        聖誕卡片上的耶穌總是小小的、很可愛，但我們不能把祂永遠留在馬槽裡——<span class="key-line">馬槽只是起點，十字架才是目的。</span><br />
+        耶穌一生沒有任何過犯，祂的帳戶裡沒有半點透支，卻在三十三歲那年走上十字架，替你我付清了那張永遠還不起的人生帳單；三天後祂的復活，證明連死亡和黑暗都不能勝過祂的愛。</p>
+
+        <p>還記得我們一開場聊到的「聖誕老人」嗎？<span class="stage-cue">語氣溫柔，收回開場伏筆</span><br />
+        聖誕老人的規則是「乖小孩才有禮物」，而且到頭來，<span class="key-line">所有的帳單都是爸爸在付</span>。<br />
+        可是今天晚上，這位救主剛好完全相反——他不是等你夠乖、夠完美才愛你；<span class="key-line">你扛了一整年、甚至扛了一輩子的重擔與虧欠，那張我們還不起的人生帳單，兩千年前在伯利恆為你降生的耶穌，已經親自替你全額付清了。</span></p>
+      </article>
+
+      <article class="section-card" id="scr-4">
+        <div class="section-header">
+          <h2 class="section-title">收尾：拆開這份禮物與溫和祝福禱告</h2>
+          <span class="time-pill">22:00–25:00</span>
+        </div>
+        <p><span class="stage-cue">語速放慢，語氣溫暖而真誠</span></p>
+
+        <p>有一句我很喜歡的話說：<span class="key-line">「人生最重要的兩天，一天是你出生的那天；另一天，是你明白自己『為什麼出生』的那天。」</span></p>
+
+        <p>今天晚上，天使宣告的那份大喜的信息——<span class="key-line">「為你、降生的、救主」</span>——就像一份已經包裝好、帳單已經蓋上「付清」、卡片上清清楚楚寫著你名字的聖誕禮物，就放在你面前。<br />
+        一份禮物再珍貴，如果你只是摸摸包裝紙、跟它合照打卡說「今晚音樂會好溫馨喔」，卻從來沒有伸手拆開它，它就永遠只是個裝飾品，不會真正成為你的。</p>
+
+        <p>當年那群值大夜班的牧羊人，聽完天使唱詩之後，沒有留在草地上開檢討會說「剛才那場天使合唱團合聲真不錯、高音很穩，好啦繼續數羊吧！」他們說：<span class="key-line">「我們往伯利恆去，看看所成的事！」</span> 他們真的站起來，跨出了那一步。</p>
+
+        <p>今晚你不需要立刻搞懂聖經裡所有的問題——真的不需要。你只需要給自己一個機會，跨出小小的一步：也許是回家路上跟帶你來的朋友多聊一句，也許是在心裡安靜地對這位上帝說：「如果這份禮物真的是為我預備的，我願意認識你。」</p>
+
+        <p>在結束之前，我想邀請在座的每一位朋友——不管你今天是不是第一次走進教會，完全沒有壓力——請舒舒服服地坐在位子上，如果願意的話，可以輕輕閉上眼睛，讓我用短短一分鐘，為你和你的家人做一個祝福的禱告。</p>
+
+        <p><span class="stage-cue">停頓 2 秒，聲音溫暖穩定</span></p>
+
+        <div class="prayer-block">
+          <p>親愛的天父上帝，謝謝你把這個美好的夜晚賜給我們。謝謝你在兩千年前，不是高高在上地評斷我們，而是親自走下梯子，降生在伯利恆的馬槽裡，成為<strong>為我們降生的救主</strong>。</p>
+          <p>主啊，你看見今天晚上坐在這裡的每一位朋友。你知道他們這一年來有多辛苦，也知道他們心裡藏著哪些說不出口的擔憂、恐懼，或是靠自己修補不了的疲憊與遺憾。求你今晚就把你那句「不要懼怕」輕輕放進他們心裡。願「以馬內利」的平安，保護他們的身體、看顧他們的家庭；如果有人正覺得人生卡在路口、不知道方向，求你溫柔地成為他們的引導，為他們重新規劃一條充滿盼望的新路。</p>
+          <p>願這份兩千年前就寫著他們名字、也已經付清代價的愛，在這個聖誕節，成為他們生命中最真實、最溫暖的禮物。這樣禱告，是奉救主耶穌基督的名，阿們。</p>
+        </div>
+
+        <p><span class="stage-cue">停頓 1 秒，睜開眼睛，溫暖微笑</span></p>
+        <p>謝謝大家今晚這麼專心地聆聽。祝在座每一位朋友和你的家人，聖誕快樂、新年平安！<span class="stage-cue">微笑鞠躬，從容下台</span></p>
+      </article>
+    </div>
+    <p class="credit">經文引自《新標點和合本》（神版）。© 1988, 1989, 1996 聯合聖經公會。</p>
+  </main>
+
+  <script>
+    function switchMode(mode) {
+      const cue = document.getElementById('view-cue');
+      const script = document.getElementById('view-script');
+      const tabCue = document.getElementById('tab-cue');
+      const tabScript = document.getElementById('tab-script');
+
+      if (mode === 'cue') {
+        cue.classList.remove('hidden');
+        script.classList.add('hidden');
+        tabCue.classList.add('active');
+        tabCue.setAttribute('aria-selected', 'true');
+        tabScript.classList.remove('active');
+        tabScript.setAttribute('aria-selected', 'false');
+      } else {
+        script.classList.remove('hidden');
+        cue.classList.add('hidden');
+        tabScript.classList.add('active');
+        tabScript.setAttribute('aria-selected', 'true');
+        tabCue.classList.remove('active');
+        tabCue.setAttribute('aria-selected', 'false');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    let currentFont = 18;
+    function changeFont(delta) {
+      currentFont = Math.min(28, Math.max(14, currentFont + delta));
+      document.documentElement.style.setProperty('--font-size', currentFont + 'px');
+    }
+
+    function toggleTheme() {
+      const root = document.documentElement;
+      const btn = document.getElementById('theme-btn');
+      if (root.getAttribute('data-theme') === 'dark') {
+        root.removeAttribute('data-theme');
+        btn.textContent = '🌙 深色';
+      } else {
+        root.setAttribute('data-theme', 'dark');
+        btn.textContent = '☀️ 淺色';
+      }
+    }
+
+    let timerSeconds = 0;
+    let timerInterval = null;
+    function updateTimerDisplay() {
+      const m = String(Math.floor(timerSeconds / 60)).padStart(2, '0');
+      const s = String(timerSeconds % 60).padStart(2, '0');
+      document.getElementById('timer-display').textContent = m + ':' + s;
+    }
+    function toggleTimer() {
+      const btn = document.getElementById('timer-toggle');
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+        btn.textContent = '▶ 計時';
+      } else {
+        timerInterval = setInterval(() => {
+          timerSeconds++;
+          updateTimerDisplay();
+        }, 1000);
+        btn.textContent = '⏸ 暫停';
+      }
+    }
+    function resetTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      timerSeconds = 0;
+      updateTimerDisplay();
+      document.getElementById('timer-toggle').textContent = '▶ 計時';
+    }
+  </script>
+</body>
+</html>
