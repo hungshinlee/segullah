@@ -1,0 +1,2260 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>不開濾鏡的聖誕禮物｜板新青少主日學 · 國中部</title>
+<meta name="claude:search" content="漫畫風的青少年主日學投影片，主題是馬太福音 6:1–4 的暗中施捨，以聖誕樹上白色信封的故事開場。用方向鍵翻頁，頁面上有可以點的選項、收據、翻面與打勾互動，附講者備註與講者視窗。也可以叫作聖誕節主日學簡報、國中部主日學教材。">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Huninn&family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@600&display=swap">
+<style>
+/* Layout: comic-book pages (1280×720) lying on a ballpoint-blue desk. Wide screens show one page at a time, scaled to fit; phones and portrait tablets stack the pages and scroll. Single printed-paper look by choice. */
+:root{
+  --desk:#1D2A5B; --paper:#FFFDF6; --white:#FFFFFF; --ink:#17171F; --mute:#555463; --rule:#DAD5C7;
+  --blue:#2A4BD7; --red:#E5383B; --hi:#FFE047; --sky:#D3E9FF; --rose:#FFDCD8; --leaf:#2E9E6B;
+  --night:#22305E; --fog:#ECEBF0; --glow:#FFF6CF; --gold:#C9A227; --lineblue:#DCE7F7; --cream:#FFFBEA;
+  --f-head:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",sans-serif;
+  --f-talk:"Huninn","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --f-verse:"Noto Serif TC","Songti TC","PMingLiU","Noto Serif CJK TC",serif;
+  --f-sfx:"Bangers","Noto Sans TC","Impact",sans-serif;
+  --fs-mega:84px; --fs-h:44px; --fs-verse:27px; --fs-lead:29px; --fs-body:22px; --fs-small:18px; --fs-tiny:15px;
+  --bw:4px; --shadow:6px 6px 0 var(--ink);
+  --star:polygon(50% 0%,60.1% 12.3%,75% 6.7%,77.6% 22.4%,93.3% 25%,87.7% 39.9%,100% 50%,87.7% 60.1%,93.3% 75%,77.6% 77.6%,75% 93.3%,60.1% 87.7%,50% 100%,39.9% 87.7%,25% 93.3%,22.4% 77.6%,6.7% 75%,12.3% 60.1%,0% 50%,12.3% 39.9%,6.7% 25%,22.4% 22.4%,25% 6.7%,39.9% 12.3%);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{background-color:var(--desk);background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:32px 32px;color:var(--ink);font-family:var(--f-head);font-weight:500;overflow:hidden;-webkit-font-smoothing:antialiased}
+p,h1,h2,h3,ul,ol,blockquote,figure{margin:0}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+mark{background:linear-gradient(transparent 50%,var(--hi) 50%,var(--hi) 92%,transparent 92%);color:inherit;padding:0 2px}
+
+/* ---------- stage ---------- */
+.viewport{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);bottom:calc(60px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px}
+.deck{position:relative;width:100%;height:100%}
+.slide{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:var(--paper);color:var(--ink);font-size:var(--fs-body);line-height:1.6;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);transform:translate(-50%,-50%) scale(var(--s,.5)) translateX(var(--dx,0px));opacity:0;visibility:hidden;transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s linear .45s}
+.slide.before{--dx:-70px}.slide.after{--dx:70px}
+.slide.on{opacity:1;visibility:visible;transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.slide::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(23,23,31,.08) 1px,transparent 1.4px);background-size:9px 9px;-webkit-mask-image:linear-gradient(135deg,#000 0,transparent 22%,transparent 78%,#000 100%);mask-image:linear-gradient(135deg,#000 0,transparent 22%,transparent 78%,#000 100%)}
+.page{position:absolute;inset:0;padding:32px 46px 40px;display:flex;flex-direction:column;gap:18px}
+.pg{position:absolute;right:20px;bottom:10px;font-family:var(--f-sfx);font-size:19px;letter-spacing:.08em;color:var(--mute)}
+.notes{display:none}
+
+/* ---------- shared comic parts ---------- */
+.hd{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ep{flex:none;font-weight:900;font-size:var(--fs-small);background:var(--ink);color:var(--paper);padding:6px 14px 7px;transform:skewX(-10deg);letter-spacing:.08em}
+.hd h2{font-size:var(--fs-h);font-weight:900;line-height:1.12;text-wrap:balance}
+.hd h2 small{font-family:var(--f-sfx);font-weight:400;font-size:.62em;letter-spacing:.05em;color:var(--blue);margin-left:8px}
+.ref{margin-left:auto;font-weight:700;font-size:var(--fs-tiny);border:2.5px solid var(--ink);border-radius:999px;padding:3px 12px;background:var(--white);transform:rotate(2deg);white-space:nowrap}
+.grow{flex:1;min-height:0}
+.cols{display:grid;grid-template-columns:var(--c,1fr 1fr);gap:22px;min-height:0}
+.stack{display:flex;flex-direction:column;gap:14px;min-width:0;min-height:0}
+.pn{position:relative;border:var(--bw) solid var(--ink);background:var(--white);overflow:hidden;min-width:0;min-height:0}
+.pn .scn{position:absolute;inset:0;width:100%;height:100%;display:block}
+.cap{background:var(--hi);border:3px solid var(--ink);padding:7px 14px;font-weight:700;font-size:var(--fs-small);line-height:1.5;box-shadow:4px 4px 0 var(--ink)}
+.cap.ov{position:absolute;top:16px;left:16px;max-width:64%;z-index:2}
+.cap.ovb{position:absolute;bottom:16px;left:16px;right:16px;z-index:2}
+.cap.big{font-size:var(--fs-body);box-shadow:var(--shadow)}
+.bub{position:relative;background:var(--white);border:3px solid var(--ink);border-radius:24px;padding:10px 18px;font-family:var(--f-talk);font-size:var(--fs-body);line-height:1.45;color:var(--ink)}
+.bub::before,.bub::after{content:"";position:absolute;width:0;height:0;border-style:solid}
+.bub.b-dl::before{left:var(--t,30px);bottom:-22px;border-width:22px 18px 0 0;border-color:var(--ink) transparent transparent transparent}
+.bub.b-dl::after{left:calc(var(--t,30px) + 3px);bottom:-15px;border-width:16px 12px 0 0;border-color:var(--white) transparent transparent transparent}
+.bub.b-dr::before{right:var(--t,30px);bottom:-22px;border-width:22px 0 0 18px;border-color:var(--ink) transparent transparent transparent}
+.bub.b-dr::after{right:calc(var(--t,30px) + 3px);bottom:-15px;border-width:16px 0 0 12px;border-color:var(--white) transparent transparent transparent}
+.bub.b-ul::before{left:var(--t,30px);top:-22px;border-width:0 18px 22px 0;border-color:transparent transparent var(--ink) transparent}
+.bub.b-ul::after{left:calc(var(--t,30px) + 3px);top:-15px;border-width:0 12px 16px 0;border-color:transparent transparent var(--white) transparent}
+.bub.b-l::before{left:-24px;top:var(--t,18px);border-width:0 24px 18px 0;border-color:transparent var(--ink) transparent transparent}
+.bub.b-l::after{left:-17px;top:calc(var(--t,18px) + 3px);border-width:0 18px 13px 0;border-color:transparent var(--white) transparent transparent}
+.bub .who{position:absolute;top:-15px;left:16px;background:var(--ink);color:var(--paper);font-family:var(--f-head);font-weight:700;font-size:13px;line-height:1.5;padding:1px 9px;letter-spacing:.08em}
+.think{position:relative;background:var(--white);border:3px solid var(--ink);border-radius:999px;padding:7px 18px;font-family:var(--f-talk);font-size:var(--fs-small);line-height:1.45;color:var(--ink)}
+.think::before,.think::after{content:"";position:absolute;background:var(--white);border:3px solid var(--ink);border-radius:50%}
+.think::before{width:15px;height:15px;left:24px;bottom:-17px}
+.think::after{width:9px;height:9px;left:14px;bottom:-28px}
+.sfx{font-family:var(--f-sfx);font-weight:900;color:var(--red);-webkit-text-stroke:2.5px var(--ink);paint-order:stroke fill;letter-spacing:.04em;line-height:1;white-space:nowrap}
+.burst{position:relative;display:grid;place-items:center;aspect-ratio:1}
+.burst::before,.burst::after{content:"";position:absolute;clip-path:var(--star)}
+.burst::before{inset:0;background:var(--ink)}
+.burst::after{inset:6px;background:var(--hi)}
+.burst>span{position:relative;z-index:1}
+.chr{display:block;flex:none;width:calc(var(--w,150px) * var(--k,1));max-width:100%}
+.chr svg{display:block;width:100%;height:auto;overflow:visible}
+.nm{font-weight:900;font-size:var(--fs-tiny);background:var(--ink);color:var(--paper);padding:1px 10px;letter-spacing:.08em}
+.ask{position:relative;background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:28px 24px 20px;font-size:var(--fs-lead);font-weight:900;line-height:1.45}
+.ask-tag{position:absolute;top:-17px;left:18px;background:var(--red);color:var(--white);font-size:var(--fs-tiny);font-weight:900;padding:3px 12px;border:3px solid var(--ink);transform:rotate(-3deg);letter-spacing:.12em}
+.vs{font-family:var(--f-verse);font-weight:600;color:var(--blue);font-size:var(--fs-body);line-height:1.6}
+.vs cite{display:block;font-family:var(--f-head);font-style:normal;font-weight:700;font-size:var(--fs-tiny);color:var(--mute);margin-top:4px;letter-spacing:.08em}
+.small{font-size:var(--fs-small);line-height:1.65}
+.hl{background:var(--hi);padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.btn{font-weight:900;font-size:var(--fs-small);border:3px solid var(--ink);background:var(--white);color:var(--ink);padding:10px 20px;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:5px 5px 0 var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.btn.primary{background:var(--red);color:var(--white)}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.pn-h{align-self:flex-start;font-size:var(--fs-small);font-weight:900;background:var(--ink);color:var(--paper);padding:3px 12px;letter-spacing:.1em}
+.foot-line{font-weight:900;font-size:var(--fs-body);text-align:center}
+.word{display:flex;flex-direction:column;border:var(--bw) solid var(--ink);background:var(--white);padding:10px 20px;box-shadow:var(--shadow);align-self:flex-start}
+.gk{font-family:"Noto Serif","Noto Serif TC",Georgia,"Times New Roman",serif;font-size:38px;font-weight:600;line-height:1.25}
+.tr{font-size:var(--fs-small);color:var(--mute);font-weight:700}
+
+/* ---------- 1 cover ---------- */
+.cv-top{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid var(--ink);padding-bottom:8px;font-weight:900;font-size:var(--fs-small);letter-spacing:.14em}
+.cv-issue{font-family:var(--f-sfx);font-weight:400;font-size:26px;letter-spacing:.08em;color:var(--red)}
+.cv-text{justify-content:center;gap:22px}
+.cv-kicker{font-weight:900;color:var(--blue);font-size:var(--fs-lead);letter-spacing:.06em}
+.cv-title{font-size:var(--fs-mega);font-weight:900;line-height:1.14;letter-spacing:.02em;text-shadow:5px 5px 0 var(--hi)}
+.cv-title span{color:var(--blue)}
+.cv-blurb{font-size:var(--fs-body);color:var(--mute);max-width:26em}
+.cv-price{width:176px}
+.cv-price>span{display:flex;flex-direction:column;align-items:center;font-weight:900;font-size:16px;line-height:1.15;transform:rotate(-8deg);text-align:center}
+.cv-price b{font-family:var(--f-sfx);font-weight:400;font-size:52px;color:var(--red);line-height:1}
+.cv-price small{font-size:13px}
+.cv-art{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:30px;padding-top:80px;background:repeating-conic-gradient(from 0deg at 50% 46%,var(--hi) 0deg 9deg,var(--white) 9deg 18deg)}
+.cv-bub{font-size:var(--fs-lead);margin-right:70px}
+
+/* ---------- 2 toc ---------- */
+.toc{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr;gap:20px}
+.toc-i{display:flex;flex-direction:column;gap:6px;text-align:left;border:var(--bw) solid var(--ink);background:var(--white);padding:16px 20px;cursor:pointer;box-shadow:var(--shadow);transition:transform .12s,box-shadow .12s;min-width:0}
+.toc-i:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--ink)}
+.toc-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+.no{font-family:var(--f-sfx);font-size:40px;line-height:1;color:var(--paper);background:var(--ink);width:58px;height:58px;display:grid;place-items:center;border-radius:50%;padding-top:4px}
+.no.zh{font-family:var(--f-head);font-weight:900;font-size:24px;padding-top:0}
+.toc-top svg{width:96px;height:96px}
+.toc-i .tt{font-size:calc(var(--fs-lead) * 1.2);font-weight:900;line-height:1.2}
+.toc-i .ds{font-size:var(--fs-body);color:var(--mute);line-height:1.45}
+.toc-i .tg{margin-top:auto;align-self:flex-start;font-size:var(--fs-tiny);font-weight:900;border:2.5px solid var(--ink);padding:1px 10px;background:var(--hi)}
+.toc-i .tg.v{background:var(--sky)}
+
+/* ---------- 3 bible ---------- */
+.bible{display:flex;flex-direction:column;justify-content:space-between;background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:10px 28px}
+.vrow{display:grid;grid-template-columns:1fr 250px;gap:26px;align-items:center;padding-block:10px;border-bottom:2px dashed var(--rule)}
+.vrow:last-child{border-bottom:0}
+.v{font-family:var(--f-verse);font-weight:600;font-size:var(--fs-verse);line-height:1.7}
+.v sup{font-family:var(--f-sfx);font-weight:400;color:var(--red);font-size:.8em;margin-right:6px;vertical-align:.3em}
+.doodle{font-family:var(--f-talk);color:var(--blue);font-size:21px;line-height:1.35;transform:rotate(-2.5deg)}
+.doodle b{color:var(--red);font-weight:400}
+.doodle span{display:inline-block;margin-left:6px;font-family:var(--f-head);font-weight:700;font-size:13px;border:2px solid var(--blue);padding:0 8px;border-radius:999px;vertical-align:.15em}
+
+/* ---------- 4–6 episode 1 ---------- */
+.fact{border:3px dashed var(--ink);padding:12px 16px;font-size:var(--fs-small);line-height:1.6;background:var(--white)}
+.fact b{display:inline-block;background:var(--ink);color:var(--paper);padding:0 8px;margin-right:8px;font-size:var(--fs-tiny)}
+.strip3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.strip3 .cap.ov{max-width:calc(100% - 32px)}
+.strip3 .sfx{position:absolute;right:14px;bottom:62px;font-size:30px;color:var(--hi);transform:rotate(-6deg);z-index:2}
+.punch{text-align:center;font-weight:900;font-size:var(--fs-lead)}
+.turn{font-size:var(--fs-h);font-weight:900;line-height:1.2;color:var(--red)}
+.ep1c .ovtop{position:absolute;top:16px;left:16px;right:16px;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.ep1c .ovtop .bub{font-size:var(--fs-small)}
+.turn.sm{font-size:calc(var(--fs-h) * .82)}
+
+/* ---------- 7–8 episode 2 ---------- */
+.room{display:flex;flex-direction:column;gap:12px;padding:16px;background-color:var(--rose);background-image:radial-gradient(rgba(229,56,59,.2) 1.5px,transparent 1.9px);background-size:12px 12px}
+.feud{display:grid;grid-template-columns:1fr 52px 1fr;align-items:end;gap:6px}
+.fchar{display:flex;flex-direction:column;align-items:center;gap:8px;min-width:0}
+.fchar .bub{font-size:var(--fs-tiny);align-self:stretch;margin-bottom:12px}
+.bolt{align-self:center;width:52px}
+.me-row{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:auto}
+.q-lead{font-size:var(--fs-lead);font-weight:900}
+.opts{display:flex;flex-direction:column;gap:12px}
+.opt{font-size:var(--fs-small);font-weight:700;text-align:left;line-height:1.45;display:flex;gap:14px;align-items:center;border:3px solid var(--ink);background:var(--white);padding:10px 16px;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:transform .1s,box-shadow .1s,background .15s}
+.opt:hover{background:var(--glow)}
+.opt b{font-family:var(--f-sfx);font-weight:400;font-size:30px;width:44px;height:44px;flex:none;display:grid;place-items:center;border:3px solid var(--ink);border-radius:50%;background:var(--hi);padding-top:3px}
+.opt[aria-pressed="true"]{background:var(--sky);transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+.verdict{border:var(--bw) dashed var(--ink);background:var(--white);display:flex;align-items:center;gap:16px;padding:10px 18px;min-height:150px;flex:1}
+.verdict.on{border-style:solid}
+.verdict .hint{color:var(--mute);font-family:var(--f-talk);font-size:var(--fs-small)}
+.verdict p{font-size:var(--fs-small);line-height:1.55}
+.vtag{display:inline-block;font-weight:900;color:var(--white);background:var(--red);padding:1px 10px;margin-bottom:6px;font-size:var(--fs-tiny);letter-spacing:.06em}
+.verdict.c .vtag{background:var(--leaf)}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:end;gap:10px;flex:1}
+.three .fchar .bub{font-size:var(--fs-tiny)}
+.bigq{font-size:var(--fs-h);font-weight:900;line-height:1.3}
+
+/* ---------- 9–12 episode 3 ---------- */
+.vsgrid{display:grid;grid-template-columns:1fr 80px 1fr;gap:12px;align-items:stretch}
+.vs-mark{align-self:center;font-family:var(--f-sfx);font-size:64px;color:var(--red);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-align:center;transform:rotate(-8deg);line-height:1}
+.cmp{display:flex;flex-direction:column;gap:12px;padding:18px 22px}
+.cmp.gray{background:var(--fog)}
+.cmp.warm{background:var(--glow)}
+.ill{display:block;width:100%;height:auto;max-height:290px}
+.dir{font-weight:900;font-size:var(--fs-lead);line-height:1.2}
+.cmp p{font-size:var(--fs-body);line-height:1.6}
+.evo{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px}
+.evo-i{border:3px solid var(--ink);background:var(--white);padding:10px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:var(--fs-small)}
+.evo-i svg{width:110px;height:auto}
+.evo-i b{font-size:var(--fs-tiny);color:var(--mute)}
+.evo-ar{font-family:var(--f-sfx);font-size:46px;color:var(--red)}
+.bridge{display:flex;flex-direction:column}
+.bridge svg{flex:1;min-height:0;width:100%}
+.bridge .cap{margin:0 14px 14px}
+.ledger{position:relative;border:var(--bw) solid var(--ink);background:var(--white);box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden}
+.lg-head{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--paper);padding:9px 18px;font-weight:900;font-size:var(--fs-body)}
+.lg-head small{font-weight:700;font-size:var(--fs-tiny);opacity:.8}
+.lg-wrap{overflow-x:auto;flex:1;display:flex}
+.ledger table{width:100%;height:100%;border-collapse:collapse;font-size:var(--fs-body)}
+.ledger th{text-align:left;font-size:var(--fs-tiny);color:var(--mute);padding:6px 16px;border-bottom:3px solid var(--ink)}
+.ledger th:last-child{text-align:right}
+.ledger td{padding:9px 16px;border-bottom:1.5px solid var(--rule);line-height:1.4}
+.ledger td.d{font-family:var(--f-sfx);font-size:19px;color:var(--mute);width:84px;letter-spacing:.05em}
+.ledger td.st{font-weight:900;color:var(--red);width:100px;text-align:right;white-space:nowrap}
+.ledger tr.paid td.it{text-decoration:line-through;text-decoration-thickness:2px;color:var(--mute)}
+.ledger tr.paid td.st{color:var(--leaf)}
+.lg-total{display:flex;justify-content:space-between;align-items:center;padding:10px 18px;border-top:4px double var(--ink);font-weight:900;font-size:var(--fs-body)}
+.lg-total b{color:var(--red)}
+.ledger.paid .lg-total b{color:var(--leaf)}
+.stamp{position:absolute;right:40px;top:42%;z-index:3;border:6px double var(--red);color:var(--red);font-weight:900;font-size:40px;line-height:1.1;padding:8px 20px;text-align:center;background:rgba(255,255,255,.7);opacity:0;transform:rotate(-14deg) scale(2.4);transition:opacity .2s,transform .35s cubic-bezier(.3,1.6,.5,1);pointer-events:none;letter-spacing:.1em}
+.stamp small{display:block;font-size:16px;letter-spacing:.2em}
+.ledger.paid .stamp{opacity:.95;transform:rotate(-14deg) scale(1)}
+.koma{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.k{display:flex;flex-direction:column;gap:10px;padding:12px}
+.k .kn{position:absolute;top:8px;right:8px;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;font-weight:900;font-size:18px;z-index:2}
+.k .cap{font-size:var(--fs-tiny);margin-right:42px}
+.k .art{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;position:relative}
+.k .sfx{position:absolute;z-index:2}
+.k .bub,.k .think{font-size:var(--fs-tiny)}
+.k.boom{background:repeating-conic-gradient(from 0deg at 50% 52%,var(--white) 0deg 5deg,var(--fog) 5deg 10deg)}
+.k.tense{background:var(--fog)}
+.k.warm{background:var(--glow)}
+.rec{border:2.5px solid var(--ink);background:var(--white);padding:6px 12px;font-family:var(--f-talk);color:var(--red);font-size:var(--fs-tiny);line-height:1.55;transform:rotate(3deg);box-shadow:3px 3px 0 var(--ink)}
+.rec b{display:block;color:var(--ink);font-family:var(--f-head);font-weight:900}
+.notice{border:2.5px solid var(--ink);background:var(--white);padding:6px 12px;text-align:center;transform:rotate(-4deg);font-weight:900;font-size:var(--fs-tiny);box-shadow:3px 3px 0 var(--ink);line-height:1.4}
+.notice b{display:block;color:var(--red);font-size:19px}
+.k4row{display:flex;align-items:flex-end;gap:6px}
+
+/* ---------- 13–15 episode 4 ---------- */
+.amb{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:18px 24px}
+.amb .row{display:flex;align-items:center;gap:22px}
+.amb .cap{align-self:flex-start}
+.rome{background:var(--fog)}
+.mine{background-color:var(--sky);background-image:radial-gradient(rgba(42,75,215,.16) 1.5px,transparent 1.9px);background-size:12px 12px}
+.facts{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px;font-size:var(--fs-body);line-height:1.5}
+.facts li{display:flex;gap:12px;align-items:baseline}
+.facts li::before{content:"";flex:none;width:10px;height:10px;background:var(--red);transform:rotate(45deg) translateY(-1px)}
+.facts .gkin{font-family:"Noto Serif",Georgia,serif;font-weight:600}
+.cmp .row{display:flex;align-items:flex-end;justify-content:center;gap:10px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.duo>div{border:3px solid var(--ink);padding:10px 16px;font-size:var(--fs-small);background:var(--white);display:flex;gap:14px;align-items:center;line-height:1.45}
+.duo b{font-size:var(--fs-body);font-weight:900;white-space:nowrap}
+.cert{position:relative;background:var(--cream);border:var(--bw) solid var(--ink);padding:10px;box-shadow:var(--shadow)}
+.cert-in{position:relative;height:100%;border:6px double var(--gold);padding:22px 34px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.cert-k{font-size:var(--fs-tiny);letter-spacing:.3em;color:var(--mute);font-weight:700}
+.cert h3{font-family:var(--f-verse);font-size:40px;letter-spacing:.14em;font-weight:600;line-height:1.3}
+.cert-main{font-family:var(--f-verse);font-size:25px;line-height:2}
+.fill{display:inline-block;min-width:6.5em;border-bottom:2.5px solid var(--ink);color:var(--blue);font-family:var(--f-talk);font-size:1.12em;padding:0 .3em;text-align:center;line-height:1.5}
+.duty{font-size:var(--fs-small);line-height:1.65;text-align:left;border-top:2px dashed var(--rule);padding-top:12px;align-self:stretch}
+.cert-ft{display:flex;justify-content:space-between;gap:12px;font-size:var(--fs-tiny);font-weight:700;margin-top:auto;align-self:stretch;flex-wrap:wrap}
+.seal{position:absolute;right:34px;bottom:58px;width:98px;height:98px;border:5px solid var(--red);border-radius:50%;color:var(--red);font-family:var(--f-verse);font-size:28px;font-weight:600;display:grid;place-items:center;transform:rotate(-12deg);opacity:.85;letter-spacing:.1em;line-height:1.1;text-align:center}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-weight:900;font-size:var(--fs-small)}
+.field input{font:inherit;font-size:var(--fs-body);border:3px solid var(--ink);padding:9px 14px;background:var(--white);color:var(--ink);width:100%;box-shadow:4px 4px 0 var(--ink);border-radius:0}
+
+/* ---------- 16–17 episode 5 ---------- */
+.vs.big{font-size:var(--fs-lead);text-align:center;color:var(--ink)}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tri-i{padding:18px 22px;display:flex;flex-direction:column;gap:10px}
+.tri-n{font-family:var(--f-sfx);font-size:52px;line-height:1;color:var(--blue)}
+.tri-i h3{font-size:var(--fs-lead);font-weight:900;line-height:1.25}
+.tri-i p{font-size:var(--fs-body);line-height:1.7}
+.warn{margin-top:auto;align-self:flex-start;background:var(--hi);border:3px solid var(--ink);padding:3px 12px;font-weight:900;font-size:var(--fs-small);transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink)}
+.swap{display:grid;grid-template-columns:210px 1fr 190px;align-items:end;gap:16px;padding:16px 24px 14px;background-color:var(--fog);background-image:linear-gradient(transparent calc(100% - 26px),var(--rule) calc(100% - 26px))}
+.sw-side{display:flex;flex-direction:column;align-items:center;gap:8px}
+.sw-side svg.crs{width:150px;height:auto}
+.papers{display:flex;justify-content:space-around;align-items:center;gap:20px;align-self:center}
+.papers.rev{flex-direction:row-reverse}
+.paper{width:172px;aspect-ratio:3/4;background-color:var(--white);background-image:repeating-linear-gradient(transparent 0 22px,var(--lineblue) 22px 23.5px);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:12px;display:flex;flex-direction:column;align-items:center;gap:6px;position:relative}
+.score{font-family:var(--f-sfx);font-size:60px;line-height:1;color:var(--red);border:4px solid var(--red);border-radius:50%;width:100px;height:100px;display:grid;place-items:center;transform:rotate(-10deg);background:var(--white);padding-top:6px}
+.p100 .score{width:118px;font-size:54px}
+.paper .sub{font-weight:900;font-size:var(--fs-tiny);color:var(--red)}
+.p100 .sub{color:var(--leaf)}
+.paper .sign{margin-top:auto;font-size:var(--fs-tiny);font-weight:700;align-self:flex-start}
+.paper .sign b{font-family:var(--f-talk);font-weight:400;color:var(--blue);font-size:19px}
+.paper .xx{position:absolute;inset:auto 10px 46px auto;font-family:var(--f-sfx);color:var(--red);font-size:22px;transform:rotate(12deg);line-height:1}
+.paper .star{position:absolute;top:-14px;right:-14px;width:44px;height:44px}
+.sw-bottom{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center}
+.sw-text{display:flex;flex-direction:column;gap:22px}
+.sw-text p{font-size:var(--fs-small);line-height:1.6}
+
+/* ---------- 18–20 final ---------- */
+.sub-h{font-size:var(--fs-body);font-weight:700;color:var(--blue);margin-top:-6px}
+.night{display:flex;flex-direction:column;gap:12px;padding:18px;background-color:var(--night);background-image:radial-gradient(#FFFFFF 1.2px,transparent 1.7px),radial-gradient(#FFFFFF .8px,transparent 1.2px);background-size:92px 74px,53px 41px;background-position:0 0,22px 30px}
+.thoughts{display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+.thoughts .think:nth-child(2){margin-left:70px}
+.thoughts .think:nth-child(3){margin-left:140px}
+.desk-row{margin-top:auto;display:flex;flex-direction:column;align-items:center}
+.desk-row svg{width:100%;max-width:440px;height:auto;margin-top:-18%}
+.night .cap{align-self:flex-start}
+.ask.tall{font-size:var(--fs-lead);display:flex;flex-direction:column;gap:18px;justify-content:center}
+.ask.tall p{font-weight:700;font-size:var(--fs-body);color:var(--mute)}
+.pcard{position:relative;border:var(--bw) solid var(--ink);background:var(--white);box-shadow:var(--shadow);display:flex;flex-direction:column}
+.pc-top{display:flex;align-items:center;gap:16px;background:var(--blue);color:var(--white);padding:12px 22px;border-bottom:var(--bw) solid var(--ink)}
+.pc-top .sec{font-family:var(--f-sfx);font-size:34px;line-height:1;background:var(--hi);color:var(--ink);border:3px solid var(--ink);padding:5px 10px 2px;transform:rotate(-4deg)}
+.pc-top b{font-size:var(--fs-lead);font-weight:900}
+.prayer{font-family:var(--f-talk);font-size:27px;line-height:1.8;padding:22px 30px;flex:1}
+.prayer em{font-style:normal;background:linear-gradient(transparent 55%,var(--hi) 55%)}
+.how{list-style:none;padding:0;counter-reset:h;display:flex;flex-direction:column;gap:24px}
+.how li{counter-increment:h;display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;font-size:var(--fs-body);line-height:1.5}
+.how li::before{content:counter(h);font-family:var(--f-sfx);font-size:26px;width:42px;height:42px;border:3px solid var(--ink);border-radius:50%;display:grid;place-items:center;background:var(--hi);padding-top:3px}
+.how b{display:block;font-size:var(--fs-lead);font-weight:900}
+.week{border:3px solid var(--ink);background:var(--white);padding:12px 16px;margin-top:auto}
+.week p{font-weight:900;font-size:var(--fs-small)}
+.week p small{font-weight:700;color:var(--mute);font-size:var(--fs-tiny);margin-left:6px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:10px}
+.day{aspect-ratio:1;border:2.5px solid var(--ink);background:var(--paper);display:grid;place-items:center;font-weight:900;font-size:var(--fs-small);cursor:pointer;position:relative;padding:0}
+.day[aria-pressed="true"]{background:var(--rose)}
+.day[aria-pressed="true"]::after{content:"換";position:absolute;inset:3px;border:3px solid var(--red);border-radius:50%;color:var(--red);display:grid;place-items:center;transform:rotate(-12deg);background:rgba(255,255,255,.75)}
+.sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.sum-i{padding:18px 22px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.sum-i .ic{height:150px;display:flex;align-items:center;justify-content:center}
+.sum-i .ic svg{height:100%;width:auto}
+.sum-i h3{font-size:var(--fs-lead);font-weight:900;line-height:1.3}
+.sum-i p{font-size:var(--fs-small);line-height:1.6}
+.sum-i .kn{position:absolute;top:10px;left:12px;font-family:var(--f-sfx);font-size:34px;color:var(--blue);line-height:1}
+.finale{display:flex;align-items:flex-end;gap:34px}
+.trio{display:flex;align-items:flex-end;flex:none}
+.trio .chr+.chr{margin-left:-16px}
+.bub.big{font-size:var(--fs-lead);font-weight:400;margin-bottom:40px;flex:1}
+.bub.big small{display:block;font-size:var(--fs-small);color:var(--mute);margin-top:4px}
+
+/* ---------- recap ---------- */
+.recap .k .cap{margin-right:0}
+.vq{font-family:var(--f-verse);font-weight:600;font-size:var(--fs-tiny);line-height:1.6;color:var(--blue)}
+.gk-tag{align-self:flex-start;font-family:"Noto Serif",Georgia,"Times New Roman",serif;font-size:var(--fs-tiny);background:var(--white);border:2px solid var(--ink);padding:0 8px;line-height:1.6}
+.k.dots{background-color:var(--rose);background-image:radial-gradient(rgba(229,56,59,.18) 1.5px,transparent 1.9px);background-size:12px 12px}
+.k.skyd{background-color:var(--sky);background-image:radial-gradient(rgba(42,75,215,.15) 1.5px,transparent 1.9px);background-size:12px 12px}
+.push,.egg,.labels{position:relative;max-width:100%}
+.push{width:230px;aspect-ratio:230/190}
+.push .bigheart{position:absolute;left:0;top:4%;width:64%;height:auto}
+.push .chr{position:absolute;right:0;bottom:0;width:56%}
+.push .sfx{position:absolute;left:4%;bottom:2%;font-size:30px;transform:rotate(-8deg)}
+.labels{width:210px;aspect-ratio:1}
+.labels .chr{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:64%}
+.tagnote{position:absolute;font-family:var(--f-talk);font-size:var(--fs-tiny);background:var(--hi);border:2px solid var(--ink);padding:1px 9px;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px;box-shadow:2px 2px 0 var(--ink);white-space:nowrap}
+.tagnote.t1{left:0;top:8%;transform:rotate(-14deg)}
+.tagnote.t2{right:0;top:0;transform:rotate(12deg);background:var(--rose)}
+.tagnote.t3{right:0;top:36%;transform:rotate(-6deg);background:var(--white)}
+.egg{width:180px;aspect-ratio:180/200}
+.egg .chr{position:absolute;left:50%;top:4%;width:72%;transform:translateX(-50%)}
+.egg .shell-b{position:absolute;left:0;bottom:0;width:100%;height:auto}
+.egg .shell-t{position:absolute;right:-8%;top:0;width:36%;height:auto;transform:rotate(26deg)}
+.sign-art{display:flex;flex-direction:column;align-items:center;gap:0}
+.sign-art svg{width:180px;max-width:100%;height:auto}
+
+/* ---------- chapter title pages ---------- */
+.chap-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:26px}
+.chap-art{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:28px;background:repeating-conic-gradient(from 0deg at 50% 46%,var(--ink) 0deg 1.2deg,var(--white) 1.2deg 7deg)}
+.chap-box{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:22px 30px 24px;transform:rotate(-1.5deg)}
+.chap-lbl{font-weight:900;font-size:var(--fs-small);letter-spacing:.2em;background:var(--ink);color:var(--paper);padding:3px 14px;transform:skewX(-10deg)}
+.chap-ep{font-weight:900;font-size:var(--fs-lead);color:var(--red);letter-spacing:.12em;line-height:1.2}
+.chap-t{font-size:74px;font-weight:900;line-height:1.1;text-shadow:5px 5px 0 var(--hi)}
+.chap-sub{font-size:var(--fs-body);font-weight:700;color:var(--blue);white-space:nowrap;line-height:1.5}
+.chap-ico{width:150px;height:150px;background:var(--white);border:var(--bw) solid var(--ink);border-radius:50%;padding:18px;box-shadow:var(--shadow)}
+.chap-side{display:flex;flex-direction:column;justify-content:center;gap:18px;min-width:0}
+.chap-verse{background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:16px 24px}
+.chap-verse .v+.v{margin-top:8px}
+.chap-verse .v.sm{font-size:var(--fs-body);color:var(--mute)}
+.chap-ref{font-weight:900;font-size:var(--fs-tiny);letter-spacing:.12em;color:var(--mute);margin-bottom:4px}
+.keys-box{border:3px dashed var(--ink);background:var(--white);padding:12px 20px}
+.keys-h{font-weight:900;font-size:var(--fs-small);color:var(--mute);letter-spacing:.1em;margin-bottom:6px}
+.keys{list-style:none;padding:0;margin:0;counter-reset:kk;display:flex;flex-direction:column;gap:6px}
+.keys li{counter-increment:kk;display:flex;gap:12px;align-items:baseline;font-size:var(--fs-body);font-weight:700;line-height:1.4}
+.keys li::before{content:counter(kk);font-family:var(--f-sfx);font-weight:400;color:var(--blue);font-size:24px;min-width:20px;flex:none}
+.keys li small{font-size:var(--fs-tiny);color:var(--mute);font-weight:700}
+.keys li.illus{counter-increment:none}
+.keys li.illus::before{content:"比喻";font-family:var(--f-head);font-weight:900;font-size:13px;color:var(--white);background:var(--red);padding:0 6px}
+
+/* ---------- equipment cards ---------- */
+.gear{display:grid;grid-template-columns:1fr 64px 1fr;gap:12px;align-items:stretch}
+.gcard{position:relative;border:var(--bw) solid var(--ink);background:var(--white);box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+.gc-top{display:flex;justify-content:space-between;align-items:center;padding:8px 18px;border-bottom:var(--bw) solid var(--ink);font-weight:900;font-size:var(--fs-small);color:var(--white);letter-spacing:.1em}
+.gcard.a .gc-top{background:var(--blue)}
+.gcard.b .gc-top{background:var(--red)}
+.gc-top .rar{color:var(--hi);letter-spacing:.15em}
+.gc-body{padding:14px 20px 16px;display:flex;flex-direction:column;gap:12px;flex:1}
+.gc-head{display:flex;gap:16px;align-items:center}
+.gc-head svg{width:92px;height:92px;flex:none}
+.gc-name{font-size:var(--fs-h);font-weight:900;line-height:1.1}
+.gc-gk{font-family:"Noto Serif",Georgia,"Times New Roman",serif;font-size:var(--fs-small);color:var(--mute);margin-top:4px}
+.gc-dl{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;margin:0;font-size:var(--fs-small);line-height:1.55;border-top:2px dashed var(--rule);padding-top:12px}
+.gc-dl dt{font-weight:900;background:var(--ink);color:var(--paper);padding:0 8px;font-size:var(--fs-tiny);align-self:start;margin-top:3px;letter-spacing:.08em}
+.gc-dl dd{margin:0}
+.plus{align-self:center;font-family:var(--f-sfx);font-size:66px;color:var(--leaf);-webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-align:center;line-height:1}
+
+/* ---------- 20 mission ---------- */
+.lunch{display:flex;flex-direction:column;gap:8px;padding:12px 16px}
+.lunch.alone{background:var(--fog)}
+.lunch.warm{background:var(--glow)}
+.lrow{flex:1;display:flex;align-items:flex-end;justify-content:space-between;gap:10px;min-height:0}
+.lrow .think,.lrow .bub{align-self:center;font-size:var(--fs-small)}
+.lrow .sfx{font-size:48px;align-self:flex-start}
+.mission{position:relative;border:var(--bw) solid var(--ink);background:var(--cream);box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:0}
+.ms-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 20px;border-bottom:3px dashed var(--ink)}
+.ms-top b{font-size:var(--fs-lead);font-weight:900}
+.ms-top .stampx{border:3px solid var(--red);color:var(--red);font-weight:900;font-size:var(--fs-tiny);padding:1px 10px;transform:rotate(-6deg);letter-spacing:.2em;white-space:nowrap}
+.ms-meta{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;padding:10px 20px 2px;font-size:var(--fs-tiny);line-height:1.5;margin:0}
+.ms-meta dt{font-weight:900;color:var(--mute)}
+.ms-meta dd{margin:0}
+.tasks{list-style:none;padding:6px 20px 10px;margin:0;display:flex;flex-direction:column;gap:9px;flex:1;justify-content:center}
+.task{width:100%;display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:center;text-align:left;border:3px solid var(--ink);background:var(--white);padding:10px 14px;cursor:pointer;box-shadow:4px 4px 0 var(--ink);transition:background .15s;padding-block:7px}
+.task .box{width:40px;height:40px;border:3px solid var(--ink);background:var(--paper);display:grid;place-items:center}
+.task .box svg{width:26px;height:26px;opacity:0;transform:scale(.4);transition:opacity .15s,transform .2s cubic-bezier(.3,1.6,.5,1)}
+.task[aria-pressed="true"]{background:var(--glow)}
+.task[aria-pressed="true"] .box svg{opacity:1;transform:none}
+.task b{display:block;font-size:var(--fs-body);font-weight:900;line-height:1.3}
+.task .t{font-size:var(--fs-tiny);line-height:1.5}
+.ms-foot{padding:8px 20px 10px;font-weight:900;font-size:var(--fs-small);color:var(--blue);border-top:3px dashed var(--ink)}
+
+/* ---------- 21 invitation ---------- */
+.steps3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.st3{border:3px solid var(--ink);background:var(--white);padding:10px 14px;display:flex;flex-direction:column;gap:2px}
+.st3 b{font-size:var(--fs-lead);font-weight:900;color:var(--blue);line-height:1.3}
+.st3 span{font-size:var(--fs-small);line-height:1.5}
+.decide{position:relative;border:var(--bw) solid var(--ink);background:var(--white);box-shadow:var(--shadow);padding:26px 26px 18px}
+.decide p{font-family:var(--f-talk);font-size:23px;line-height:1.8}
+.gentle{font-size:var(--fs-small);line-height:1.6;border:3px dashed var(--ink);padding:10px 16px;background:var(--white)}
+
+/* ---------- bar + notes ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(60px + env(safe-area-inset-bottom,0px));padding:0 max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper)}
+.prog{position:absolute;left:0;right:0;top:0;height:4px;background:rgba(255,253,246,.15)}
+.prog span{display:block;height:100%;background:var(--hi);transition:width .3s}
+.nb{background:transparent;color:var(--paper);border:2px solid rgba(255,253,246,.35);height:38px;min-width:42px;padding:0 12px;cursor:pointer;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.nb:hover:not(:disabled){border-color:var(--hi);color:var(--hi)}
+.nb:disabled{opacity:.3;cursor:default}
+.nb[aria-pressed="true"]{background:var(--hi);color:var(--ink);border-color:var(--hi)}
+.nb svg{width:16px;height:16px}
+a.nb{text-decoration:none}
+.nb kbd{font-family:var(--f-sfx);font-size:14px;opacity:.7}
+.count{font-family:var(--f-sfx);font-size:22px;letter-spacing:.06em;min-width:72px;text-align:center;font-variant-numeric:tabular-nums}
+.count b{font-weight:400;color:var(--hi)}
+.bt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;font-size:15px;opacity:.85;padding-left:6px}
+.notes-panel{position:fixed;left:50%;bottom:calc(74px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(880px,calc(100% - 32px));max-height:34vh;overflow:auto;background:var(--paper);color:var(--ink);border:3px solid var(--ink);box-shadow:var(--shadow);padding:14px 20px;font-size:16px;line-height:1.7;z-index:21}
+.notes-panel b{display:block;font-weight:900;margin-bottom:4px}
+.notes-panel .skip{display:inline-block;background:var(--red);color:var(--white);font-weight:900;font-size:13px;padding:0 8px;margin-right:8px;letter-spacing:.06em}
+.notes-panel p+p{margin-top:6px}
+.notes-panel .ntm{font-weight:700;color:var(--mute)}
+.notes-panel .ntl{padding-left:1.2em}
+.notes-panel .ntp{color:var(--mute)}
+.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid var(--ink);font-size:.72em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.12em;white-space:nowrap;color:var(--ink)}
+.nk-say{background:var(--sky)}.nk-ask{background:var(--rose)}.nk-stop{background:var(--hi)}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:var(--fog)}.nk-warn{background:var(--red);color:var(--white)}
+.notes .skip{display:none}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+.svgt{font-family:var(--f-head);font-weight:900}
+.svgsfx{font-family:var(--f-sfx)}
+
+@media (prefers-reduced-motion:reduce){
+  .slide,.slide.on,.stamp,.btn,.opt,.toc-i,.prog span{transition:none!important}
+}
+
+/* ---------- phones & portrait: stacked pages ---------- */
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  :root{--fs-mega:40px;--fs-h:26px;--fs-verse:18px;--fs-lead:20px;--fs-body:16.5px;--fs-small:16px;--fs-tiny:14.5px;--bw:3px;--shadow:4px 4px 0 var(--ink)}
+  body{overflow-x:hidden;overflow-y:auto}
+  .viewport{position:static;padding-block:16px 32px}
+  .deck{height:auto;display:flex;flex-direction:column;gap:26px;--k:.62}
+  .slide{position:relative;left:auto;top:auto;width:auto;height:auto;transform:none;opacity:1;visibility:visible;transition:none;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+  .page{position:relative;inset:auto;padding:22px 16px 44px;gap:16px}
+  .bar,.notes-panel{display:none!important}
+  .cols,.toc,.strip3,.koma,.tri,.sum3,.duo,.vsgrid,.swap,.sw-bottom{grid-template-columns:1fr}
+  .toc{grid-auto-rows:auto}
+  .ref{margin-left:0}
+  .vrow{grid-template-columns:1fr;gap:2px}
+  .doodle{font-size:15px}
+  .cap.ov,.cap.ovb{position:static;max-width:none;margin:10px 10px 0}
+  .pn .scn{position:static;height:auto}
+  .ep1c .ovtop{position:static;margin:10px}
+  .strip3 .sfx{bottom:auto;top:auto;right:12px;font-size:22px;position:absolute;bottom:12px}
+  .cv-art{padding-top:40px}
+  .cv-bub{margin-right:20px}
+  .cv-price{width:130px}
+  .cv-price b{font-size:38px}
+  .no{width:46px;height:46px;font-size:30px}
+  .toc-top svg{width:56px;height:56px}
+  .vs-mark{font-size:40px}
+  .evo{grid-template-columns:1fr auto 1fr}
+  .evo-i svg{width:76px}
+  .gk{font-size:28px}
+  .ledger td.d,.ledger th:first-child{display:none}
+  .ledger td,.ledger th{padding-inline:10px}
+  .vq{font-size:var(--fs-small)}
+  .stamp{font-size:26px;right:16px}
+  .cert-in{padding:16px 14px}
+  .cert h3{font-size:24px}
+  .cert-main{font-size:17px}
+  .seal{width:64px;height:64px;font-size:18px;right:16px;bottom:16px;border-width:4px}
+  .paper{width:128px}
+  .score{width:76px;height:76px;font-size:44px}
+  .p100 .score{width:88px;font-size:38px}
+  .sw-side svg.crs{width:96px}
+  .swap{background-image:none}
+  .prayer{font-size:18px;padding:16px 18px}
+  .bub.big{margin-bottom:0}
+  .finale{flex-direction:column;align-items:stretch;gap:20px}
+  .trio{justify-content:center}
+  .thoughts .think:nth-child(2){margin-left:30px}
+  .thoughts .think:nth-child(3){margin-left:60px}
+  .tri-n{font-size:38px}
+  .k .art{min-height:220px}
+  .sum-i .ic{height:80px}
+  .feud{grid-template-columns:1fr 36px 1fr}
+  .chap-grid,.gear{grid-template-columns:1fr}
+  .chap-t{font-size:38px}
+  .chap-sub{white-space:normal}
+  .chap-ico{width:96px;height:96px;padding:12px}
+  .chap-art{padding:22px 14px}
+  .plus{font-size:40px}
+  .gc-head svg{width:64px;height:64px}
+  .steps3{grid-template-columns:1fr}
+  .decide p{font-size:17px}
+  .lrow .sfx{font-size:32px}
+  .bolt{width:36px}
+}
+
+/* ---------- 2026-12-20 不開濾鏡的聖誕禮物：這一課新增的樣式 ---------- */
+/* cover */
+.cv-sub{font-weight:900;font-size:var(--fs-lead);color:var(--blue);letter-spacing:.04em;margin-top:-8px}
+.cv-row{display:flex;align-items:flex-end;justify-content:center;gap:4px;width:100%}
+.cv-row .tree{width:178px;height:auto;flex:none;margin-bottom:6px}
+.cv-cam{position:absolute;right:22px;top:110px;width:112px;height:auto;transform:rotate(8deg);z-index:2}
+
+/* opener: two quick questions */
+.qgrid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.qc{display:flex;flex-direction:column;gap:10px;padding:14px 20px 16px}
+.qc .pn-h{margin-bottom:2px}
+.qc-art{flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;gap:14px;position:relative;border-bottom:2px dashed var(--rule);padding-bottom:6px}
+.qc-art .bub,.qc-art .think{align-self:center;font-size:var(--fs-small)}
+.qc-art svg{height:auto;flex:none}
+.qc-q{font-weight:900;font-size:var(--fs-body);line-height:1.5}
+.hands{display:flex;gap:12px;flex-wrap:wrap}
+.hand{font-weight:900;font-size:var(--fs-small);border:3px solid var(--ink);background:var(--hi);padding:2px 12px;box-shadow:3px 3px 0 var(--ink);line-height:1.5}
+.hand.l{background:var(--sky)}.hand.r{background:var(--rose)}
+
+/* story */
+.tease{font-family:var(--f-talk);color:var(--red);font-size:var(--fs-body);line-height:1.5}
+.shop{justify-content:space-between}
+.shop .row{display:flex;align-items:flex-end;justify-content:center;gap:16px}
+.shop .bub{font-size:var(--fs-small);margin-bottom:26px;max-width:290px}
+.shop svg.bags{width:190px;height:auto;flex:none}
+.p3{display:flex;flex-direction:column;gap:10px;padding:12px}
+.p3 .cap{font-size:var(--fs-tiny)}
+.p3 .art{flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;gap:8px;position:relative}
+.p3 .art svg{height:auto;flex:none}
+.p3 .sfx{position:absolute;z-index:2}
+.p3.blue{background-color:var(--sky);background-image:radial-gradient(rgba(42,75,215,.15) 1.5px,transparent 1.9px);background-size:12px 12px}
+.p3.gray{background:var(--fog)}
+.p3.warm{background:var(--glow)}
+.mike-row{display:flex;align-items:flex-end;gap:16px}
+.mike-row .bub{flex:1;margin-bottom:34px;font-size:var(--fs-body)}
+.envs{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:0;padding:0 12px;background:linear-gradient(var(--night) 0,#3B4C8C 100%)}
+.envs .row{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin-top:auto;padding-bottom:86px}
+.envs .tree{width:210px;height:auto;flex:none}
+.envs .cap.ov{max-width:calc(100% - 32px)}
+.later{list-style:none;padding:0;display:flex;flex-direction:column;gap:8px;font-size:var(--fs-small);line-height:1.5}
+.later li{display:flex;gap:12px;align-items:flex-start}
+.later li svg{width:40px;height:27px;flex:none;margin-top:2px}
+
+/* episode 2 */
+.room .wr-row{display:flex;align-items:flex-end;justify-content:center;gap:14px;margin-top:auto}
+.room .wr-row .think{align-self:center;font-size:var(--fs-small)}
+.verdict.good .vtag{background:var(--leaf)}
+.live{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:16px;background:var(--fog)}
+.phone{position:relative;width:300px;max-width:100%;border:10px solid var(--ink);border-radius:28px;background:var(--white);box-shadow:var(--shadow);overflow:hidden}
+.ph-top{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;background:var(--ink);color:var(--paper);font-size:var(--fs-tiny);font-weight:900}
+.ph-live{background:var(--red);color:var(--white);padding:0 8px;font-family:var(--f-sfx);font-weight:400;font-size:18px;letter-spacing:.06em}
+.ph-scr{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:4px;padding:40px 10px 0;min-height:250px;background-color:var(--sky);background-image:radial-gradient(rgba(42,75,215,.15) 1.5px,transparent 1.9px);background-size:12px 12px}
+.ph-banner{position:absolute;top:8px;left:8px;right:8px;background:var(--hi);border:2.5px solid var(--ink);font-weight:900;font-size:var(--fs-tiny);text-align:center;line-height:1.4;padding:2px 6px}
+.ph-hearts{position:absolute;right:8px;bottom:12px;display:flex;flex-direction:column;gap:4px}
+.ph-hearts svg{width:22px;height:20px}
+.prop{position:absolute;left:8px;bottom:10px;background:var(--white);border:2px solid var(--ink);font-family:var(--f-talk);font-size:13px;padding:0 8px;transform:rotate(-6deg);z-index:2}
+.ask.sm{font-size:var(--fs-body);padding:26px 22px 16px;line-height:1.55}
+.ask.sm .q2{display:block;margin-top:10px}
+
+/* scripture + chapter pages */
+.chap-verse .v.md{font-size:var(--fs-body);line-height:1.65}
+.chap-verse .chap-ref+.v.md{margin-top:2px}
+.chap-verse .v.md+.chap-ref{margin-top:10px}
+
+/* episode 3 */
+.banner{display:flex;align-items:center;gap:16px;background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:10px 20px}
+.banner b{flex:none;font-weight:900;font-size:var(--fs-small);background:var(--ink);color:var(--paper);padding:2px 12px;letter-spacing:.1em}
+.banner .v{font-size:var(--fs-body);line-height:1.5}
+.tri-i .ico{height:74px;display:flex;align-items:center}
+.banner.pattern{box-shadow:none;border-style:dashed;border-width:3px;padding:6px 16px}
+.tasks.rules{padding:0;gap:16px;flex:none}
+.rules .task b{font-size:var(--fs-body)}
+.rules .task .t{font-size:var(--fs-small)}
+.tri-i .ico svg{height:100%;width:auto}
+.tri-i .face{font-size:var(--fs-tiny);font-weight:900;color:var(--white);background:var(--blue);align-self:flex-start;padding:0 10px;letter-spacing:.1em}
+.tri-i p{font-size:var(--fs-small);line-height:1.55}
+.chips2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.chip2{border:3px dashed var(--ink);background:var(--white);padding:8px 14px;font-size:var(--fs-small);line-height:1.5}
+.chip2 b{color:var(--blue)}
+.choc{display:block;width:100%;height:auto;max-height:230px}
+.stage{min-height:0}
+.stage .chr{position:absolute;left:39%;bottom:25%;z-index:1}
+.stage .think{position:absolute;left:52%;top:16%;z-index:2;font-size:var(--fs-small)}
+.stage .sfx{position:absolute;z-index:2}
+.wpair{display:flex;flex-direction:column;gap:14px}
+.wpair .word{flex-direction:row;align-items:baseline;gap:14px;flex-wrap:wrap;align-self:stretch;padding:8px 18px}
+.wpair .gk{font-size:32px}
+.wpair .word p{flex-basis:100%;font-size:var(--fs-small);line-height:1.5}
+.post{display:flex;flex-direction:column;border:var(--bw) solid var(--ink);background:var(--white);box-shadow:var(--shadow);overflow:hidden;min-height:0}
+.post-h{display:flex;align-items:center;gap:10px;padding:6px 14px;border-bottom:2px solid var(--rule);font-weight:900;font-size:var(--fs-small)}
+.post-h .av{width:34px;height:34px;border-radius:50%;border:2.5px solid var(--ink);background:var(--hi);flex:none}
+.post-img{position:relative;flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;gap:6px;background-color:var(--sky);background-image:radial-gradient(rgba(42,75,215,.15) 1.5px,transparent 1.9px);background-size:12px 12px;overflow:hidden;padding-top:10px}
+.post-img svg{height:auto;flex:none}
+.post-t{padding:6px 14px 0;font-size:var(--fs-small);font-weight:700;line-height:1.45}
+.post-f{display:flex;align-items:center;gap:12px;padding:6px 14px 10px;font-weight:900;font-size:var(--fs-small)}
+.post-f svg{width:30px;height:28px}
+.likes{font-family:var(--f-sfx);font-weight:400;font-size:32px;color:var(--red);min-width:3ch;line-height:1;font-variant-numeric:tabular-nums}
+.rcpt{position:relative;background-color:var(--white);background-image:repeating-linear-gradient(transparent 0 30px,var(--lineblue) 30px 31.5px);border:3px solid var(--ink);padding:10px 22px 12px;box-shadow:var(--shadow);font-size:var(--fs-small);line-height:1.9;overflow:hidden}
+.rcpt h3{font-size:var(--fs-body);font-weight:900;letter-spacing:.3em;border-bottom:3px double var(--ink);margin-bottom:4px}
+.rcpt dl{display:grid;grid-template-columns:auto 1fr;gap:0 14px;margin:0}
+.rcpt dt{font-weight:900;color:var(--mute)}
+.rcpt dd{margin:0;font-weight:900}
+.rcpt dd.bal{color:var(--red)}
+.rstamp{position:absolute;right:20px;top:34px;z-index:3;border:6px double var(--red);color:var(--red);font-weight:900;font-size:30px;line-height:1.15;padding:6px 14px;text-align:center;background:rgba(255,255,255,.8);opacity:0;transform:rotate(-12deg) scale(2.2);transition:opacity .2s,transform .35s cubic-bezier(.3,1.6,.5,1);pointer-events:none;letter-spacing:.1em}
+.rstamp small{display:block;font-size:14px;letter-spacing:.16em}
+.rcpt.paid .rstamp{opacity:.95;transform:rotate(-12deg) scale(1)}
+
+/* flip boxes: 點一下翻面 */
+.flipbox .on-only{display:none}
+.flipbox.on .off-only{display:none}
+.flipbox.on .on-only{display:block}
+.flipbox.on span.on-only{display:inline}
+.flipbox .show-on{opacity:0;transition:opacity .45s,transform .45s cubic-bezier(.3,1.6,.5,1)}
+.flipbox.on .show-on{opacity:1}
+.flipbox .hide-on{transition:opacity .3s}
+.flipbox.on .hide-on{opacity:0}
+.pop{transform:scale(.3);transform-box:fill-box;transform-origin:center}
+.flipbox.on .pop{transform:none}
+
+/* episode 4 */
+.lrhand{display:flex;flex-direction:column;gap:10px;padding:14px 16px;background:var(--glow)}
+.lrhand svg.hands-art{flex:1;min-height:0;width:100%;height:auto}
+.lrhand .btns{justify-content:center}
+.spot{display:block;width:100%;height:auto;max-height:200px}
+.cmp .vs.sm{font-size:var(--fs-small);line-height:1.6}
+.cmp .vs.sm cite{margin-top:0}
+.feed{display:flex;flex-direction:column;gap:12px;padding:14px;background:var(--fog)}
+.mini{display:grid;grid-template-columns:44px 1fr;gap:4px 12px;align-items:center;border:3px solid var(--ink);background:var(--white);padding:8px 12px;box-shadow:4px 4px 0 var(--ink)}
+.mini .av{width:44px;height:44px;border-radius:50%;border:2.5px solid var(--ink);grid-row:span 2}
+.mini b{font-size:var(--fs-tiny);color:var(--mute)}
+.mini p{font-size:var(--fs-small);line-height:1.45;font-weight:700}
+.mini .lk{grid-column:2;font-size:var(--fs-tiny);font-weight:900;color:var(--red)}
+.check-h{font-weight:900;font-size:var(--fs-small);background:var(--ink);color:var(--paper);align-self:flex-start;padding:2px 12px;letter-spacing:.1em}
+.tasks.tight{padding:0;gap:8px;flex:none}
+.tasks.tight .task{padding-block:6px}
+.tasks.tight .task b{font-size:var(--fs-small);line-height:1.45}
+
+/* episode 5 */
+.secret{display:flex;flex-direction:column;gap:10px;padding:16px;position:relative;background-color:var(--night);background-image:radial-gradient(#FFFFFF 1.2px,transparent 1.7px),radial-gradient(#FFFFFF .8px,transparent 1.2px);background-size:92px 74px,53px 41px;background-position:0 0,22px 30px;overflow:hidden}
+.secret .beam{position:absolute;left:30%;top:0;width:42%;height:100%;background:linear-gradient(rgba(255,246,207,.55),rgba(255,246,207,.08));clip-path:polygon(38% 0,62% 0,100% 100%,0 100%);pointer-events:none}
+.secret .row{position:relative;display:flex;align-items:flex-end;justify-content:center;gap:10px;margin-top:auto}
+.secret .row svg.desk{width:190px;height:auto;flex:none}
+.secret .think{position:relative;align-self:flex-start;font-size:var(--fs-small)}
+.secret .cap{position:relative;align-self:flex-start}
+.radar{display:flex;align-items:center;gap:14px;text-align:left;border:3px solid var(--ink);background:var(--white);padding:8px 14px;cursor:pointer;box-shadow:4px 4px 0 var(--ink);font-weight:900;font-size:var(--fs-small);line-height:1.4;transition:background .15s}
+.radar svg{width:54px;height:54px;flex:none;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.flipbox.on .radar{background:var(--glow)}
+.flipbox.on .radar svg{transform:rotate(-70deg)}
+.radar small{display:block;font-weight:700;color:var(--mute);font-size:var(--fs-tiny)}
+.ending{display:flex;flex-direction:column;padding:14px 16px 12px;background:linear-gradient(var(--night) 0,#3B4C8C 100%);position:relative}
+.ending svg.scene{flex:1;min-height:0;width:100%;height:auto}
+.ending .btns{justify-content:center}
+.ending .btn{background:var(--hi)}
+.reveal{border:var(--bw) solid var(--ink);background:var(--white);box-shadow:var(--shadow);padding:14px 20px;font-size:var(--fs-body);line-height:1.6}
+.reveal b{color:var(--red)}
+.manger{display:flex;flex-direction:column;background-color:var(--night);background-image:radial-gradient(#FFFFFF 1.2px,transparent 1.7px),radial-gradient(#FFFFFF .8px,transparent 1.2px);background-size:92px 74px,53px 41px;background-position:0 0,22px 30px}
+.manger svg{flex:1;min-height:0;width:100%;height:auto}
+.manger .cap{margin:0 14px 14px}
+.nots{list-style:none;padding:0;display:flex;flex-direction:column;gap:10px;font-size:var(--fs-body);line-height:1.5}
+.nots li{display:flex;gap:12px;align-items:baseline}
+.nots li::before{content:"✕";flex:none;color:var(--red);font-weight:900}
+.nots li.yes::before{content:"✓";color:var(--leaf)}
+
+/* final */
+.wcard{position:relative;border:3px solid var(--ink);background:var(--cream);box-shadow:var(--shadow);padding:12px 20px 14px;display:flex;flex-direction:column;gap:6px}
+.wcard .wl{font-size:var(--fs-tiny);font-weight:900;color:var(--mute);letter-spacing:.08em}
+.wcard .wv{font-family:var(--f-talk);color:var(--blue);font-size:var(--fs-body);border-bottom:2px dashed var(--rule);line-height:1.6}
+.wcard .wno{position:absolute;right:14px;top:10px;font-size:var(--fs-tiny);font-weight:900;color:var(--red);border:2.5px solid var(--red);padding:0 8px;transform:rotate(6deg)}
+.how.tight{gap:12px}
+.how.tight li{font-size:var(--fs-small)}
+.how.tight b{font-size:var(--fs-body)}
+.lvls{display:flex;flex-direction:column;gap:16px}
+.lvl{display:grid;grid-template-columns:78px 1fr;gap:16px;align-items:center;text-align:left;border:var(--bw) solid var(--ink);background:var(--white);padding:12px 18px;cursor:pointer;box-shadow:var(--shadow);transition:transform .1s,box-shadow .1s,background .15s;width:100%}
+.lvl:hover{background:var(--glow)}
+.lvl[aria-pressed="true"]{background:var(--sky);transform:translate(3px,3px);box-shadow:3px 3px 0 var(--ink)}
+.lvl .ico svg{width:78px;height:78px;display:block}
+.lvl .lv{display:inline-block;font-size:var(--fs-tiny);font-weight:900;color:var(--white);background:var(--red);padding:0 10px;letter-spacing:.1em;margin-bottom:4px}
+.lvl.b .lv{background:var(--blue)}
+.lvl b{display:block;font-size:var(--fs-lead);font-weight:900;line-height:1.3}
+.lvl .t{display:block;font-size:var(--fs-small);line-height:1.55;margin-top:2px}
+.lvl .pick{display:none;margin-left:10px;font-size:var(--fs-tiny);color:var(--leaf);border:2.5px solid var(--leaf);padding:0 8px;vertical-align:.2em}
+.lvl[aria-pressed="true"] .pick{display:inline-block}
+.secretline{font-family:var(--f-talk);font-size:var(--fs-lead);line-height:1.6;background:var(--white);border:var(--bw) solid var(--ink);box-shadow:var(--shadow);padding:16px 24px}
+.secretline em{font-style:normal;background:linear-gradient(transparent 55%,var(--hi) 55%)}
+.treebig{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;padding:14px;background:linear-gradient(var(--night) 0,#3B4C8C 100%)}
+.treebig svg{flex:1;min-height:0;width:100%;height:auto}
+.treebig .cap{align-self:stretch}
+
+@media (prefers-reduced-motion:reduce){
+  .rstamp,.flipbox .show-on,.flipbox .hide-on,.pop,.radar,.radar svg,.lvl{transition:none!important}
+}
+
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .qgrid,.chips2{grid-template-columns:1fr}
+  .cv-row .tree{width:110px}
+  .cv-cam{width:70px;top:70px;right:10px}
+  .qc-art{min-height:170px;flex-wrap:wrap}
+  .qc-art .think{margin-bottom:0!important}
+  .shop .row{flex-wrap:wrap}
+  .shop svg.bags{width:110px}
+  .p3 .art{min-height:180px}
+  .mike-row{flex-direction:column;align-items:stretch;gap:10px}
+  .mike-row .bub{margin-bottom:0}
+  .envs .row{padding-bottom:20px;padding-top:70px}
+  .envs .tree{width:130px}
+  .envs .cap.ovb{position:static;margin:0 0 12px}
+  .phone{width:250px}
+  .stage{min-height:0}
+  .stage .think{left:auto;right:10px;top:10px;font-size:var(--fs-tiny)}
+  .wpair .gk{font-size:26px}
+  .post-img{min-height:180px}
+  .post-f{flex-wrap:wrap}
+  .lrhand svg.hands-art{max-height:240px}
+  .secret .row svg.desk{width:120px}
+  .ending svg.scene{max-height:300px}
+  .manger svg{max-height:260px}
+  .lvl{grid-template-columns:54px 1fr}
+  .lvl .ico svg{width:54px;height:54px}
+  .secretline{font-size:var(--fs-body)}
+  .treebig svg{max-height:260px}
+  .banner{flex-direction:column;align-items:flex-start;gap:6px}
+}
+.credit{margin:10px 0 0;text-align:right;font-size:var(--fs-tiny);color:var(--mute)}
+</style>
+</head>
+<body>
+<!-- shared drawings -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gDusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3E2A6E"/><stop offset=".55" stop-color="#D9577A"/><stop offset="1" stop-color="#FFA45C"/></linearGradient>
+    <linearGradient id="gDawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFEFB8"/><stop offset="1" stop-color="#FFB36B"/></linearGradient>
+    <symbol id="fig" viewBox="0 0 40 100"><circle cx="20" cy="12" r="9"/><path d="M9 26 Q20 20 31 26 L34 58 L28 58 L27 98 L21 98 L20 64 L19 98 L13 98 L12 58 L6 58 Z"/></symbol>
+    <symbol id="treeh" viewBox="0 0 120 230"><path d="M18 230 L24 100 L28 100 L24 230Z M46 230 L48 100 L52 100 L51 230Z M72 230 L70 100 L74 100 L77 230Z M100 230 L94 100 L98 100 L104 230Z M58 230 L62 102 L65 102 L62 230Z"/><rect x="8" y="94" width="104" height="8"/><rect x="14" y="58" width="92" height="38"/><path d="M2 62 L60 16 L118 62Z"/></symbol>
+    <symbol id="palm" viewBox="0 0 100 200"><path d="M47 200 Q42 120 55 60 L60 61 Q50 120 54 200Z"/><path d="M58 60 Q30 40 4 60 Q32 50 58 66Z M58 60 Q86 36 99 62 Q80 50 58 66Z M58 62 Q40 20 18 16 Q44 30 55 64Z M58 62 Q74 16 94 20 Q72 32 61 64Z"/></symbol>
+    <symbol id="spear" viewBox="0 0 10 120"><path d="M5 0 L9.5 16 L6 16 L6 120 L4 120 L4 16 L0.5 16Z"/></symbol>
+    <symbol id="baby" viewBox="0 0 60 40"><ellipse cx="30" cy="22" rx="27" ry="15" fill="#FFF1C9" stroke="#C98A1E" stroke-width="2.5"/><path d="M10 25 Q30 35 52 22" fill="none" stroke="#C98A1E" stroke-width="2"/><circle cx="16" cy="18" r="10" fill="#FFDDBF" stroke="#C98A1E" stroke-width="2"/><path d="M11 18 q2 2.4 4 0 M17 18 q2 2.4 4 0" stroke="#7A4A12" stroke-width="1.6" fill="none" stroke-linecap="round"/><ellipse cx="12" cy="22" rx="2.4" ry="1.4" fill="#FF9AA2"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 22"><path d="M12 21C4 14 0 10 0 6 0 2 3 0 6 0c3 0 5 2 6 4 1-2 3-4 6-4 3 0 6 2 6 6 0 4-4 8-12 15z"/></symbol>
+    <symbol id="crossS" viewBox="0 0 60 160"><path d="M24 0H36V40H60V52H36V160H24V52H0V40H24Z"/></symbol>
+    <symbol id="kid" viewBox="0 0 40 66"><path d="M11 33 L5 45 M29 33 L35 45" stroke="#17171F" stroke-width="3" stroke-linecap="round"/><path d="M11 31 Q20 25 29 31 L30 48 L10 48 Z" fill="#2A4BD7" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 48 L13 63 M26 48 L27 63" stroke="#17171F" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="15" r="11" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5"/><path d="M9 14 Q10 3 20 3 Q31 3 31 14 L27 9 L23 12 L19 8 L15 12 Z" fill="#22202A"/><circle cx="16" cy="16.5" r="1.7" fill="#17171F"/><circle cx="24" cy="16.5" r="1.7" fill="#17171F"/><path d="M17 21 Q20 23.5 23 21" fill="none" stroke="#17171F" stroke-width="1.6" stroke-linecap="round"/></symbol>
+    <symbol id="icoBaby" viewBox="0 0 80 80"><circle cx="40" cy="42" r="32" fill="#FFE047" opacity=".55"/><use href="#baby" x="8" y="22" width="64" height="42"/></symbol>
+    <symbol id="icoFeud" viewBox="0 0 80 80"><circle cx="17" cy="48" r="14" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5"/><path d="M3 46 Q5 32 17 32 Q29 32 31 46 Q23 40 17 40 Q11 40 3 46Z" fill="#22202A"/><path d="M9 47 L15 50 M25 47 L19 50" stroke="#17171F" stroke-width="2" stroke-linecap="round"/><path d="M12 57 Q17 53 22 57" fill="none" stroke="#17171F" stroke-width="2" stroke-linecap="round"/><circle cx="63" cy="48" r="14" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5"/><path d="M49 46 Q51 32 63 32 Q75 32 77 46 Q69 40 63 40 Q57 40 49 46Z" fill="#22202A"/><path d="M55 47 L61 50 M71 47 L65 50" stroke="#17171F" stroke-width="2" stroke-linecap="round"/><path d="M58 57 Q63 53 68 57" fill="none" stroke="#17171F" stroke-width="2" stroke-linecap="round"/><path d="M45 10 L35 36 H45 L36 66" fill="none" stroke="#E5383B" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="icoBridge" viewBox="0 0 80 80"><circle cx="14" cy="22" r="10" fill="#FFE047" stroke="#17171F" stroke-width="2.5"/><path d="M2 46 H22 L26 78 H2Z" fill="#FFE9A8" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M58 46 H78 V78 H54Z" fill="#D3E9FF" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><rect x="14" y="40" width="52" height="8" fill="#8A5A2B" stroke="#17171F" stroke-width="2.5"/><rect x="27" y="30" width="8" height="28" fill="#8A5A2B" stroke="#17171F" stroke-width="2.5"/><use href="#kid" x="58" y="18" width="16" height="27"/></symbol>
+    <symbol id="icoCert" viewBox="0 0 80 80"><rect x="14" y="10" width="52" height="60" fill="#FFFBEA" stroke="#17171F" stroke-width="3"/><rect x="19" y="15" width="42" height="50" fill="none" stroke="#C9A227" stroke-width="2"/><path d="M26 28 H54 M26 37 H54 M26 46 H44" stroke="#17171F" stroke-width="2.5" stroke-linecap="round"/><circle cx="54" cy="60" r="11" fill="#FFFFFF" stroke="#E5383B" stroke-width="3"/><path d="M50 60 h8 M54 56 v8" stroke="#E5383B" stroke-width="2.5"/></symbol>
+    <symbol id="icoSwap" viewBox="0 0 80 80"><g transform="rotate(-8 20 32)"><rect x="5" y="10" width="30" height="40" fill="#FFFFFF" stroke="#17171F" stroke-width="2.5"/><text x="20" y="40" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="22" fill="#E5383B">0</text></g><g transform="rotate(8 60 32)"><rect x="45" y="10" width="30" height="40" fill="#FFFFFF" stroke="#17171F" stroke-width="2.5"/><text x="60" y="38" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="15" fill="#2E9E6B">100</text></g><path d="M18 60 Q40 76 62 60" fill="none" stroke="#2A4BD7" stroke-width="3" stroke-linecap="round"/><path d="M64 58 L54 60 L60 68Z" fill="#2A4BD7"/><path d="M62 4 Q40 -8 18 4" fill="none" stroke="#2A4BD7" stroke-width="3" stroke-linecap="round" transform="translate(0 4)"/><path d="M16 6 L26 6 L21 14Z" fill="#2A4BD7"/></symbol>
+    <symbol id="icoCal" viewBox="0 0 80 80"><rect x="10" y="14" width="60" height="54" fill="#FFFFFF" stroke="#17171F" stroke-width="3"/><rect x="10" y="14" width="60" height="13" fill="#E5383B" stroke="#17171F" stroke-width="3"/><g fill="none" stroke="#E5383B" stroke-width="2.5"><circle cx="21" cy="39" r="5"/><circle cx="34" cy="39" r="5"/><circle cx="47" cy="39" r="5"/></g><g fill="#DAD5C7"><circle cx="60" cy="39" r="4"/><circle cx="21" cy="55" r="4"/><circle cx="34" cy="55" r="4"/><circle cx="47" cy="55" r="4"/></g></symbol>
+    <symbol id="env" viewBox="0 0 60 40"><rect x="2" y="2" width="56" height="36" rx="2" fill="#FFFFFF" stroke="#17171F" stroke-width="3"/><path d="M3.5 4 L30 23 L56.5 4" fill="none" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M3.5 36 L22 18 M56.5 36 L38 18" fill="none" stroke="#DAD5C7" stroke-width="2"/></symbol>
+    <symbol id="xtree" viewBox="0 0 120 160"><rect x="50" y="132" width="20" height="25" fill="#8A5A2B" stroke="#17171F" stroke-width="3"/><path d="M60 24 L100 80 H80 L112 133 H8 L40 80 H20 Z" fill="#2E9E6B" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/><path d="M38 80 Q60 92 84 78 M28 124 Q60 138 96 118" fill="none" stroke="#FFE047" stroke-width="3" stroke-linecap="round"/><g stroke="#17171F" stroke-width="2"><circle cx="52" cy="60" r="5" fill="#E5383B"/><circle cx="73" cy="98" r="5" fill="#FFE047"/><circle cx="40" cy="110" r="5" fill="#2A4BD7"/><circle cx="90" cy="120" r="5" fill="#E5383B"/></g><path d="M60 3 L64.7 13.5 L76 14.6 L67.5 22.2 L70 33.4 L60 27.6 L50 33.4 L52.5 22.2 L44 14.6 L55.3 13.5Z" fill="#FFE047" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+    <symbol id="cam" viewBox="0 0 120 100"><rect x="10" y="26" width="100" height="64" rx="10" fill="#3C3F52" stroke="#17171F" stroke-width="4"/><path d="M38 26 L46 12 H74 L82 26Z" fill="#3C3F52" stroke="#17171F" stroke-width="4" stroke-linejoin="round"/><circle cx="60" cy="58" r="22" fill="#D3E9FF" stroke="#17171F" stroke-width="4"/><circle cx="60" cy="58" r="10" fill="#22305E"/><circle cx="94" cy="40" r="5" fill="#FFE047" stroke="#17171F" stroke-width="2"/><path d="M8 8 L112 96" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round"/><path d="M8 8 L112 96" stroke="#E5383B" stroke-width="10" stroke-linecap="round"/></symbol>
+    <symbol id="shoeNew" viewBox="0 0 120 64"><path d="M8 50 L10 22 Q12 12 24 14 L40 18 Q52 30 72 34 L100 38 Q114 40 114 50 Z" fill="#2A4BD7" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/><path d="M28 18 L34 34 M38 22 L44 36 M48 27 L54 38" stroke="#FFE047" stroke-width="3" stroke-linecap="round"/><rect x="6" y="48" width="110" height="10" rx="4" fill="#FFFFFF" stroke="#17171F" stroke-width="3"/><path d="M78 30 l4 -10 l4 10 l10 4 l-10 4 l-4 10 l-4 -10 l-10 -4z" fill="#FFE047" stroke="#17171F" stroke-width="1.8" stroke-linejoin="round" transform="translate(16 -26) scale(.7)"/></symbol>
+    <symbol id="shoeOld" viewBox="0 0 120 64"><path d="M8 50 L11 24 Q13 14 25 16 L40 20 Q52 31 72 35 L98 40 Q112 42 112 50 Z" fill="#B8B2A2" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/><path d="M28 21 L32 33 M38 25 L42 36" stroke="#6E6C7A" stroke-width="2.5" stroke-linecap="round"/><path d="M84 41 q6 -8 12 0 q-6 6 -12 0z M54 38 q5 -5 9 1 q-5 4 -9 -1z" fill="#FFFDF6" stroke="#17171F" stroke-width="2"/><path d="M6 50 H40 L44 56 L50 50 H70 L76 57 L82 50 H114 V56 H6Z" fill="#8C8A99" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M30 33 Q22 46 14 44 M33 34 Q40 48 30 52" fill="none" stroke="#17171F" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="bag" viewBox="0 0 60 70"><path d="M8 22 H52 L56 68 H4 Z" fill="#FFE047" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/><path d="M20 22 Q20 6 30 6 Q40 6 40 22" fill="none" stroke="#17171F" stroke-width="3"/><text x="30" y="52" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="16" fill="#E5383B">SALE</text></symbol>
+    <symbol id="gift" viewBox="0 0 60 60"><rect x="6" y="22" width="48" height="34" fill="#E5383B" stroke="#17171F" stroke-width="3"/><rect x="2" y="14" width="56" height="12" fill="#E5383B" stroke="#17171F" stroke-width="3"/><path d="M30 14 V56" stroke="#FFE047" stroke-width="7"/><path d="M30 14 Q14 0 12 10 Q12 16 30 14 Q46 0 48 10 Q48 16 30 14Z" fill="#FFE047" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+    <symbol id="icoEnv" viewBox="0 0 80 80"><circle cx="40" cy="42" r="32" fill="#FFE047" opacity=".55"/><path d="M4 24 Q40 8 76 26" fill="none" stroke="#2E7D57" stroke-width="4" stroke-linecap="round"/><path d="M12 22 l-6 -9 M25 17 l-4 -10 M40 15 V5 M55 17 l4 -10 M68 22 l6 -9" stroke="#2E9E6B" stroke-width="3.5" stroke-linecap="round"/><g transform="rotate(-8 40 48)"><use href="#env" x="13" y="30" width="54" height="36"/></g></symbol>
+    <symbol id="icoLive" viewBox="0 0 80 80"><rect x="20" y="4" width="38" height="72" rx="7" fill="#17171F"/><rect x="24" y="12" width="30" height="54" fill="#D3E9FF"/><rect x="26" y="15" width="18" height="9" fill="#E5383B"/><text x="35" y="22.5" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="8" fill="#FFFFFF">LIVE</text><circle cx="39" cy="40" r="8" fill="#FFDDBF" stroke="#17171F" stroke-width="1.6"/><path d="M28 62 Q39 48 50 62Z" fill="#9A98A6" stroke="#17171F" stroke-width="1.6"/><use href="#heart" x="58" y="18" width="16" height="15" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/><use href="#heart" x="62" y="40" width="11" height="10" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></symbol>
+    <symbol id="icoStage" viewBox="0 0 80 80"><rect x="4" y="8" width="72" height="62" fill="#22305E"/><path d="M40 10 L20 66 H60Z" fill="#FFE047" opacity=".55"/><use href="#kid" x="30" y="34" width="20" height="33"/><path d="M4 10 H22 Q16 40 26 70 H4Z M76 10 H58 Q64 40 54 70 H76Z" fill="#E5383B" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><rect x="2" y="66" width="76" height="9" fill="#8A5A2B" stroke="#17171F" stroke-width="2.5"/><rect x="2" y="4" width="76" height="9" fill="#B3262B" stroke="#17171F" stroke-width="2.5"/></symbol>
+    <symbol id="icoSpot" viewBox="0 0 80 80"><path d="M58 20 L30 58 L42 66 L66 26Z" fill="#FFF6CF" stroke="#E5C34A" stroke-width="1.5"/><circle cx="60" cy="18" r="13" fill="#FFE047" stroke="#17171F" stroke-width="2.5"/><path d="M60 0 v3 M75 5 l-3 3 M78 18 h-3 M45 5 l3 3" stroke="#17171F" stroke-width="2.5" stroke-linecap="round"/><g transform="rotate(-36 30 62)"><rect x="18" y="54" width="26" height="17" rx="3" fill="#3C3F52" stroke="#17171F" stroke-width="2.5"/><rect x="42" y="56" width="5" height="13" fill="#FFE047" stroke="#17171F" stroke-width="2"/></g><path d="M18 78 L26 66 L34 78" fill="none" stroke="#17171F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+    <symbol id="icoSecret" viewBox="0 0 80 80"><circle cx="40" cy="40" r="36" fill="#22305E"/><path d="M33 5 H47 L62 68 H18Z" fill="#FFF6CF" opacity=".55"/><circle cx="18" cy="24" r="1.8" fill="#FFFFFF"/><circle cx="62" cy="16" r="1.5" fill="#FFFFFF"/><circle cx="67" cy="36" r="1.3" fill="#FFFFFF"/><circle cx="14" cy="46" r="1.2" fill="#FFFFFF"/><use href="#env" x="21" y="44" width="38" height="25"/><use href="#heart" x="33" y="28" width="14" height="13" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></symbol>
+    <symbol id="icoTree" viewBox="0 0 80 80"><use href="#xtree" x="12" y="1" width="56" height="77"/><g transform="rotate(-10 52 52)"><use href="#env" x="40" y="44" width="24" height="16"/></g></symbol>
+    <symbol id="icoGive" viewBox="0 0 80 80"><circle cx="40" cy="42" r="32" fill="#FFE047" opacity=".5"/><path d="M8 58 Q20 48 34 52 L50 54 Q56 56 52 60 L36 60" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 58 L8 72 L40 70 L66 58 Q70 52 64 52 L48 58" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><circle cx="48" cy="30" r="12" fill="#FFE047" stroke="#17171F" stroke-width="2.5"/><text x="48" y="35" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="14" fill="#17171F">$</text><use href="#heart" x="24" y="14" width="16" height="15" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></symbol>
+    <symbol id="icoPray" viewBox="0 0 80 80"><circle cx="40" cy="42" r="32" fill="#D3E9FF"/><path d="M40 70 L40 30 Q40 18 34 14 Q30 12 30 20 L30 46 Q22 52 20 66 L36 74Z" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M40 70 L40 30 Q40 18 46 14 Q50 12 50 20 L50 46 Q58 52 60 66 L44 74Z" fill="#FFDDBF" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><path d="M40 4 v6 M26 8 l3 5 M54 8 l-3 5" stroke="#E5C34A" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="icoFast" viewBox="0 0 80 80"><circle cx="40" cy="42" r="32" fill="#ECEBF0"/><path d="M12 44 H68 Q66 66 40 68 Q14 66 12 44Z" fill="#FFFFFF" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/><path d="M24 44 Q40 52 56 44" fill="none" stroke="#DAD5C7" stroke-width="2.5"/><path d="M60 12 V36 M54 12 V24 Q54 28 60 28 Q66 28 66 24 V12" fill="none" stroke="#17171F" stroke-width="2.5" stroke-linecap="round"/><path d="M18 14 Q14 22 18 28 Q22 34 18 40" fill="none" stroke="#8C8A99" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 4"/></symbol>
+  </defs>
+</svg>
+
+<main class="viewport" id="viewport">
+<div class="deck" id="deck">
+
+<!-- 1 · cover -->
+<section class="slide" data-title="封面">
+  <div class="page">
+    <div class="cv-top"><span>板新青少主日學 ⦁ 國中部</span><span class="cv-issue">聖誕特刊</span></div>
+    <div class="cols grow" style="--c:1.12fr 1fr">
+      <div class="stack cv-text" style="gap:16px">
+        <p class="cv-kicker">馬太福音 6:1–4</p>
+        <h1 class="cv-title">不開濾鏡的<br><span>聖誕禮物</span></h1>
+        <p class="cv-sub">在暗中察看的天父</p>
+        <p class="cv-blurb">一個夾在聖誕樹上的白色信封、一顆空心巧克力，還有一位不用按讚、卻全都看見的觀眾。</p>
+        <div class="burst cv-price" style="width:150px"><span>定價<b>0元</b><small>不必曝光</small></span></div>
+      </div>
+      <div class="pn cv-art">
+        <div class="cap ov">本集主角：你</div>
+        <svg class="cv-cam" viewBox="0 0 120 100" aria-hidden="true"><use href="#cam"/></svg>
+        <div class="bub b-dr cv-bub" style="--t:70px;margin-right:0;margin-left:60px">等一下……這次不能拍照？！</div>
+        <div class="cv-row">
+          <svg class="tree" viewBox="0 0 120 160" role="img" aria-label="聖誕樹上夾著一個白色信封"><use href="#xtree"/><g transform="rotate(-10 72 92)"><use href="#env" x="58" y="82" width="30" height="20"/></g></svg>
+          <i class="chr" data-c="you" data-e="shock" style="--w:250px"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1 分鐘｜這頁要做到：讓大家好奇「不開濾鏡的禮物」是什麼。</p>
+    <p><span class="nk nk-say">說</span>「今天的信息是一本聖誕特刊漫畫。封面寫著：不開濾鏡的聖誕禮物。」</p>
+    <p><span class="nk nk-ask">問</span>「你拍照、發限動的時候，會開濾鏡的舉手？」舉手就好，笑一下。</p>
+    <p><span class="nk nk-say">說</span>「開濾鏡沒有錯。今天要講的是另一種禮物：不拍照、不打卡，對方甚至不知道是你送的。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>本課一句話（原稿的中心信息）：真正的愛與施捨不需要觀眾席與按讚數；放下表演的動機，在暗中單單為天父和受助者的需要付出，那位在暗中察看的天父，會賜下比掌聲更長久的賞賜（馬太福音 6:1–4）。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿的三個教學目標：認知，分辨「讓人看見好行為、把榮耀歸給神」（5:16）和「故意叫人看見」（6:1）；情感，從白色信封的故事同理受助者的尊嚴，反省自己送禮、行善的動機；行動，這個聖誕節做一件不求曝光、保護對方尊嚴的匿名祝福。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿的四題分組討論，穿插在「背景道具」「現代版的吹號」「動機健檢室」「兩種賞賜」四頁。每一題都是先在心裡想、或跟旁邊的同學聊 1 分鐘，再請自願的人分享，不點名。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>每頁開頭的時間是估計，全部講完大約 42 分鐘（不含寫卡片的 5 分鐘）；標「時間不夠可略過」的頁全部略過，大約可以省 3.5 分鐘。寫卡片放不進課堂的話，可以改成回家寫、下週帶來掛。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>上課前要準備：每人一個空白的白色信封、一張小卡片、筆；教室的聖誕樹（沒有樹的話，用一面牆或布告欄代替）。投影機設成延伸桌面，按 P 開講者視窗；先安排好一位同工，會後陪想聊聊的同學。</p>
+  </aside>
+</section>
+
+<!-- 2 · toc -->
+<section class="slide" data-title="今天的劇情" data-skip="1">
+  <div class="page">
+    <header class="hd"><span class="ep">目錄</span><h2>今天的劇情</h2><span class="ref">點一格直接翻過去</span></header>
+    <div class="toc grow">
+      <button class="toc-i" data-go="4"><span class="toc-top"><span class="no">1</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoEnv"/></svg></span><span class="tt">白色信封</span><span class="ds">掛在聖誕樹上的神祕禮物</span><span class="tg">真實故事</span></button>
+      <button class="toc-i" data-go="7"><span class="toc-top"><span class="no">2</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoLive"/></svg></span><span class="tt">怎麼送才好？</span><span class="ds">開直播，還是匿名寄？</span><span class="tg">情境題</span></button>
+      <button class="toc-i" data-go="10"><span class="toc-top"><span class="no">3</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoStage"/></svg></span><span class="tt">舞台上的善事</span><span class="ds">誰坐在台下看？</span><span class="tg v">6:1–2</span></button>
+      <button class="toc-i" data-go="15"><span class="toc-top"><span class="no">4</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoSpot"/></svg></span><span class="tt">聚光燈打在誰身上</span><span class="ds">左手不知道右手</span><span class="tg v">6:3、5:16</span></button>
+      <button class="toc-i" data-go="19"><span class="toc-top"><span class="no">5</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoSecret"/></svg></span><span class="tt">唯一的觀眾</span><span class="ds">在暗中察看的天父</span><span class="tg v">6:4</span></button>
+      <button class="toc-i" data-go="24"><span class="toc-top"><span class="no zh">終</span><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoTree"/></svg></span><span class="tt">我的白色信封</span><span class="ds">這週的匿名祝福任務</span><span class="tg">挑戰</span></button>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：讓大家知道今天會走過哪幾話。</p>
+    <p><span class="nk nk-say">說</span>「今天有五話。先聽一個真實故事，想一個情境題；接著三段經文；最後是這一週的任務。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>點任何一格，可以直接跳到那一話。趕時間就直接翻下一頁。</p>
+  </aside>
+</section>
+
+<!-- 3 · opener -->
+<section class="slide" data-title="開場 聖誕節的真心話">
+  <div class="page">
+    <header class="hd"><span class="ep">開場</span><h2>聖誕節的真心話</h2><span class="ref">快問快答</span></header>
+    <div class="qgrid grow">
+      <div class="pn qc">
+        <span class="pn-h">第 1 題</span>
+        <div class="qc-art">
+          <i class="chr" data-c="you" data-e="happy" data-x="sweat" style="--w:168px"></i>
+          <div class="stack" style="gap:26px;align-self:center">
+            <div class="bub b-l" style="--t:16px">哇！好讚喔！</div>
+            <div class="think">（這什麼啦……）</div>
+          </div>
+          <svg viewBox="0 0 60 60" style="width:120px" role="img" aria-label="一個交換禮物的盒子，上面貼著寫有「雷」的標籤"><use href="#gift"/><g transform="rotate(12 46 44)"><rect x="34" y="36" width="24" height="16" fill="#FFFFFF" stroke="#17171F" stroke-width="2"/><text x="46" y="49" text-anchor="middle" class="svgt" font-size="12" fill="#E5383B">雷</text></g></svg>
+        </div>
+        <p class="qc-q">抽到聖誕交換禮物的「雷禮物」，全班都在看。你會假裝很開心說「哇好讚」嗎？</p>
+        <div class="hands"><span class="hand">會 → 舉手</span></div>
+      </div>
+      <div class="pn qc">
+        <span class="pn-h">第 2 題</span>
+        <div class="qc-art">
+          <svg viewBox="0 0 150 200" style="width:156px" role="img" aria-label="手機上的直播影片：送街友一萬元，愛心不斷往上飄">
+            <rect x="20" y="4" width="110" height="192" rx="16" fill="#17171F"/>
+            <rect x="28" y="20" width="94" height="160" fill="#D3E9FF"/>
+            <rect x="32" y="24" width="34" height="14" fill="#E5383B"/><text x="49" y="35" text-anchor="middle" class="svgsfx" font-size="12" fill="#FFFFFF">LIVE</text>
+            <rect x="32" y="44" width="86" height="34" fill="#FFE047" stroke="#17171F" stroke-width="2"/>
+            <text x="75" y="58" text-anchor="middle" class="svgt" font-size="11" fill="#17171F">送街友</text><text x="75" y="73" text-anchor="middle" class="svgt" font-size="13" fill="#E5383B">一萬元！</text>
+            <use href="#kid" x="48" y="100" width="44" height="73"/>
+            <g fill="#E5383B" stroke="#17171F" stroke-width="1.2"><use href="#heart" x="100" y="96" width="16" height="15"/><use href="#heart" x="104" y="120" width="12" height="11"/><use href="#heart" x="98" y="142" width="14" height="13"/></g>
+          </svg>
+          <i class="chr" data-c="kai" data-e="smug" style="--w:156px"></i>
+          <div class="think" style="margin-bottom:150px">（嗯……）</div>
+        </div>
+        <p class="qc-q">滑到網紅拍片「送街友一萬元」「幫弱勢買鞋子」，你心裡第一個反應是？</p>
+        <div class="hands"><span class="hand l">好暖心 → 舉左手</span><span class="hand r">他是為了流量吧？ → 舉右手</span></div>
+      </div>
+    </div>
+    <p class="foot-line">聖誕節本來充滿愛與分享，可是送禮常變成人情壓力，連做好事都像在演戲給人看。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可快速帶過</span>約 2.5 分鐘｜這頁要做到：用兩題快問快答，帶出「為人情而做」「為曝光而做」的張力。</p>
+    <p><span class="nk nk-say">說</span>「先來兩題快問快答，舉手就好，誠實作答。」</p>
+    <p><span class="nk nk-ask">問</span>第 1 題：「抽到聖誕交換禮物的雷禮物，全班都在看，你會假裝很開心說『哇好讚』的，舉手。」</p>
+    <p><span class="nk nk-say">說</span>多半會有很多人舉手。笑一下：「對吧，我也會。」</p>
+    <p><span class="nk nk-ask">問</span>第 2 題：「滑到網紅拍片送街友一萬元、幫弱勢買鞋子，心裡第一個想到『好暖心』的舉左手；忍不住想『他是不是為了流量』的舉右手。」</p>
+    <p><span class="nk nk-say">說</span>「兩種反應都很正常。其實我們心裡都知道：做好事，有時候也會變成演給別人看。」</p>
+    <p><span class="nk nk-go">轉場</span>「聖誕節本來應該充滿愛和分享，可是很多時候，送禮變成人情壓力，連做好事都像在演一場戲。今天要講一個真實故事，主角麥克就非常討厭這種聖誕節……」</p>
+    <p><span class="nk nk-warn">注意</span>不要點名某位真實的網紅，也不要評論某一支影片；今天是看自己的心，不是審判別人。</p>
+  </aside>
+</section>
+
+<!-- 4 · episode 1-1 -->
+<section class="slide" data-title="第1話 討厭聖誕節的麥克">
+  <div class="page">
+    <header class="hd"><span class="ep">第1話</span><h2>討厭聖誕節的麥克<small>The White Envelope</small></h2><span class="ref">真實故事 ①</span></header>
+    <div class="cols grow" style="--c:1.1fr 1fr">
+      <div class="pn room shop">
+        <p class="cap">聖誕節前的百貨公司，大家都在瘋狂搶購……</p>
+        <div class="row">
+          <svg class="bags" viewBox="0 0 160 150" role="img" aria-label="堆得高高的購物袋和禮物盒"><use href="#bag" x="0" y="64" width="60" height="70"/><use href="#bag" x="44" y="40" width="70" height="82" transform="rotate(6 79 81)"/><use href="#gift" x="98" y="92" width="54" height="54"/><use href="#gift" x="20" y="112" width="40" height="40"/></svg>
+          <div class="bub b-dr" style="--t:30px">我不是討厭聖誕節……我是討厭這種「為了送而送」！</div>
+        </div>
+        <div class="row"><i class="chr" data-c="mike" data-e="angry" style="--w:190px"></i><span class="sfx" style="font-size:44px;transform:rotate(-8deg);align-self:center">最後一天！！</span></div>
+      </div>
+      <div class="stack" style="justify-content:center;gap:20px">
+        <p class="cap big">麥克不是討厭聖誕節真正的意義。他討厭的是：過度消費、最後一刻瘋狂搶購，還有為了應付人情、想不出來只好隨便買的禮物。</p>
+        <p class="fact"><b>真人真事</b>美國的南西·蓋文（Nancy W. Gavin）寫下自己家的故事，1982 年 12 月刊在《Woman's Day》雜誌。故事裡的「我」是南西，麥克是她的先生。</p>
+        <p class="tease">有一年聖誕節前，他們 12 歲的兒子凱文，要去參加一場摔角比賽……</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：認識麥克，知道他討厭的是聖誕節的哪一面。</p>
+    <p><span class="nk nk-say">說</span>「這是真實故事。寫故事的人叫南西，故事裡的『我』就是她；她的先生叫麥克。」</p>
+    <p><span class="nk nk-say">說</span>「麥克不是討厭聖誕節真正的意義。他討厭的是：大家瘋狂花錢、最後一刻衝去搶購，還有那種想不出來送什麼、只好隨便買的『人情禮物』。」</p>
+    <p><span class="nk nk-ask">問</span>「你有沒有收過、或送過那種『人情禮物』？」不用回答，笑一下就好。</p>
+    <p><span class="nk nk-go">轉場</span>「有一年聖誕節前，他們 12 歲的兒子凱文，要去參加摔角比賽。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>出處：Nancy W. Gavin〈For the Man Who Hated Christmas〉（也叫〈The White Envelope〉），1982 年 12 月刊在美國《Woman's Day》雜誌，是雜誌聖誕傳統徵文的第一名。轉載的網站註明這是作者家人提供的真實故事；南西在文章刊出大約兩年後也過世了（資料：heartlight.org 轉載的編者按；Becoming Minimalist 轉載的出處說明）。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿把主角寫成「名叫麥克的父親」；原文是太太南西用第一人稱寫的，所以投影片寫出南西的名字。左邊的百貨公司場景是示意圖，不是原文的情節。</p>
+  </aside>
+</section>
+
+<!-- 5 · episode 1-2 -->
+<section class="slide" data-title="第1話 一面倒的摔角比賽">
+  <div class="page">
+    <header class="hd"><span class="ep">第1話</span><h2>一面倒的摔角比賽</h2><span class="ref">真實故事 ②</span></header>
+    <div class="strip3 grow">
+      <div class="pn p3 blue">
+        <p class="cap">凱文的隊伍：藍金色的隊服、閃閃發亮的新摔角鞋。</p>
+        <div class="art"><i class="chr" data-c="kev" data-e="smile" data-x="hg" style="--w:170px"></i><svg viewBox="0 0 120 64" style="width:128px" role="img" aria-label="閃亮的新摔角鞋"><use href="#shoeNew"/></svg></div>
+      </div>
+      <div class="pn p3 gray">
+        <p class="cap">對手是一間市中心教會贊助的隊伍：球鞋破到好像只靠鞋帶撐著，也沒有保護耳朵的頭盔。</p>
+        <div class="art"><i class="chr" data-c="wr" data-e="smile" style="--w:170px"></i><svg viewBox="0 0 120 64" style="width:128px" role="img" aria-label="破了洞的舊球鞋"><use href="#shoeOld"/></svg></div>
+      </div>
+      <div class="pn p3 gray">
+        <p class="cap">凱文的隊伍每個量級都贏。對手每次從墊子上站起來，還是抬頭挺胸、大搖大擺地走開。</p>
+        <div class="art"><i class="chr" data-c="wr" data-e="smug" data-x="sweat" style="--w:180px"></i><span class="sfx" style="font-size:36px;right:8px;top:46px;transform:rotate(8deg)">哼！</span><span class="sfx" style="font-size:26px;left:4px;top:6px;color:var(--hi);transform:rotate(-6deg)">一點都不痛啦</span></div>
+      </div>
+    </div>
+    <div class="mike-row">
+      <i class="chr" data-c="mike" data-e="sad" style="--w:112px"></i>
+      <div class="bub b-l" style="--t:24px"><span class="who">麥克</span>真希望他們之中，至少有一個人能贏。他們很有潛力，可是這樣一直輸，可能會把他們的信心整個打垮。</div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：看見兩隊的對比，還有對手那份不肯認輸的「街頭自尊」。</p>
+    <p><span class="nk nk-say">說</span>照三格講：「凱文的隊伍：藍金色隊服、閃亮的新摔角鞋。對手是一間市中心教會贊助的隊伍：球鞋破到好像只靠鞋帶撐著，連保護耳朵的頭盔都沒有，那對他們來說太貴了。」</p>
+    <p><span class="nk nk-say">說</span>「結果一面倒，凱文的隊伍每一個量級都贏。可是對手每次從墊子上站起來，還是抬頭挺胸、大搖大擺地走開，好像一點都不在乎。」</p>
+    <p><span class="nk nk-ask">問</span>「他們真的不在乎嗎？」可能的回答：裝的、不想被看不起、很想贏。</p>
+    <p><span class="nk nk-say">說</span>「對，那是一種不肯承認失敗的『街頭自尊』。麥克在旁邊看了，搖搖頭說——」唸下面麥克的話。</p>
+    <p><span class="nk nk-go">轉場</span>「麥克的太太南西，把這句話聽進去了。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原文：凱文 12 歲，在學校的少年組比摔角；對手的頭盔是「保護摔角選手耳朵的輕便頭盔」，原稿寫「保護頭部的護具」，投影片照原文寫「保護耳朵」。原文說凱文的隊伍「每一個量級都贏」（資料：heartlight.org 轉載全文）。</p>
+    <p><span class="nk nk-warn">注意</span>講「破鞋」不要帶嘲笑的語氣。他們缺的是裝備，不是能力，麥克也說他們很有潛力。</p>
+  </aside>
+</section>
+
+<!-- 6 · episode 1-3 -->
+<section class="slide" data-title="第1話 聖誕樹上的白色信封">
+  <div class="page">
+    <header class="hd"><span class="ep">第1話</span><h2>聖誕樹上的白色信封</h2><span class="ref">真實故事 ③</span></header>
+    <div class="cols grow" style="--c:1.05fr 1fr">
+      <div class="pn envs">
+        <p class="cap ov">那天下午，南西到體育用品店買了一批摔角頭盔和鞋子，不寫名字，寄到那間教會。</p>
+        <div class="row">
+          <i class="chr" data-c="nan" data-e="smile" style="--w:118px"></i>
+          <svg class="tree" viewBox="0 0 120 160" role="img" aria-label="聖誕樹的枝椏間夾著一個發光的白色信封"><use href="#xtree"/><circle cx="74" cy="92" r="18" fill="#FFF6CF" opacity=".75"/><g transform="rotate(-10 74 92)"><use href="#env" x="60" y="83" width="28" height="19"/></g></svg>
+          <i class="chr" data-c="mike" data-e="joy" style="--w:126px"></i>
+        </div>
+        <p class="cap ovb">平安夜，她在聖誕樹上夾了一個小小的白色信封，紙條上寫著她做了什麼：這就是她送給麥克的聖誕禮物。</p>
+      </div>
+      <div class="stack" style="justify-content:center;gap:16px">
+        <p class="turn sm">那年聖誕節，<br>最耀眼的是麥克的笑容。</p>
+        <p class="small" style="font-weight:700">之後大約十年，每年聖誕樹上都有一個白色信封：</p>
+        <ul class="later">
+          <li><svg viewBox="0 0 60 40" aria-hidden="true"><use href="#env"/></svg><span>請一群身心障礙的青少年去看冰上曲棍球賽</span></li>
+          <li><svg viewBox="0 0 60 40" aria-hidden="true"><use href="#env"/></svg><span>寄一張支票，給房子被燒毀的一對年老兄弟</span></li>
+          <li><svg viewBox="0 0 60 40" aria-hidden="true"><use href="#env"/></svg><span>……</span></li>
+        </ul>
+        <p class="small">信封永遠是聖誕節早上最後拆的禮物。孩子們連新玩具都顧不得，圍著看爸爸打開它。</p>
+        <p class="tease">故事還沒結束。結局，第 5 話揭曉。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：講出白色信封的由來：不寫名字，只為了對方的需要。</p>
+    <p><span class="nk nk-say">說</span>「那天下午，南西去體育用品店，買了一批摔角頭盔和鞋子，沒有寫名字，寄到那間教會。」</p>
+    <p><span class="nk nk-say">說</span>「平安夜，她在聖誕樹上夾了一個小小的白色信封，裡面一張紙條，告訴麥克她做了什麼。這就是她送麥克的聖誕禮物。」</p>
+    <p><span class="nk nk-stop">停</span>停 2 秒。</p>
+    <p><span class="nk nk-say">說</span>「麥克的笑容，是那年聖誕節最亮的光。之後大約十年，每年聖誕樹上都有一個白色信封：有一年，請一群身心障礙的青少年去看冰上曲棍球賽；有一年，寄一張支票給房子被燒掉的一對老兄弟。信封永遠是聖誕節早上最後拆的禮物。」</p>
+    <p><span class="nk nk-ask">問</span>「那些拿到新鞋的少年，知道是誰送的嗎？」（不知道。）</p>
+    <p><span class="nk nk-go">轉場</span>「這個故事還沒完，結局留到後面。先想一個問題：如果你是那些少年，你希望別人怎麼把鞋子交給你？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原文沒有說信封裡用的是「本來要買禮物給麥克的錢」，只說這是她送麥克的禮物，所以投影片照原文。原稿把故事一次講完；投影片把麥克過世之後的結局，移到第 5 話「白色信封，故事還沒完」那一頁，和 6:4 的「報答」一起講。</p>
+  </aside>
+</section>
+
+<!-- 7 · episode 2-1 -->
+<section class="slide" data-title="第2話 如果你是摔角少年">
+  <div class="page">
+    <header class="hd"><span class="ep">第2話</span><h2>如果你是那個摔角少年</h2><span class="ref">情境題</span></header>
+    <div class="cols grow" style="--c:1fr 1.05fr">
+      <div class="pn room">
+        <p class="cap">你的球鞋快要解體了，比賽也一直輸。你真的很需要一雙新鞋，還有一頂頭盔。</p>
+        <div class="wr-row">
+          <i class="chr" data-c="wr" data-e="sad" style="--w:220px"></i>
+          <div class="stack" style="gap:18px;align-items:center">
+            <div class="think">（可是我不想被當成「可憐的人」……）</div>
+            <svg viewBox="0 0 120 64" style="width:120px" role="img" aria-label="破了洞的舊球鞋"><use href="#shoeOld"/></svg>
+          </div>
+        </div>
+      </div>
+      <div class="stack">
+        <p class="q-lead">你希望別人怎麼把頭盔和球鞋交給你？</p>
+        <div class="opts" role="group" aria-label="選一種送法">
+          <button class="opt" data-k="a" aria-pressed="false"><b>A</b><span>開直播、辦頒獎：「大家看鏡頭！感謝愛心人士送鞋給可憐的你們！」</span></button>
+          <button class="opt" data-k="b" aria-pressed="false"><b>B</b><span>匿名寄到教會，附一張卡片：「祝你們下次比賽加油！」沒有署名。</span></button>
+        </div>
+        <div class="verdict" id="verdict" aria-live="polite"><p class="hint">先讓大家舉手選，再點一個選項看結果。</p></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：站到受助者的位置想一次。</p>
+    <p><span class="nk nk-say">說</span>「假設你就是那支隊伍的一員。你的鞋快壞了，比賽一直輸，你真的很需要新鞋和頭盔。」</p>
+    <p><span class="nk nk-ask">問</span>「你希望別人怎麼交給你？A：開直播、辦頒獎；B：匿名寄到教會。」選 A 的舉手、選 B 的舉手。</p>
+    <p><span class="nk nk-say">說</span>舉完手再點選項揭曉，兩個都可以點給大家看。</p>
+    <p><span class="nk nk-ask">問</span>「為什麼？」請一兩位自願的同學說。</p>
+    <p><span class="nk nk-warn">注意</span>選 A 也沒關係，有人覺得被感謝、被看見也不錯。不要笑他，可以接著問：「如果直播拍的是你家，感覺會一樣嗎？」</p>
+    <p><span class="nk nk-go">轉場</span>「我們把這個情境再放大一點。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>這是原稿的「故事銜接提問」：「如果你是那群摔角少年，你希望別人怎麼把護具和球鞋交給你？是開直播頒獎，還是匿名寄到教會？為什麼？」選項的寫法和揭曉的文字是簡報加的。</p>
+  </aside>
+</section>
+
+<!-- 8 · episode 2-2 -->
+<section class="slide" data-title="第2話 誰變成了背景道具">
+  <div class="page">
+    <header class="hd"><span class="ep">第2話</span><h2>誰變成了背景道具？</h2><span class="ref">討論 ①</span></header>
+    <div class="cols grow" style="--c:.9fr 1.1fr">
+      <div class="pn live">
+        <div class="phone">
+          <div class="ph-top"><span class="ph-live">LIVE</span><span>1.2 萬人觀看</span></div>
+          <div class="ph-scr">
+            <p class="ph-banner">我買了新鞋送給可憐的你們，來拍張合照！</p>
+            <i class="chr" data-c="wr" data-e="gloom" style="--w:104px"></i>
+            <i class="chr" data-c="wr" data-e="sad" style="--w:96px"></i>
+            <span class="prop">背景道具？</span>
+            <div class="ph-hearts" aria-hidden="true"><svg viewBox="0 0 24 22"><use href="#heart" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></svg><svg viewBox="0 0 24 22"><use href="#heart" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></svg><svg viewBox="0 0 24 22"><use href="#heart" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></svg></div>
+          </div>
+        </div>
+        <p class="cap">如果南西當時拿著手機衝到比賽現場……</p>
+      </div>
+      <div class="stack" style="justify-content:center;gap:20px">
+        <div class="ask sm"><span class="ask-tag">分享</span>如果南西當時衝去現場說：「我買了新鞋送給可憐的你們，來拍張合照！」你覺得會有什麼不同？<span class="q2">匿名施捨除了保守我們自己的心，對<mark>「受助的人」</mark>有什麼意義？</span></div>
+        <p class="small">高調地「吹號」，會把受助的人變成自己行善舞台上的<b>背景道具</b>，反而傷了他的尊嚴。「暗中行善」，是把焦點還給對方真正的需要。</p>
+        <p class="bigq">兩千年前，耶穌就講過一堂<br><span class="hl">「白色信封」的課</span>。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：討論原稿第 1 題，看見匿名對受助者的意義，再接到經文。</p>
+    <p><span class="nk nk-say">說</span>指左邊：「想像一下，如果南西當時拿著手機衝到比賽現場說：『我買了新鞋送給可憐的你們，來拍張合照！』」</p>
+    <p><span class="nk nk-ask">問</span>唸右邊「分享」的兩個問題。先給 1 分鐘，在心裡想，或跟旁邊的同學聊；再請自願的人分享，不點名。</p>
+    <p><span class="nk nk-say">說</span>收斂：「高調地『吹號』，會把受助的人變成自己行善舞台上的背景道具，反而傷了他的尊嚴。『暗中行善』，是把焦點還給對方真正的需要。」</p>
+    <p><span class="nk nk-go">轉場</span>「原來兩千年前，耶穌在登山寶訓裡就講過一堂『白色信封』的課。我們一起打開馬太福音 6:1–4。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿給帶領者的提示：引導青少年看見，高調「吹號」會把受助者變成自己行善舞台上的「背景道具」，傷害對方的尊嚴；「暗中行善」把焦點還給對方真正的需要。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿設計成 4–6 人一組、由同工帶討論；投影片改成全班一起：自己想、跟旁邊的人聊，再自願分享。人手夠的話，也可以照原稿分組。</p>
+  </aside>
+</section>
+
+<!-- 9 · scripture -->
+<section class="slide" data-title="經文：馬太福音 6:1–4">
+  <div class="page">
+    <header class="hd"><span class="ep">經文</span><h2>馬太福音 6:1–4</h2><span class="ref">新標點和合本</span></header>
+    <div class="bible grow">
+      <div class="vrow"><p class="v"><sup>1</sup>你們要小心，不可將<mark>善事</mark>行在人的面前，<mark>故意叫他們看見</mark>，若是這樣，就不能得你們天父的賞賜了。</p><p class="doodle">← 「善事」原文是<b>「義」</b><span>第3話</span></p></div>
+      <div class="vrow"><p class="v"><sup>2</sup>所以，你施捨的時候，不可在你前面<mark>吹號</mark>，像那<mark>假冒為善的人</mark>在會堂裏和街道上所行的，故意要得人的榮耀。我實在告訴你們，他們<mark>已經得了他們的賞賜</mark>。</p><p class="doodle">← 吹號？演員？<b>收訖！</b><span>第3話</span></p></div>
+      <div class="vrow"><p class="v"><sup>3</sup>你施捨的時候，<mark>不要叫左手知道右手所做的</mark>，</p><p class="doodle">← 連自己都<b>不按讚</b><span>第4話</span></p></div>
+      <div class="vrow"><p class="v"><sup>4</sup>要叫你施捨的事行在暗中。你父<mark>在暗中察看</mark>，<mark>必然報答你</mark>。</p><p class="doodle">← 唯一的觀眾：<b>天父</b><span>第5話</span></p></div>
+    </div>
+    <p class="credit">經文引自《新標點和合本》（神版）。© 1988, 1989, 1996 聯合聖經公會。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：把四節經文讀過一遍，知道後面三話都從這裡出來。</p>
+    <p><span class="nk nk-say">說</span>「我們一起把馬太福音 6:1–4 唸一次。」全體一起唸，或請自願的同學一人唸一節。</p>
+    <p><span class="nk nk-say">說</span>「螢光筆畫起來的是關鍵詞，右邊藍色的是讀經筆記。」</p>
+    <p><span class="nk nk-ask">問</span>「這四節裡，『暗中』出現幾次？『賞賜』呢？」（「暗中」2 次，都在 6:4；「賞賜」2 次，在 6:1、6:2；6:4 換成了「報答」。）</p>
+    <p><span class="nk nk-go">轉場</span>「先看 6:1。耶穌說的『善事』，原文其實是另一個字。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>6:1–2 對應第 3 話；6:3 對應第 4 話；6:4 對應第 5 話。6:4 和合本有小字：「有古卷：必在明處報答你。」經文照新標點和合本（神版）；6:1 開頭的引號「是整段登山寶訓的，投影片省略。</p>
+  </aside>
+</section>
+
+<!-- 10 · chapter 3 -->
+<section class="slide chap" data-title="第3話 扉頁：舞台上的善事" data-skip="1">
+  <div class="page">
+    <div class="chap-grid grow">
+      <div class="pn chap-art">
+        <div class="chap-box"><span class="chap-lbl">釋經 · 第一段</span><p class="chap-ep">第3話</p><h2 class="chap-t">舞台上的善事</h2><p class="chap-sub">停掉你的內心舞台劇</p></div>
+        <svg class="chap-ico" viewBox="0 0 80 80" aria-hidden="true"><use href="#icoStage"/></svg>
+      </div>
+      <div class="chap-side">
+        <div class="chap-verse"><p class="chap-ref">馬太福音 6:1–2</p><p class="v md"><sup>1</sup>你們要小心，不可將<mark>善事</mark>行在人的面前，<mark>故意叫他們看見</mark>，若是這樣，就不能得你們天父的賞賜了。</p><p class="v md"><sup>2</sup>所以，你施捨的時候，不可在你前面<mark>吹號</mark>，像那<mark>假冒為善的人</mark>在會堂裏和街道上所行的，故意要得人的榮耀。我實在告訴你們，他們<mark>已經得了他們的賞賜</mark>。</p></div>
+        <div class="keys-box"><p class="keys-h">這一話會看到</p><ol class="keys"><li><span>「善事」原文是「義」<small>　6:1</small></span></li><li><span>「故意叫他們看見」與「假冒為善」<small>　6:1–2</small></span></li><li><span>「已經得了他們的賞賜」<small>　6:2</small></span></li><li class="illus"><span>實心巧克力</span></li></ol></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：進入第一段經文（6:1–2）。</p>
+    <p><span class="nk nk-say">說</span>「第 3 話：舞台上的善事。三個關鍵詞：善事原文是『義』；『故意叫他們看見』和『假冒為善』；還有『已經得了他們的賞賜』。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文剛讀過，趕時間就直接翻下一頁。</p>
+  </aside>
+</section>
+
+<!-- 11 · structure -->
+<section class="slide" data-title="第3話 耶穌挑的三件敬虔的事" data-skip="1">
+  <div class="page">
+    <header class="hd"><span class="ep">第3話</span><h2>耶穌挑了三件「敬虔的事」</h2><span class="ref">6:1–18</span></header>
+    <div class="banner"><b>總綱 6:1</b><p class="v">你們要小心，不可將善事行在人的面前，故意叫他們看見……</p></div>
+    <div class="tri grow">
+      <div class="pn tri-i"><div class="ico"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoGive"/></svg></div><span class="face">面對人</span><h3>施捨<small style="font-size:var(--fs-small);color:var(--mute);margin-left:8px">6:2–4</small></h3><p>拿出自己有的，幫助有需要的人。今天的經文就是這一段。</p></div>
+      <div class="pn tri-i"><div class="ico"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoPray"/></svg></div><span class="face">面對神</span><h3>禱告<small style="font-size:var(--fs-small);color:var(--mute);margin-left:8px">6:5–15</small></h3><p>和天父說話。主禱文（6:9–13）就在這一段裡。</p></div>
+      <div class="pn tri-i"><div class="ico"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoFast"/></svg></div><span class="face">面對自己</span><h3>禁食<small style="font-size:var(--fs-small);color:var(--mute);margin-left:8px">6:16–18</small></h3><p>暫時不吃東西，專心尋求神。</p></div>
+    </div>
+    <div class="banner pattern"><b>同一個句型</b><p class="small">不要像假冒為善的人……他們已經得了他們的賞賜……你父在暗中察看，必然報答你。</p></div>
+    <div class="chips2">
+      <p class="chip2"><b>「你們」→「你」</b>：6:1 對大家說，6:2 起換成單數的「你」，直接對你一個人說。</p>
+      <p class="chip2"><b>「你施捨的時候」</b>：不是「如果你施捨」。照顧有需要的人，本來就是跟隨耶穌的人每天會做的事。</p>
+    </div>
+    <p class="foot-line">重點不是「要不要做」，而是「為什麼做」。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 1.5 分鐘｜這頁要做到：知道 6:1 是總綱，後面三件事用同一個句型。</p>
+    <p><span class="nk nk-say">說</span>「6:1 像一個標題：不可將善事行在人的面前，故意叫他們看見。後面耶穌舉了三個例子：施捨、禱告、禁食。施捨是對人，禱告是對神，禁食是對自己。」</p>
+    <p><span class="nk nk-say">說</span>「三段都用同一個句型：不要像假冒為善的人……他們已經得了他們的賞賜……你父在暗中察看，必然報答你。」</p>
+    <p><span class="nk nk-say">說</span>指下面兩張卡：「還有兩個小地方：6:1 說『你們』，6:2 開始變成『你』，耶穌對大家說，也對你一個人說。耶穌說『你施捨的時候』，不是『如果你施捨』：照顧有需要的人，本來就是跟隨耶穌的人每天會做的事。」</p>
+    <p><span class="nk nk-go">轉場</span>「所以重點不是要不要做，而是為什麼做。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿的整理：5:21–48 講門徒怎麼對待鄰舍；6:1–18 轉到門徒怎麼在上帝面前敬虔。三段平行的句型從經文本身就看得到：6:2、6:5、6:16 都有「假冒為善的人」和「他們已經得了他們的賞賜」，6:4、6:6、6:18 都是「你父在暗中察看，必然報答你」。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>6:1「你們要小心」原文是複數（προσέχετε），6:2「你施捨的時候」是單數；和合本也分成「你們」「你」。「的時候」原文 ὅταν（每當）。原稿另外提到第一世紀沒有政府的社會福利，會堂和群體的賙濟是窮人的活路；這是一般的理解，沒有附出處，講的時候帶過就好。</p>
+  </aside>
+</section>
+
+<!-- 12 · chocolate -->
+<section class="slide" data-title="第3話 實心巧克力">
+  <div class="page">
+    <header class="hd"><span class="ep">第3話</span><h2>「善事」原文是「義」</h2><span class="ref">6:1 · 比喻</span></header>
+    <div class="cols grow" style="--c:.8fr 1.6fr">
+      <div class="stack" style="justify-content:center;gap:20px">
+        <div class="word"><span class="gk">δικαιοσύνη</span><span class="tr">dikaiosynē · 義</span></div>
+        <p class="small">和合本 6:1 譯作「善事」，原文是「義」：在上帝面前對的事，而且是活出來的，不只是做給人看的。</p>
+        <p class="small">耶穌在 5:20 說過：你們的義，要勝過文士和法利賽人的義。</p>
+      </div>
+      <div class="vsgrid">
+        <div class="pn cmp gray">
+          <h3 class="pn-h">空心巧克力</h3>
+          <svg class="choc" viewBox="0 0 300 200" role="img" aria-label="包著亮晶晶金箔的巧克力球，切開裡面是空的，還有發霉的綠點">
+            <path d="M40 150 Q30 90 70 60 L90 80 Q66 110 80 150Z" fill="#E8C547" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M54 92 l10 -6 M60 120 l12 -4" stroke="#FFF6CF" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="170" cy="110" r="70" fill="#6B3E22" stroke="#17171F" stroke-width="4"/>
+            <circle cx="170" cy="110" r="52" fill="#F3E6CF" stroke="#17171F" stroke-width="3"/>
+            <g fill="#7BB661" stroke="#17171F" stroke-width="1.5"><circle cx="150" cy="128" r="6"/><circle cx="168" cy="140" r="4"/><circle cx="186" cy="126" r="7"/><circle cx="160" cy="92" r="3.5"/></g>
+            <path d="M245 40 l6 -12 l6 12 l12 6 l-12 6 l-6 12 l-6 -12 l-12 -6z" fill="#FFE047" stroke="#17171F" stroke-width="2" stroke-linejoin="round"/>
+            <text x="14" y="34" class="svgsfx" font-size="28" fill="#E5383B">空的?!</text>
+          </svg>
+          <p>包裝超華麗、亮晶晶，咬下去卻是空的，甚至發霉。</p>
+        </div>
+        <div class="vs-mark" aria-hidden="true">VS</div>
+        <div class="pn cmp warm">
+          <h3 class="pn-h">實心巧克力</h3>
+          <svg class="choc" viewBox="0 0 300 200" role="img" aria-label="切開的巧克力球，裡面整顆都是巧克力，中間有一顆愛心">
+            <circle cx="150" cy="110" r="70" fill="#6B3E22" stroke="#17171F" stroke-width="4"/>
+            <circle cx="150" cy="110" r="52" fill="#8B5530" stroke="#17171F" stroke-width="2"/>
+            <path d="M118 96 Q150 84 182 100 M114 124 Q150 112 186 128" fill="none" stroke="#A86B3C" stroke-width="5" stroke-linecap="round"/>
+            <use href="#heart" x="134" y="96" width="32" height="29" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/>
+            <text x="150" y="30" text-anchor="middle" class="svgsfx" font-size="26" fill="#2E9E6B">裡外一樣!</text>
+          </svg>
+          <p>從裡到外都是巧克力：外面做的善事，和裡面的動機一致。</p>
+        </div>
+      </div>
+    </div>
+    <p class="foot-line">耶穌要的門徒，是從裡到外都「實心」的人。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：知道 6:1 的「善事」原文是「義」，用巧克力比喻表裡一致。</p>
+    <p><span class="nk nk-say">說</span>「和合本 6:1 翻成『善事』，原文是『義』，就是在上帝面前對的事。馬太福音講的義，不只是知道對錯，是真的活出來。」</p>
+    <p><span class="nk nk-say">說</span>指左右兩邊：「有些巧克力包裝超漂亮、亮晶晶，咬下去卻是空心的，甚至發霉。耶穌要的門徒，是從裡到外都是『實心巧克力』的人：外面做的善事，和裡面的動機一樣。」</p>
+    <p><span class="nk nk-ask">問</span>「你覺得自己最近比較像哪一種？」在心裡想就好。</p>
+    <p><span class="nk nk-go">轉場</span>「空心巧克力的人，在做什麼？耶穌用了一個劇場的字。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>δικαιοσύνη（dikaiosynē）：義，在上帝面前蒙悅納的事（資料：biblehub 編號 1343）。6:1 現代的校勘本作「義」，傳統的公認本（Textus Receptus）作「施捨」（ἐλεημοσύνη），和合本譯「善事」（資料：biblehub 馬太福音 6:1 經文對照）。原稿說馬太福音的「義」包含具體的行動和「立約的忠誠」，並承接 5:20。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>巧克力是原稿的比喻，講的時候說清楚是比喻。</p>
+  </aside>
+</section>
+
+<!-- 13 · stage -->
+<section class="slide" data-title="第3話 停掉你的內心舞台劇">
+  <div class="page">
+    <header class="hd"><span class="ep">第3話</span><h2>停掉你的內心舞台劇</h2><span class="ref">6:1–2</span></header>
+    <div class="cols grow" style="--c:1.1fr 1fr">
+      <div class="pn stage">
+        <svg class="scn" viewBox="0 0 600 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="舞台上一個孩子在聚光燈下把錢投進愛心箱，台下的觀眾舉著手機拍">
+          <rect width="600" height="420" fill="#22305E"/>
+          <path d="M268 0 H332 L440 300 H160Z" fill="#FFE047" opacity=".42"/>
+          <rect x="0" y="292" width="600" height="40" fill="#8A5A2B" stroke="#17171F" stroke-width="4"/>
+          <path d="M0 0 H96 Q70 150 110 300 H0Z M600 0 H504 Q530 150 490 300 H600Z" fill="#E5383B" stroke="#17171F" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M40 0 Q30 150 60 296 M560 0 Q570 150 540 296" fill="none" stroke="#B3262B" stroke-width="5"/>
+          <rect x="0" y="0" width="600" height="30" fill="#B3262B" stroke="#17171F" stroke-width="4"/>
+          <rect x="338" y="226" width="78" height="66" fill="#FFFFFF" stroke="#17171F" stroke-width="4"/>
+          <rect x="356" y="232" width="42" height="8" fill="#17171F"/>
+          <text x="377" y="272" text-anchor="middle" class="svgt" font-size="18" fill="#E5383B">愛心箱</text>
+          <g fill="#11183A">
+            <circle cx="60" cy="372" r="30"/><rect x="26" y="392" width="68" height="40" rx="14"/>
+            <circle cx="170" cy="380" r="28"/><rect x="138" y="398" width="64" height="40" rx="14"/>
+            <circle cx="290" cy="376" r="30"/><rect x="256" y="396" width="68" height="40" rx="14"/>
+            <circle cx="410" cy="380" r="28"/><rect x="378" y="398" width="64" height="40" rx="14"/>
+            <circle cx="530" cy="372" r="30"/><rect x="496" y="392" width="68" height="40" rx="14"/>
+          </g>
+          <g fill="#D3E9FF" stroke="#17171F" stroke-width="2.5"><rect x="88" y="332" width="20" height="32" rx="3"/><rect x="314" y="334" width="20" height="32" rx="3"/><rect x="430" y="340" width="20" height="32" rx="3"/><rect x="190" y="342" width="20" height="32" rx="3"/></g>
+        </svg>
+        <i class="chr" data-c="you" data-e="set" style="--w:136px"></i>
+        <div class="think">（大家有看到我嗎？）</div>
+        <span class="sfx" style="font-size:34px;left:18px;top:46px;transform:rotate(-8deg);color:var(--hi)">啪啪啪！</span>
+      </div>
+      <div class="stack" style="justify-content:center;gap:16px">
+        <div class="wpair">
+          <div class="word"><span class="gk">θεάομαι</span><span class="tr">theaomai · 觀看、看戲</span><p>6:1「故意叫他們<b>看見</b>」：像看一場表演。</p></div>
+          <div class="word"><span class="gk">ὑποκριτής</span><span class="tr">hypokritēs · 舞台演員</span><p>6:2「<b>假冒為善</b>的人」：本來是指演員。</p></div>
+        </div>
+        <p class="small">做的是對的事，眼睛卻一直盯著觀眾席。</p>
+        <p class="small">耶穌責備的不只是「說一套做一套」，還有一種更隱藏的：<b>為了掌聲、為了好人設，去做對的事</b>，讓善事變成一場公關秀。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：用兩個字（看戲、演員）講出耶穌責備的是什麼。</p>
+    <p><span class="nk nk-say">說</span>「6:1『故意叫他們看見』，這個『看見』跟『劇場』有關，是看表演的那種看。」</p>
+    <p><span class="nk nk-say">說</span>「6:2『假冒為善的人』，這個字在希臘文本來就是指舞台上的演員。」</p>
+    <p><span class="nk nk-say">說</span>指左邊：「他做的是好事：捐錢。可是眼睛一直盯著台下：大家有看到嗎？」</p>
+    <p><span class="nk nk-say">說</span>「耶穌責備的，不只是說一套做一套，還有一種更隱藏的：為了掌聲、為了好人設，去做對的事。好事變成一場公關秀。」</p>
+    <p><span class="nk nk-ask">問</span>「你心裡有沒有一個小舞台？什麼時候最想被看見？」在心裡想。</p>
+    <p><span class="nk nk-go">轉場</span>「演員演完戲，會拿到什麼？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>θεάομαι（theaomai）：HELPS 辭典說它來自「注視一場表演」，同字根的 θέατρον 是英文 theatre 的字根；Thayer 說這個字在希臘文作品裡常用來指公開的表演（資料：biblehub 編號 2300）。ὑποκριτής（hypokritēs）：本來是舞台演員，引申為假裝的人（資料：biblehub 編號 5273 的 Strong’s、Thayer）。</p>
+  </aside>
+</section>
+
+<!-- 14 · receipt -->
+<section class="slide" data-title="第3話 已經得了他們的賞賜">
+  <div class="page">
+    <header class="hd"><span class="ep">第3話</span><h2>他們已經得了他們的賞賜</h2><span class="ref">6:2</span></header>
+    <div class="cols grow" style="--c:1fr 1.1fr">
+      <div class="post">
+        <div class="post-h"><span class="av"></span><span>愛心大使阿明</span></div>
+        <div class="post-img">
+          <i class="chr" data-c="you" data-e="happy" style="--w:118px"></i>
+          <svg viewBox="0 0 120 90" style="width:120px;margin-bottom:10px" role="img" aria-label="一疊便當盒"><g stroke="#17171F" stroke-width="3"><rect x="10" y="56" width="100" height="26" fill="#FFFFFF"/><rect x="16" y="32" width="88" height="26" fill="#FFE047"/><rect x="22" y="8" width="76" height="26" fill="#FFFFFF"/></g><path d="M10 69 H110 M16 45 H104 M22 21 H98" stroke="#E5383B" stroke-width="3"/></svg>
+          <span class="sfx" style="position:absolute;left:12px;top:10px;font-size:26px;color:var(--hi)">#做好事</span>
+        </div>
+        <p class="post-t">今天去送愛心便當！大家記得按讚分享～</p>
+        <div class="post-f"><svg viewBox="0 0 24 22" aria-hidden="true"><use href="#heart" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/></svg><span class="likes" id="likeN">0</span><span style="color:var(--mute)">個讚</span><span class="grow"></span><button class="btn primary" id="postBtn">發文！</button><button class="btn" id="postReset">重來</button></div>
+      </div>
+      <div class="stack" style="justify-content:center;gap:16px">
+        <div class="word"><span class="gk">ἀπέχω</span><span class="tr">apechō · 已經全數收到</span></div>
+        <p class="small">在當時的收據上，這個字就是「款項已經全部收到」。為了人的稱讚做善事，別人拍手、按讚的那一刻，帳就結清了。</p>
+        <div class="rcpt" id="rcpt">
+          <h3>收據</h3>
+          <dl><dt>項目</dt><dd>一件做給人看的善事</dd><dt>收到</dt><dd id="rcLikes">讚 ×＿＿</dd><dt>狀態</dt><dd id="rcState">＿＿</dd><dt>天父那邊的餘額</dt><dd class="bal" id="rcBal">＿＿</dd></dl>
+          <div class="rstamp" aria-hidden="true">收訖<small>全額付清</small></div>
+        </div>
+      </div>
+    </div>
+    <p class="small" style="text-align:center">6:2「吹號」是誇張的說法，意思是大聲張揚。現代版的吹號：發文、限動、打卡。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：用收據體會「已經得了他們的賞賜」：掌聲一到手，帳就結清了。</p>
+    <p><span class="nk nk-say">說</span>「6:2 先說：『不可在你前面吹號。』這是誇張的說法，就是大聲張揚。現代版的吹號是什麼？發文、限動、打卡。」</p>
+    <p><span class="nk nk-say">說</span>按「發文！」，讓讚數跳上去：「哇，128 個讚！」</p>
+    <p><span class="nk nk-say">說</span>「6:2 接著說：『他們已經得了他們的賞賜。』這個『已經得了』，在當時的收據上，就是『款項已經全部收到』。」</p>
+    <p><span class="nk nk-say">說</span>指收據上的章：「別人拍手、按讚的那一刻，帳就結清了。那是他們唯一拿得到的薪水，在天父那邊，餘額是 0。」</p>
+    <p><span class="nk nk-stop">停</span>停 2 秒。</p>
+    <p><span class="nk nk-ask">問</span>「如果做好事只是為了那 128 個讚，你覺得划算嗎？」</p>
+    <p><span class="nk nk-go">轉場</span>「那要怎麼做才對？耶穌說：『不要叫左手知道右手所做的。』」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>ἀπέχω（apechō）：在希臘文的商業收據上，是「已全數收到」的固定用語（資料：Deissmann, Light from the Ancient East；Barclay 的馬太福音注釋也這樣解釋）。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「吹號」：多數註釋書認為是比喻的說法，找不到當時真的吹號施捨的記載；也有人說聖殿裡收奉獻的箱子形狀像號角（資料：biblehub 馬太福音 6:2 的註釋，例如 Ellicott、Vincent、Cambridge）。講的時候說「誇張的說法」就好。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>貼文、阿明、128 個讚都是虛構的例子；「重來」可以讓收據回到空白。</p>
+  </aside>
+</section>
+
+<!-- 15 · chapter 4 -->
+<section class="slide chap" data-title="第4話 扉頁：聚光燈打在誰身上" data-skip="1">
+  <div class="page">
+    <div class="chap-grid grow">
+      <div class="pn chap-art">
+        <div class="chap-box"><span class="chap-lbl">釋經 · 第二段</span><p class="chap-ep">第4話</p><h2 class="chap-t" style="font-size:62px">聚光燈<br>打在誰身上</h2><p class="chap-sub">左手不知道右手，和「照在人前」的光</p></div>
+        <svg class="chap-ico" viewBox="0 0 80 80" aria-hidden="true"><use href="#icoSpot"/></svg>
+      </div>
+      <div class="chap-side">
+        <div class="chap-verse"><p class="chap-ref">馬太福音 6:3</p><p class="v md"><sup>3</sup>你施捨的時候，<mark>不要叫左手知道右手所做的</mark>，</p><p class="chap-ref">馬太福音 5:16</p><p class="v md"><sup>16</sup>你們的光也當這樣照在人前，<mark>叫他們看見你們的好行為</mark>，便將榮耀歸給你們在天上的父。</p></div>
+        <div class="keys-box"><p class="keys-h">這一話會看到</p><ol class="keys"><li><span>「不要叫左手知道右手所做的」<small>　6:3</small></span></li><li><span>5:16 和 6:1 衝突嗎？<small>　5:16、6:1</small></span></li><li><span>現代版的吹號</span></li><li class="illus"><span>發文前健檢</span></li></ol></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：進入第二段（6:3，以及 5:16 和 6:1 的比較）。</p>
+    <p><span class="nk nk-say">說</span>「第 4 話：聚光燈打在誰身上。三個問題：左手怎麼會知道右手？耶穌前面不是叫我們發光嗎？還有，現代版的吹號長什麼樣子？」</p>
+  </aside>
+</section>
+
+<!-- 16 · left hand -->
+<section class="slide" data-title="第4話 左手不知道右手">
+  <div class="page">
+    <header class="hd"><span class="ep">第4話</span><h2>不要叫左手知道右手所做的</h2><span class="ref">6:3</span></header>
+    <div class="cols grow" style="--c:1.1fr 1fr">
+      <div class="pn lrhand flipbox">
+        <svg class="hands-art" viewBox="0 0 520 300" role="img" aria-label="右手悄悄把信封放進箱子，左手舉著寫有好人分加一百的計分牌">
+          <rect x="300" y="196" width="140" height="94" fill="#FFFFFF" stroke="#17171F" stroke-width="4"/>
+          <rect x="330" y="188" width="80" height="12" fill="#17171F"/>
+          <use href="#heart" x="352" y="226" width="36" height="33" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/>
+          <rect x="430" y="70" width="100" height="56" fill="#2A4BD7" stroke="#17171F" stroke-width="4"/>
+          <rect x="376" y="64" width="62" height="66" rx="22" fill="#FFDDBF" stroke="#17171F" stroke-width="4"/>
+          <ellipse cx="384" cy="70" rx="14" ry="10" fill="#FFDDBF" stroke="#17171F" stroke-width="4" transform="rotate(-20 384 70)"/>
+          <g transform="rotate(-6 368 150)"><use href="#env" x="336" y="120" width="66" height="44"/></g>
+          <path d="M366 172 v14 M354 176 l6 10 M378 176 l-6 10" stroke="#17171F" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+          <text x="470" y="160" text-anchor="middle" class="svgt" font-size="20" fill="#17171F">右手</text>
+          <rect x="-10" y="186" width="110" height="56" fill="#2A4BD7" stroke="#17171F" stroke-width="4"/>
+          <rect x="92" y="178" width="62" height="70" rx="22" fill="#FFDDBF" stroke="#17171F" stroke-width="4"/>
+          <rect x="118" y="70" width="12" height="114" fill="#8A5A2B" stroke="#17171F" stroke-width="3"/>
+          <rect x="20" y="14" width="210" height="72" rx="6" fill="#FFFFFF" stroke="#17171F" stroke-width="4"/>
+          <text x="125" y="46" text-anchor="middle" class="svgt" font-size="20" fill="#17171F">好人分</text>
+          <text class="hide-on svgsfx" x="125" y="76" text-anchor="middle" font-size="30" fill="#E5383B">+100</text>
+          <text class="show-on" x="125" y="76" text-anchor="middle" font-family="Noto Sans TC, PingFang TC, sans-serif" font-weight="900" font-size="22" fill="#2E9E6B">不計分</text>
+          <g class="show-on"><path d="M24 18 L226 82 M226 18 L24 82" stroke="#E5383B" stroke-width="7" stroke-linecap="round" opacity=".85"/></g>
+          <text x="58" y="276" text-anchor="middle" class="svgt" font-size="20" fill="#17171F">左手</text>
+        </svg>
+        <div class="btns"><button class="btn primary" data-flip aria-pressed="false"><span class="off-only">戒掉自我表揚</span><span class="on-only">再看一次</span></button></div>
+      </div>
+      <div class="stack" style="justify-content:center;gap:18px">
+        <p class="cap big">這也是誇張的說法：不是要你幫街友時戴面罩，也不是不能留捐款收據。</p>
+        <p class="small">耶穌要拆掉的，是心裡的<b>「自我表揚」</b>。</p>
+        <p class="small">伸手幫人的時候，單純出於對神的愛、對人的憐憫。連自己都不在心裡替自己打分數、刷存在感。</p>
+        <div class="think" style="align-self:flex-start;margin-left:20px">（我好棒，快記下來……）</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：知道 6:3 是誇飾，要戒掉的是心裡的自我表揚。</p>
+    <p><span class="nk nk-ask">問</span>「左手真的會『知道』右手在做什麼嗎？」大家會笑。</p>
+    <p><span class="nk nk-say">說</span>「這是誇張的說法。耶穌不是叫你去幫街友的時候要戴面罩，也不是說不能留捐款收據。」</p>
+    <p><span class="nk nk-say">說</span>指左手的計分牌：「耶穌要拆掉的，是心裡的這塊計分牌：『我好棒，好人分加 100。』」按「戒掉自我表揚」。</p>
+    <p><span class="nk nk-say">說</span>「伸手幫人的時候，單純因為愛上帝、在意對方的需要，連自己都不在心裡替自己打分數、刷存在感。」</p>
+    <p><span class="nk nk-go">轉場</span>「可是等一下，耶穌前面不是說，要讓人看見我們的好行為嗎？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>6:3 是誇飾，這是原稿的說法；面罩、收據兩個例子也是原稿的。</p>
+  </aside>
+</section>
+
+<!-- 17 · 5:16 vs 6:1 -->
+<section class="slide" data-title="第4話 5:16 和 6:1 打架了嗎">
+  <div class="page">
+    <header class="hd"><span class="ep">第4話</span><h2>5:16 和 6:1 打架了嗎？</h2><span class="ref">5:16 · 6:1</span></header>
+    <div class="vsgrid grow">
+      <div class="pn cmp warm">
+        <h3 class="pn-h">5:16 照在人前</h3>
+        <svg class="spot" viewBox="0 0 300 170" role="img" aria-label="山上的小城發出光，光往上指向天上">
+          <path d="M150 6 L120 70 H180Z" fill="#FFE047" opacity=".5"/>
+          <text x="150" y="30" text-anchor="middle" class="svgt" font-size="16" fill="#17171F">榮耀歸給天父</text>
+          <path d="M150 60 V40 M140 48 L150 38 L160 48" fill="none" stroke="#E5383B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M10 166 Q150 60 290 166Z" fill="#8FC79E" stroke="#17171F" stroke-width="3"/>
+          <g stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"><path d="M112 118 h22 v-18 l-11 -10 l-11 10z" fill="#FFF6CF"/><path d="M138 112 h26 v-24 l-13 -12 l-13 12z" fill="#FFFFFF"/><path d="M168 118 h22 v-18 l-11 -10 l-11 10z" fill="#FFF6CF"/></g>
+          <g fill="#FFE047"><rect x="120" y="104" width="6" height="7"/><rect x="148" y="94" width="6" height="8"/><rect x="176" y="104" width="6" height="7"/></g>
+        </svg>
+        <blockquote class="vs sm">叫他們看見你們的好行為，便將榮耀歸給你們在天上的父。<cite>馬太福音 5:16</cite></blockquote>
+        <p>整個人的品格和生活。像山上的城，真實的生命自然會發光，結果是人把榮耀歸給天父。</p>
+      </div>
+      <div class="vs-mark" aria-hidden="true">VS</div>
+      <div class="pn cmp gray">
+        <h3 class="pn-h">6:1 故意叫人看見</h3>
+        <svg class="spot" viewBox="0 0 300 170" role="img" aria-label="聚光燈打在一個孩子身上，他舉著寫有看我的牌子">
+          <path d="M150 0 L104 150 H196Z" fill="#FFE047" opacity=".55"/>
+          <rect x="136" y="0" width="28" height="16" fill="#3C3F52" stroke="#17171F" stroke-width="2.5"/>
+          <path d="M60 156 H240" stroke="#17171F" stroke-width="3"/>
+          <use href="#kid" x="128" y="88" width="44" height="72"/>
+          <rect x="176" y="70" width="70" height="34" fill="#FFFFFF" stroke="#17171F" stroke-width="2.5"/>
+          <path d="M184 104 L178 130" stroke="#8A5A2B" stroke-width="4"/>
+          <text x="211" y="94" text-anchor="middle" class="svgt" font-size="18" fill="#E5383B">看我！</text>
+        </svg>
+        <blockquote class="vs sm">不可將善事行在人的面前，故意叫他們看見。<cite>馬太福音 6:1</cite></blockquote>
+        <p>做敬虔的事時，刻意找鏡頭、求曝光。目的是讓人稱讚自己。</p>
+      </div>
+    </div>
+    <p class="foot-line">關鍵在聚光燈打在誰身上：照亮天父，不必刻意躲藏；照亮自己的人設，就收起吹號的衝動。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：解開 5:16 和 6:1 看起來的矛盾：關鍵在聚光燈打在誰身上。</p>
+    <p><span class="nk nk-say">說</span>「有人會問：5:16 說『叫他們看見你們的好行為』，6:1 又說『不可……故意叫他們看見』，耶穌是不是說反了？」</p>
+    <p><span class="nk nk-say">說</span>指左邊：「5:16 講的是整個人的生活，像建在山上的城，真實的生命自然會發光，結果是別人把榮耀歸給天父。」</p>
+    <p><span class="nk nk-say">說</span>指右邊：「6:1 講的是做敬虔的事時，刻意找鏡頭，目的是讓別人稱讚自己。」</p>
+    <p><span class="nk nk-say">說</span>「差別在聚光燈打在誰身上。照亮天父，就不用刻意躲起來；照亮自己的人設，就收起吹號的衝動。」</p>
+    <p><span class="nk nk-ask">問</span>「你最近做的一件好事，聚光燈打在誰身上？」在心裡想。</p>
+    <p><span class="nk nk-go">轉場</span>「那在 IG 分享自己去當志工，到底可不可以？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「山上的城」出自 5:14「城造在山上是不能隱藏的」。兩處經文的比較是原稿的整理（原稿第二部分第 3 點）。</p>
+  </aside>
+</section>
+
+<!-- 18 · modern trumpet -->
+<section class="slide" data-title="第4話 現代版的吹號">
+  <div class="page">
+    <header class="hd"><span class="ep">第4話</span><h2>現代版的吹號</h2><span class="ref">討論 ②</span></header>
+    <div class="cols grow" style="--c:.95fr 1.1fr">
+      <div class="pn feed">
+        <p class="pn-h">哪一則像在街上吹號？</p>
+        <div class="mini"><span class="av" style="background:var(--hi)"></span><b>海邊撿垃圾小隊</b><p>今天淨灘撿了三大袋！一起愛護海洋。</p><span class="lk">♥ 32</span></div>
+        <div class="mini"><span class="av" style="background:var(--rose)"></span><b>愛心大使阿明</b><p>送街友便當，記得按讚分享，讓大家看看我有多用心！</p><span class="lk">♥ 1,024</span></div>
+        <div class="mini"><span class="av" style="background:var(--sky)"></span><b>教會青少契</b><p>週六報佳音缺人手，歡迎一起來唱歌！</p><span class="lk">♥ 15</span></div>
+        <p class="cap" style="font-size:var(--fs-tiny)">光看貼文，其實看不出背後的心。</p>
+      </div>
+      <div class="stack" style="gap:16px">
+        <div class="ask sm"><span class="ask-tag">分享</span>在 IG、Threads、TikTok、YouTube 的時代，哪些行為像現代版的「在街上吹號」？<span class="q2">基督徒在社群分享自己當志工，什麼時候是 <mark>5:16 為主發光</mark>？什麼時候會滑向 <mark>6:1 賺掌聲</mark>？</span></div>
+        <p class="check-h">發文前健檢</p>
+        <ul class="tasks tight">
+          <li><button class="task" aria-pressed="false"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="#2E9E6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>如果只有 3 個讚、甚至沒人理，我還覺得這件事有意義嗎？</b></span></button></li>
+          <li><button class="task" aria-pressed="false"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="#2E9E6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>我想讓大家關心這件事、認識神？還是想讓大家覺得我很有愛心？</b></span></button></li>
+          <li><button class="task" aria-pressed="false"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="#2E9E6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>被我幫助的人，願意被拍、被公開嗎？</b></span></button></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：討論原稿第 2 題，學會一個誠實的自我檢查，不是把社群媒體講成壞東西。</p>
+    <p><span class="nk nk-ask">問</span>指左邊三則貼文：「你覺得哪一則比較像『在街上吹號』？為什麼？」舉手或自願說。</p>
+    <p><span class="nk nk-say">說</span>「其實光看貼文看不出來。同一則貼文，背後的心可能完全不一樣：淨灘那則，可能是想邀更多人一起去；報佳音那則，也可能只是想被誇。」</p>
+    <p><span class="nk nk-ask">問</span>唸右邊的兩個問題。先跟旁邊的人聊 1 分鐘，再請自願的人說。</p>
+    <p><span class="nk nk-say">說</span>點「發文前健檢」，一題一題打勾：「下次發文前，問自己這三題。」</p>
+    <p><span class="nk nk-go">轉場</span>「如果做了好事，都沒有人知道呢？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿給帶領者的提示：不要一味妖魔化社群媒體，鼓勵他們提出誠實的自我檢視指標。健檢的前兩題是原稿的例子；第三題「被我幫助的人願意被公開嗎？」是簡報加的，接回故事裡的尊嚴。左邊三則貼文是虛構的。</p>
+    <p><span class="nk nk-warn">注意</span>不要拿班上同學真實的貼文來討論。</p>
+  </aside>
+</section>
+
+<!-- 19 · chapter 5 -->
+<section class="slide chap" data-title="第5話 扉頁：唯一的觀眾" data-skip="1">
+  <div class="page">
+    <div class="chap-grid grow">
+      <div class="pn chap-art">
+        <div class="chap-box"><span class="chap-lbl">釋經 · 第三段</span><p class="chap-ep">第5話</p><h2 class="chap-t">唯一的觀眾</h2><p class="chap-sub">你父在暗中察看，必然報答你</p></div>
+        <svg class="chap-ico" viewBox="0 0 80 80" aria-hidden="true"><use href="#icoSecret"/></svg>
+      </div>
+      <div class="chap-side">
+        <div class="chap-verse"><p class="chap-ref">馬太福音 6:4</p><p class="v"><sup>4</sup>要叫你施捨的事行在暗中。你父<mark>在暗中察看</mark>，<mark>必然報答你</mark>。</p></div>
+        <div class="keys-box"><p class="keys-h">這一話會看到</p><ol class="keys"><li><span>「在暗中察看」<small>　6:4</small></span></li><li><span>「必然報答你」<small>　6:4</small></span></li><li><span>最不張揚的聖誕禮物<small>　路加福音 2:7</small></span></li><li class="illus"><span>三個白色信封</span></li></ol></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：進入第三段（6:4）。</p>
+    <p><span class="nk nk-say">說</span>「第 5 話：唯一的觀眾。兩個關鍵詞：『在暗中察看』、『必然報答你』，最後還有一份最不張揚的聖誕禮物。」</p>
+  </aside>
+</section>
+
+<!-- 20 · seen in secret -->
+<section class="slide" data-title="第5話 動機健檢室">
+  <div class="page">
+    <header class="hd"><span class="ep">第5話</span><h2>你父在暗中察看</h2><span class="ref">6:4 · 討論 ③</span></header>
+    <div class="cols grow" style="--c:.9fr 1.15fr">
+      <div class="pn secret">
+        <span class="beam" aria-hidden="true"></span>
+        <p class="cap">放學後的教室，沒有人看見……</p>
+        <div class="think">（沒有人知道是我……有一點點失落？）</div>
+        <div class="row">
+          <i class="chr" data-c="you" data-e="smile" style="--w:120px"></i>
+          <svg class="desk" viewBox="0 0 200 140" role="img" aria-label="同學的書桌上放著一張畫愛心的小紙條和一盒牛奶">
+            <rect x="10" y="60" width="180" height="16" fill="#C9A26B" stroke="#17171F" stroke-width="3"/>
+            <path d="M24 76 V138 M176 76 V138" stroke="#17171F" stroke-width="5"/>
+            <g transform="rotate(-8 60 46)"><rect x="34" y="30" width="54" height="34" fill="#FFFFFF" stroke="#17171F" stroke-width="2.5"/><use href="#heart" x="52" y="38" width="18" height="16" fill="#E5383B" stroke="#17171F" stroke-width="1"/></g>
+            <rect x="120" y="22" width="32" height="40" fill="#D3E9FF" stroke="#17171F" stroke-width="2.5"/><path d="M120 22 L136 10 L152 22" fill="#FFFFFF" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/><text x="136" y="48" text-anchor="middle" class="svgt" font-size="10" fill="#2A4BD7">牛奶</text>
+          </svg>
+        </div>
+      </div>
+      <div class="stack" style="gap:14px">
+        <p class="small">「察看」原文是現在分詞（βλέπων）：祂一直在看，不是偶爾瞄一眼。</p>
+        <blockquote class="vs" style="font-size:var(--fs-small)">耶和華不像人看人：人是看外貌；耶和華是看內心。<cite>撒母耳記上 16:7</cite></blockquote>
+        <div class="ask sm"><span class="ask-tag">動機健檢室</span>悄悄幫了別人，結果完全沒人知道、也沒人誇你，你心裡最真實的反應是什麼？會有點失落嗎？<span class="q2">耶穌說「你父在暗中察看，必然報答你」，這句話對這種失落有什麼幫助？</span></div>
+        <div class="flipbox">
+          <button class="radar" data-flip aria-pressed="false">
+            <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M12 48 Q6 24 26 12 L48 40 Q30 56 12 48Z" fill="#D3E9FF" stroke="#17171F" stroke-width="3" stroke-linejoin="round"/><path d="M30 30 L44 16" stroke="#17171F" stroke-width="3"/><circle cx="46" cy="14" r="4" fill="#E5383B" stroke="#17171F" stroke-width="2"/><path d="M22 52 L18 58 H40 L36 50" fill="#8C8A99" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            <span><span class="off-only">被看見雷達：對準同學的眼光</span><span class="on-only">被看見雷達：對準天父</span><small>點一下，把雷達轉個方向</small></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：討論原稿第 3 題，把「想被看見」的雷達，轉向天父。</p>
+    <p><span class="nk nk-say">說</span>指左邊：「你在同學桌上偷偷留了一張鼓勵紙條和一盒牛奶。沒有人知道，也沒有人誇你。」</p>
+    <p><span class="nk nk-ask">問</span>唸「動機健檢室」的第一個問題：「老實說，你心裡最真實的反應是什麼？會有點失落嗎？」安靜 20 秒在心裡想，再請自願的人說。</p>
+    <p><span class="nk nk-say">說</span>「會失落很正常。想被看見是人性，不是丟臉的事。」</p>
+    <p><span class="nk nk-say">說</span>「6:4『你父在暗中察看』，『察看』原文的意思是一直在看：上帝不是偶爾瞄一眼，是時時刻刻都看著你。撒母耳記上說：人是看外貌，耶和華是看內心。」</p>
+    <p><span class="nk nk-say">說</span>按「被看見雷達」：「重點是把想被看見的雷達，從一直在變的同學眼光，慢慢轉向那位一直看著你、真正懂你的天父。」</p>
+    <p><span class="nk nk-ask">問</span>第二個問題：「這句話，對那種失落有什麼幫助？」自願分享。</p>
+    <p><span class="nk nk-go">轉場</span>「天父看見了，然後呢？『必然報答你。』還記得白色信封嗎？故事還沒講完。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>βλέπων（blepōn）是現在分詞，表示持續在看（資料：biblehub 馬太福音 6:4 的經文分析）。原稿給帶領者的提示：接納青少年的誠實，渴望被看見是人性，不是可恥的事；重點在把雷達從變動不居的同學眼光，校準到時時刻刻注視我們、真正懂我們的天父。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿的整理：6:1–18 一共提到十次「父」（6:1、6:4、6:6 兩次、6:8、6:9、6:14、6:15、6:18 兩次），整段把「天上的父」和「地上的觀眾」對比起來。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>左邊的情境是虛構的例子。天父用光呈現，不畫成人物。</p>
+  </aside>
+</section>
+
+<!-- 21 · ending -->
+<section class="slide" data-title="第5話 白色信封，故事還沒完">
+  <div class="page">
+    <header class="hd"><span class="ep">第5話</span><h2>白色信封，故事還沒完</h2><span class="ref">真實故事 ④</span></header>
+    <div class="cols grow flipbox" style="--c:1fr 1fr">
+      <div class="pn ending">
+        <svg class="scene" viewBox="0 0 400 300" role="img" aria-label="夜裡的聖誕樹，樹上掛著一個白色信封；按下聖誕節早晨後，旁邊多了三個信封">
+          <rect x="0" y="262" width="400" height="38" fill="#2A2F55"/>
+          <use href="#xtree" x="110" y="10" width="180" height="252"/>
+          <circle cx="210" cy="150" r="22" fill="#FFF6CF" opacity=".55"/>
+          <g transform="rotate(-8 210 150)"><use href="#env" x="190" y="137" width="40" height="27"/></g>
+          <g class="show-on"><circle cx="160" cy="196" r="20" fill="#FFF6CF" opacity=".5"/><circle cx="250" cy="200" r="20" fill="#FFF6CF" opacity=".5"/><circle cx="178" cy="112" r="18" fill="#FFF6CF" opacity=".5"/></g>
+          <g class="show-on pop"><g transform="rotate(10 160 196)"><use href="#env" x="142" y="184" width="36" height="24"/></g></g>
+          <g class="show-on pop"><g transform="rotate(-12 250 200)"><use href="#env" x="232" y="188" width="36" height="24"/></g></g>
+          <g class="show-on pop"><g transform="rotate(6 178 112)"><use href="#env" x="162" y="102" width="32" height="21"/></g></g>
+          <text class="hide-on svgt" x="14" y="30" font-size="20" fill="#FFFDF6">平安夜</text>
+          <text class="show-on svgt" x="14" y="30" font-size="20" fill="#FFE047">聖誕節早晨</text>
+        </svg>
+        <i class="chr off-only" data-c="nan" data-e="sad" style="--w:104px;position:absolute;left:14px;bottom:70px"></i>
+        <i class="chr on-only" data-c="nan" data-e="joy" style="--w:104px;position:absolute;left:14px;bottom:70px"></i>
+        <div class="btns"><button class="btn" data-flip aria-pressed="false"><span class="off-only">到了聖誕節早晨……</span><span class="on-only">回到平安夜</span></button></div>
+      </div>
+      <div class="stack" style="justify-content:center;gap:16px">
+        <p class="cap big">後來，麥克因為癌症過世了。那年聖誕節，南西傷心到幾乎沒力氣把聖誕樹擺出來。</p>
+        <p class="small">可是平安夜，她還是在樹上掛了一個白色信封。</p>
+        <p class="reveal off-only" style="color:var(--mute)">（按左邊的按鈕，看第二天早上發生了什麼。）</p>
+        <p class="reveal on-only">第二天早上，信封旁邊<b>多了三個</b>。家裡的三個孩子，各自為爸爸掛了一個，<b>彼此都不知道</b>。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：講完白色信封的結局，讓大家感受到暗中的施捨留下了什麼。</p>
+    <p><span class="nk nk-say">說</span>語氣放慢：「後來，麥克因為癌症過世了。那年聖誕節，南西還很難過，幾乎沒力氣把聖誕樹擺出來。可是平安夜，她還是在樹上掛了一個白色信封。」</p>
+    <p><span class="nk nk-stop">停</span>停 3 秒，再按「到了聖誕節早晨……」。</p>
+    <p><span class="nk nk-say">說</span>「第二天早上，樹上多了三個信封。家裡的三個孩子，各自為爸爸掛上去的，而且彼此都不知道。」</p>
+    <p><span class="nk nk-stop">停</span>讓大家安靜 3 秒。</p>
+    <p><span class="nk nk-go">轉場</span>「麥克和南西做了那麼多年的暗中施捨，沒有得到鄰居的掌聲。那他們得到了什麼？」</p>
+    <p><span class="nk nk-warn">注意</span>班上可能有失去家人的同學。講到過世時語氣溫和，不要停在細節上；課後如果有同學想聊，請同工陪他。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原文：麥克死於癌症；三個孩子「彼此都不知道」（unbeknownst to the others）各掛了一個信封（資料：heartlight.org 轉載全文）。原稿把這段放在開頭的故事裡，投影片移到這裡。</p>
+  </aside>
+</section>
+
+<!-- 22 · two rewards -->
+<section class="slide" data-title="第5話 兩種賞賜">
+  <div class="page">
+    <header class="hd"><span class="ep">第5話</span><h2>兩種賞賜</h2><span class="ref">6:2 · 6:4 · 討論 ④</span></header>
+    <div class="vsgrid grow">
+      <div class="pn cmp gray">
+        <h3 class="pn-h">人給的賞賜（6:2）</h3>
+        <svg class="ill" style="max-height:130px" viewBox="0 0 300 130" role="img" aria-label="一張蓋了收訖章的收據，餘額是零">
+          <rect x="80" y="8" width="140" height="114" fill="#FFFFFF" stroke="#17171F" stroke-width="3"/>
+          <path d="M96 32 H204 M96 52 H190 M96 72 H200" stroke="#DAD5C7" stroke-width="4" stroke-linecap="round"/>
+          <text x="104" y="106" class="svgt" font-size="16" fill="#17171F">餘額 0</text>
+          <g transform="rotate(-14 186 92)"><circle cx="186" cy="92" r="26" fill="none" stroke="#E5383B" stroke-width="4"/><text x="186" y="99" text-anchor="middle" class="svgt" font-size="18" fill="#E5383B">收訖</text></g>
+        </svg>
+        <p class="dir">已經收訖</p>
+        <p>掌聲一停，就結束了。在天父那邊的餘額：0。</p>
+      </div>
+      <div class="vs-mark" aria-hidden="true">VS</div>
+      <div class="pn cmp warm">
+        <h3 class="pn-h">天父的報答（6:4）</h3>
+        <svg class="ill" style="max-height:130px" viewBox="0 0 300 130" role="img" aria-label="發著光的禮物">
+          <g stroke="#E5C34A" stroke-width="5" stroke-linecap="round"><path d="M150 8 V22 M104 22 L114 34 M196 22 L186 34 M84 64 H98 M202 64 H216"/></g>
+          <circle cx="150" cy="80" r="46" fill="#FFF6CF"/>
+          <use href="#gift" x="112" y="44" width="76" height="76"/>
+          <use href="#heart" x="196" y="86" width="26" height="24" fill="#E5383B" stroke="#17171F" stroke-width="1.2"/>
+        </svg>
+        <p class="dir">必然報答你<span class="tr" style="margin-left:12px;font-family:'Noto Serif',serif">ἀποδίδωμι · apodidōmi · 回報</span></p>
+        <p>今生：良心的平安、生命的成長。永恆：不會朽壞的獎賞。</p>
+      </div>
+    </div>
+    <div class="cols" style="--c:1.5fr 1fr;align-items:center">
+      <div class="ask sm"><span class="ask-tag">分享</span>麥克過世那年，聖誕樹上多了三個白色信封。如果「天父的報答」不只是中樂透或考高分，你覺得麥克和南西多年來的暗中施捨，得到了什麼樣的賞賜？</div>
+      <p class="warn" style="align-self:center;margin:0;line-height:1.55;padding:10px 16px">提醒：我們不是為了賺獎賞才行善，那還是以自己為中心。賞賜，是感謝上帝的愛、單純付出時，自然跟著來的禮物。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：討論原稿第 4 題，比較「收訖」和「報答」。</p>
+    <p><span class="nk nk-say">說</span>指左邊：「人給的賞賜：已經收訖。掌聲一停，就沒了。」</p>
+    <p><span class="nk nk-say">說</span>指右邊：「天父的報答。6:4『報答』原文是回報、償還的意思。有今生的：良心的平安、生命的成長；也有永恆的：不會壞掉的獎賞。」</p>
+    <p><span class="nk nk-ask">問</span>唸下面的問題，跟旁邊的人聊 1 分鐘，再請自願的人說。</p>
+    <p><span class="nk nk-say">說</span>收斂：「他們贏得的不是鄰居的掌聲，而是整個家的改變、真實的喜樂，還有一份連死亡都奪不走的愛，傳到了孩子身上。」</p>
+    <p><span class="nk nk-say">說</span>指黃色提醒：「不過要記得：我們不是為了賺獎賞才行善，那還是以自己為中心。賞賜是我們感謝上帝的愛、單純付出時，自然跟著來的禮物。」</p>
+    <p><span class="nk nk-go">轉場</span>「我們之所以能這樣不求掌聲地給，源頭就在聖誕節。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>ἀποδίδωμι（apodidōmi）：償還、回報，字典層級的意思；6:4 是未來式「必然報答」。原稿給帶領者的提示：呼應今生的生命成長與永恆的價值。「不是為了賺獎賞」是原稿釋經裡的提醒。</p>
+  </aside>
+</section>
+
+<!-- 23 · manger -->
+<section class="slide" data-title="第5話 最不張揚的聖誕禮物">
+  <div class="page">
+    <header class="hd"><span class="ep">第5話</span><h2>最不張揚的聖誕禮物</h2><span class="ref">路加福音 2:7</span></header>
+    <div class="cols grow" style="--c:1fr 1.05fr">
+      <div class="pn manger">
+        <svg viewBox="0 0 500 360" role="img" aria-label="夜空下簡陋的馬廄，馬槽裡發出溫暖的光，天上有一顆星">
+          <path d="M420 34 L426 52 L446 54 L430 66 L436 86 L420 74 L404 86 L410 66 L394 54 L414 52Z" fill="#FFE047" stroke="#17171F" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M420 70 L260 230" stroke="#FFF6CF" stroke-width="3" stroke-dasharray="6 10" opacity=".8"/>
+          <path d="M60 330 V150 L220 70 L380 150 V330" fill="#3A3150" stroke="#17171F" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M40 160 L220 64 L400 160" fill="none" stroke="#8A5A2B" stroke-width="16" stroke-linecap="round"/>
+          <circle cx="220" cy="250" r="96" fill="#FFF6CF" opacity=".28"/>
+          <circle cx="220" cy="250" r="56" fill="#FFE047" opacity=".45"/>
+          <path d="M150 250 H290 L270 296 H170Z" fill="#B07A3C" stroke="#17171F" stroke-width="4" stroke-linejoin="round"/>
+          <path d="M156 252 Q172 236 188 250 Q204 234 220 250 Q236 234 252 250 Q268 236 284 252" fill="#F2C94C" stroke="#17171F" stroke-width="2.5"/>
+          <path d="M174 296 L160 330 M266 296 L280 330 M168 312 H272" stroke="#17171F" stroke-width="5" stroke-linecap="round"/>
+          <g stroke="#FFF6CF" stroke-width="3" stroke-linecap="round" opacity=".9"><path d="M220 204 V184 M188 214 L176 200 M252 214 L264 200 M170 236 L152 230 M270 236 L288 230"/></g>
+          <rect x="0" y="330" width="500" height="30" fill="#2A2F55"/>
+        </svg>
+        <p class="cap">天父送出最貴重的禮物，用的是一個馬槽。</p>
+      </div>
+      <div class="stack" style="justify-content:center;gap:16px">
+        <p class="small" style="font-weight:700">天父把最貴重的禮物，耶穌，送給我們的時候：</p>
+        <ul class="nots">
+          <li>沒有生在羅馬皇宮</li>
+          <li>沒有吹號遊行</li>
+          <li class="yes">「放在馬槽裏」（路加福音 2:7）</li>
+        </ul>
+        <p class="turn sm">我們先收到了這份不張揚、卻付上一切的禮物。</p>
+        <p class="small">所以我們的慷慨，不再是為了掌聲，而是感恩自然流露出來。麥克一家不需要吹號，因為他們看見的是對方真實的需要和尊嚴。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：把「不吹號的給予」接到聖誕節：天父自己就是這樣給的。</p>
+    <p><span class="nk nk-say">說</span>「兩千年前，天父把最貴重的禮物，耶穌，送給我們。祂沒有選在羅馬皇宮，也沒有吹號遊行。路加福音說，耶穌出生後被『放在馬槽裏』。」</p>
+    <p><span class="nk nk-ask">問</span>「如果上帝送禮也開直播，你覺得會是什麼樣子？」可以笑一下，再說：「祂沒有。」</p>
+    <p><span class="nk nk-say">說</span>「我們能夠不求掌聲地給，是因為我們先收到了這份不張揚、卻付上一切的禮物。麥克一家不需要吹號，因為他們看見的是對方真實的需要和尊嚴。」</p>
+    <p><span class="nk nk-go">轉場</span>「所以這一週，輪到我們了。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿說耶穌「悄悄降生」。路加福音 2:8–14 也記載天使向牧羊人報信、天兵讚美，所以這裡的「不張揚」是說不在權貴面前炫耀，不是說沒有人知道；投影片寫「沒有生在羅馬皇宮、沒有吹號遊行」。耶穌用馬槽裡的光呈現，不畫成人物。</p>
+  </aside>
+</section>
+
+<!-- 24 · mission -->
+<section class="slide" data-title="最終話 我的白色信封">
+  <div class="page">
+    <header class="hd"><span class="ep">最終話</span><h2>我的白色信封</h2><span class="ref">生活挑戰 ①</span></header>
+    <p class="sub-h">匿名祝福任務：選一個這週做得到的（給，不一定是錢）</p>
+    <div class="cols grow" style="--c:1fr 1.15fr">
+      <div class="stack" style="gap:16px">
+        <ol class="how tight">
+          <li><span><b>選一級，計畫放在心裡</b>不用寫出來，也不用告訴別人。</span></li>
+          <li><span><b>卡片只寫兩樣</b>對象的代號，和給天父的一句禱告。不寫自己的名字。</span></li>
+          <li><span><b>封口，掛上聖誕樹</b>裝進白色信封，親手掛上教室的聖誕樹。</span></li>
+        </ol>
+        <div class="wcard"><span class="wno">不寫名字</span><span class="wl">對象代號</span><span class="wv">Ａ</span><span class="wl">給天父的一句禱告</span><span class="wv">主啊，求祢讓他這週不再那麼孤單。</span></div>
+      </div>
+      <div class="lvls">
+        <button class="lvl" aria-pressed="false"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoEnv"/></svg></span><span><span class="lv">輕量級</span><span class="pick">我選這個</span><b>心力與體貼</b><span class="t">留意家裡或班上最容易被忽略的人：打掃的阿姨、總是一個人吃飯的同學、每天早起做飯的家人。趁沒人注意，悄悄幫他做完一件麻煩事，或留一張不具名的鼓勵紙條和小點心。</span></span></button>
+        <button class="lvl b" aria-pressed="false"><span class="ico"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoGive"/></svg></span><span><span class="lv">進階級</span><span class="pick">我選這個</span><b>零用錢的捨己</b><span class="t">省下這週原本要買手搖飲、課金或犒賞自己的 100–200 元，默默投入教會的奉獻箱；或匿名買一份熱食、實用的文具，送給有需要的人。</span></span></button>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘（另外給 5 分鐘寫卡片）｜這頁要做到：每個人選一個這週做得到的匿名祝福。</p>
+    <p><span class="nk nk-say">說</span>發白色信封和小卡片：「給大家 5 分鐘，從右邊兩級選一個這週做得到的『暗中祝福』。計畫放在心裡，不用寫出來。」</p>
+    <p><span class="nk nk-say">說</span>點右邊兩張卡說明。「給，不一定是很多錢：你的時間、心力，還有注意到別人，都是給。」</p>
+    <p><span class="nk nk-say">說</span>指左邊的卡片：「卡片只寫兩樣：你想祝福的人的代號，還有給天父的一句禱告。不寫自己的名字，也不寫細節。寫完裝進信封、封口，親手掛上教室的聖誕樹。」</p>
+    <p><span class="nk nk-stop">停</span>給 5 分鐘。可以放安靜的音樂。</p>
+    <p><span class="nk nk-go">轉場</span>「不管選哪一級，都有兩條隱藏版規則。」</p>
+    <p><span class="nk nk-warn">注意</span>老師不收、不打開學生的信封。信封課後怎麼處理（留在樹上到聖誕節，或讓學生帶回家），先和同工講好。</p>
+    <p><span class="nk nk-warn">注意</span>進階級要匿名買熱食送人的同學，提醒他和家人一起去，不要一個人去找陌生人；零用錢怎麼用，可以先跟爸媽說。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿考量國中生零用錢有限，強調給予不限於大筆金錢。原稿寫「教會的弱勢關懷奉獻箱」，投影片暫寫「教會的奉獻箱」；教會有沒有這樣的奉獻，請先確認。左邊卡片上的代號和禱告是示範。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿的時間是 10 分鐘（含寫卡片 5 分鐘）。課堂只有 40 分鐘的話，寫卡片可以放到課後，或請大家回家寫好、下週帶來掛。</p>
+  </aside>
+</section>
+
+<!-- 25 · secret rules -->
+<section class="slide" data-title="最終話 隱藏版規則">
+  <div class="page">
+    <header class="hd"><span class="ep">最終話</span><h2>隱藏版規則：左手不知右手挑戰</h2><span class="ref">生活挑戰 ②</span></header>
+    <div class="cols grow" style="--c:1.45fr 1fr">
+      <div class="stack" style="justify-content:center;gap:22px">
+        <ul class="tasks rules">
+          <li><button class="task" aria-pressed="false"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="#2E9E6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>規則 1　不拍照、不發限動、不暗示</b><span class="t">執行的時候不拍照、不發限動，也不故意暗示對方是你做的。</span></span></button></li>
+          <li><button class="task" aria-pressed="false"><span class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 13 L10 19 L20 5" fill="none" stroke="#2E9E6B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>規則 2　做完，跟天父說一句話，然後忘掉它</b><span class="t">不要拿來當成「我很棒」的紀錄。</span></span></button></li>
+        </ul>
+        <p class="secretline">「主啊，<em>這件事只有祢跟我知道</em>，謝謝祢先愛了我。」</p>
+      </div>
+      <div class="pn live">
+        <svg viewBox="0 0 120 100" style="width:190px" role="img" aria-label="被紅線劃掉的相機"><use href="#cam"/></svg>
+        <p class="cap" style="text-align:center">這一次，<br>只有你和天父知道。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：講清楚「左手不知右手挑戰」的兩條規則。</p>
+    <p><span class="nk nk-say">說</span>點兩條規則打勾：「第一，過程中不拍照、不發限動，也不故意暗示對方是你做的。第二，做完在心裡跟天父說：『主啊，這件事只有祢跟我知道，謝謝祢先愛了我。』然後就忘掉它，不要拿來當成自己很棒的紀錄。」</p>
+    <p><span class="nk nk-ask">問</span>「哪一條比較難？」覺得第一條難的舉手、第二條難的舉手。</p>
+    <p><span class="nk nk-say">說</span>「下週我不會問你做了什麼。這件事，只有你和天父知道。」</p>
+    <p><span class="nk nk-go">轉場</span>「最後，帶回家三件事。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>下週不要請學生報告做了什麼，免得變成另一種吹號。這兩條規則和禱告句都照原稿。</p>
+  </aside>
+</section>
+
+<!-- 26 · summary -->
+<section class="slide" data-title="課堂總結">
+  <div class="page">
+    <header class="hd"><span class="ep">總結</span><h2>今天帶回家的三件事</h2><span class="ref">課堂總結</span></header>
+    <div class="sum3 grow">
+      <div class="pn sum-i"><span class="kn">1</span><div class="ic"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoStage"/></svg></div><h3>停掉內心舞台劇</h3><p>善事原文是「義」：做給天父看，不是演給觀眾看。人的掌聲一到手，帳就結清了。（6:1–2）</p></div>
+      <div class="pn sum-i"><span class="kn">2</span><div class="ic"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoEnv"/></svg></div><h3>保護對方的尊嚴</h3><p>暗中行善，把焦點還給對方真正的需要，不把人當成自己舞台上的背景道具；連自己都不替自己打分數。（6:3）</p></div>
+      <div class="pn sum-i"><span class="kn">3</span><div class="ic"><svg viewBox="0 0 80 80" aria-hidden="true"><use href="#icoSecret"/></svg></div><h3>唯一的觀眾</h3><p>天父一直在暗中察看，真正懂你；祂的報答，比掌聲更長久。（6:4）</p></div>
+    </div>
+    <div class="finale">
+      <div class="trio">
+        <i class="chr" data-c="yun" data-e="happy" style="--w:118px"></i>
+        <i class="chr" data-c="you" data-e="joy" style="--w:150px"></i>
+        <i class="chr" data-c="kai" data-e="happy" style="--w:118px"></i>
+      </div>
+      <div class="bub b-dl big" style="--t:44px">這個聖誕節，送一份不開濾鏡的禮物吧！<small>不拍照、不打卡，只有你和天父知道。天父自己，也是這樣把耶穌放在馬槽裡，送給了我們。</small></div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：用三件事收尾，帶著任務回家。</p>
+    <p><span class="nk nk-say">說</span>「今天帶回家三件事。」一格一句：</p>
+    <p class="ntl">・「第一，停掉內心舞台劇：善事是做給天父看的，不是演給觀眾看。掌聲一到手，帳就結清了。」</p>
+    <p class="ntl">・「第二，保護對方的尊嚴：暗中行善，把焦點還給對方真正的需要，連自己都不替自己打分數。」</p>
+    <p class="ntl">・「第三，唯一的觀眾：天父一直在暗中看著你，真正懂你；祂的報答，比掌聲更長久。」</p>
+    <p><span class="nk nk-say">說</span>「這個聖誕節，送一份不開濾鏡的禮物吧。天父自己，也是這樣把耶穌送給我們的。」</p>
+    <p><span class="nk nk-go">轉場</span>「我們一起禱告。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>原稿沒有課堂總結；這三件事是簡報依原稿的三段釋經整理的。</p>
+  </aside>
+</section>
+
+<!-- 27 · prayer -->
+<section class="slide" data-title="結束禱告">
+  <div class="page">
+    <header class="hd"><span class="ep">完</span><h2>一起禱告</h2><span class="ref">結束禱告</span></header>
+    <div class="cols grow" style="--c:1.65fr 1fr">
+      <div class="pcard">
+        <div class="pc-top"><span class="sec">PRAY</span><b>願意的人，在心裡跟著禱告</b></div>
+        <p class="prayer" style="font-size:24px;line-height:1.75">親愛的天父，謝謝祢在第一個聖誕節，沒有用炫耀和掌聲，而是用最謙卑的馬槽，把耶穌賜給了軟弱貧窮的我們。主啊，我們承認很多時候我們好在意別人的眼光和讚美，甚至做好事時都想開濾鏡、想被人看見。求祢醫治我們<em>渴望掌聲的心</em>，讓我們記得祢就是那位<em>在暗中時時刻刻察看、深深愛我們的父親</em>。願我們這個聖誕節掛上的每一個白色信封，都能成為單單獻給祢、也真正保護與溫暖他人的禮物。奉主耶穌的名禱告，阿們。</p>
+      </div>
+      <div class="pn treebig">
+        <svg viewBox="0 0 200 250" role="img" aria-label="掛滿白色信封的聖誕樹">
+          <use href="#xtree" x="10" y="0" width="180" height="240"/>
+          <g transform="rotate(-8 90 70)"><use href="#env" x="78" y="62" width="24" height="16"/></g>
+          <g transform="rotate(10 120 108)"><use href="#env" x="108" y="100" width="24" height="16"/></g>
+          <g transform="rotate(-6 70 120)"><use href="#env" x="56" y="112" width="24" height="16"/></g>
+          <g transform="rotate(12 100 150)"><use href="#env" x="88" y="142" width="24" height="16"/></g>
+          <g transform="rotate(-12 140 170)"><use href="#env" x="128" y="162" width="24" height="16"/></g>
+          <g transform="rotate(6 52 176)"><use href="#env" x="40" y="168" width="24" height="16"/></g>
+          <g transform="rotate(-4 160 196)"><use href="#env" x="150" y="188" width="24" height="16"/></g>
+          <g transform="rotate(8 92 192)"><use href="#env" x="80" y="184" width="24" height="16"/></g>
+        </svg>
+        <p class="cap">聖誕快樂！</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1 分鐘｜這頁要做到：用禱告結束，把今天的白色信封交給天父。</p>
+    <p><span class="nk nk-say">說</span>「請大家閉上眼睛，我慢慢唸，願意的同學在心裡跟著禱告。」</p>
+    <p><span class="nk nk-stop">停</span>唸完「阿們」停 2 秒，再說：「聖誕快樂！」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>禱告是原稿的「結束禱告示範」，一字未改。</p>
+  </aside>
+</section>
+
+</div>
+</main>
+
+<nav class="bar" aria-label="簡報導覽">
+  <div class="prog"><span id="progFill"></span></div>
+  <button class="nb" id="prevBtn" aria-label="上一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2 L4 8 L11 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="count"><b id="curN">1</b> / <span id="totN">20</span></span>
+  <button class="nb" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2 L12 8 L5 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="bt" id="barTitle"></span>
+  <button class="nb" id="notesBtn" aria-pressed="false">講者備註 <kbd>N</kbd></button>
+  <button class="nb" id="pvBtn" aria-pressed="false">講者視窗 <kbd>P</kbd></button>
+  <button class="nb" id="fsBtn">全螢幕 <kbd>F</kbd></button>
+  <a class="nb" id="helpLink" href="https://hungshinlee.github.io/segullah/sunday-school/slides-guide.html" target="_blank" rel="noopener" title="投影片使用說明（另開分頁）">說明</a>
+</nav>
+<div class="notes-panel" id="notesPanel" hidden></div>
+
+<script>
+(function(){
+  /* ---------- characters ---------- */
+  var INK='#17171F', SK='#FFDDBF', HAIR='#22202A';
+  var ln='stroke="'+INK+'" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"';
+  var ln2='stroke="'+INK+'" stroke-width="2.5" stroke-linejoin="round"';
+  var CH={
+    you:{n:'你',body:'#2A4BD7',hair:'spiky',kind:'jacket'},
+    zhe:{n:'阿哲',body:'#2E9E6B',hair:'bowl',kind:'jacket',gl:'round'},
+    yun:{n:'小芸',body:'#E0457B',hair:'bob',kind:'jacket'},
+    prin:{n:'校長',body:'#3C3F52',hair:'bald',kind:'suit',tie:'#E5383B',gl:'round',stache:1},
+    dean:{n:'主任',body:'#7A5230',hair:'part',kind:'suit',tie:'#2A4BD7',gl:'square'},
+    envoy:{n:'羅馬使者',body:'#F3EFE4',hair:'curly',kind:'toga',laurel:1},
+    kai:{n:'阿凱',body:'#7C6BB0',hair:'part',kind:'jacket'},
+    mike:{n:'麥克',body:'#B3262B',hair:'part',kind:'jacket',stache:1},
+    nan:{n:'南西',body:'#2E9E6B',hair:'bun',kind:'jacket'},
+    kev:{n:'凱文',body:'#2A4BD7',hair:'bowl',kind:'singlet',trim:'#FFE047'},
+    wr:{n:'對手隊的少年',body:'#9A98A6',hair:'part',kind:'tee'}
+  };
+  var EYES={
+    dot:function(x){return '<ellipse cx="'+x+'" cy="60" rx="4" ry="5.5" fill="'+INK+'"/><circle cx="'+(x+1.6)+'" cy="57.6" r="1.6" fill="#fff"/>';},
+    arc:function(x){return '<path d="M'+(x-7)+' 62 Q'+x+' 53 '+(x+7)+' 62" fill="none" '+ln+'/>';},
+    big:function(x){return '<circle cx="'+x+'" cy="60" r="8" fill="#fff" stroke="'+INK+'" stroke-width="2.5"/><circle cx="'+x+'" cy="61" r="2.8" fill="'+INK+'"/>';},
+    half:function(x){return '<path d="M'+(x-7)+' 57.5 H'+(x+7)+'" '+ln+'/><ellipse cx="'+x+'" cy="61.5" rx="3.6" ry="3" fill="'+INK+'"/>';},
+    shut:function(x){return '<path d="M'+(x-7)+' 58 Q'+x+' 65 '+(x+7)+' 58" fill="none" '+ln+'/>';}
+  };
+  var BROWS={neutral:'M38 48 Q46 44 54 48 M66 48 Q74 44 82 48',up:'M38 40 Q46 35 54 40 M66 40 Q74 35 82 40',worry:'M38 49 L53 43 M82 49 L67 43',angry:'M37 43 L54 50 M83 43 L66 50',set:'M38 45 L54 49 M82 45 L66 49',flat:'M39 47 H53 M67 47 H81'};
+  var MOUTH={
+    smile:'<path d="M50 74 Q60 84 70 74" fill="none" '+ln+'/>',
+    grin:'<path d="M48 72 Q60 92 72 72 Z" fill="#A3242B" '+ln+'/><path d="M53.5 81.5 Q60 78 66.5 81.5 Q63 86 60 86 Q57 86 53.5 81.5Z" fill="#FF8A8A"/>',
+    o:'<ellipse cx="60" cy="79" rx="5" ry="7" fill="#A3242B" '+ln+'/>',
+    frown:'<path d="M50 81 Q60 72 70 81" fill="none" '+ln+'/>',
+    wavy:'<path d="M47 79 q3.25 -4 6.5 0 t6.5 0 t6.5 0 t6.5 0" fill="none" stroke="'+INK+'" stroke-width="2.5" stroke-linecap="round"/>',
+    flat:'<path d="M52 78 H68" '+ln+'/>',
+    smirk:'<path d="M52 79 Q63 82 70 72" fill="none" '+ln+'/>',
+    teeth:'<rect x="48" y="72" width="24" height="11" rx="3" fill="#fff" '+ln+'/><path d="M48 77.5 H72 M54 72 V83 M60 72 V83 M66 72 V83" stroke="'+INK+'" stroke-width="1.6"/>'
+  };
+  var EXP={happy:['arc','neutral','grin','blush'],smile:['dot','neutral','smile',''],shock:['big','up','o','sweat'],scared:['big','worry','wavy','sweat gloom'],sad:['dot','worry','frown','tear'],angry:['dot','angry','frown','vein'],rage:['dot','angry','teeth','vein'],set:['dot','set','smile','spark'],smug:['half','flat','smirk',''],tired:['shut','worry','wavy','sweat'],joy:['arc','up','grin','blush streams'],gloom:['shut','worry','frown','gloom']};
+  var EXN={happy:'開心',smile:'微笑',shock:'嚇一跳',scared:'害怕',sad:'難過',angry:'生氣',rage:'大發雷霆',set:'有自信',smug:'事不關己',tired:'累壞了',joy:'喜極而泣',gloom:'沮喪'};
+  var FX={
+    blush:'<ellipse cx="37" cy="70" rx="6.5" ry="3.6" fill="#FF9AA2" opacity=".75"/><ellipse cx="83" cy="70" rx="6.5" ry="3.6" fill="#FF9AA2" opacity=".75"/>',
+    sweat:'<path d="M100 30 Q107 42 103 47 Q100 50 96.5 47 Q93 42 100 30Z" fill="#D3E9FF" stroke="'+INK+'" stroke-width="2"/>',
+    tear:'<path d="M42 66 Q37.5 74 40.5 78 Q43.5 80.5 46 77 Q47 73 42 66Z" fill="#D3E9FF" stroke="'+INK+'" stroke-width="1.8"/>',
+    streams:'<path d="M44 65 Q40 80 42 98 M76 65 Q80 80 78 98" stroke="#8EC5FF" stroke-width="6" fill="none" stroke-linecap="round"/>',
+    vein:'<g fill="none" stroke="#E5383B" stroke-width="3" stroke-linecap="round"><path d="M84 24 Q89 24 89 19"/><path d="M94 19 Q94 24 99 24"/><path d="M99 29 Q94 29 94 34"/><path d="M89 34 Q89 29 84 29"/></g>',
+    gloom:'<path d="M44 24 V40 M52 22 V40 M60 21 V40 M68 22 V40 M76 24 V40" stroke="#7183CF" stroke-width="2.5" stroke-linecap="round" opacity=".9"/>',
+    spark:'<path d="M104 8 L107 17 L116 20 L107 23 L104 32 L101 23 L92 20 L101 17Z" fill="#FFE047" stroke="'+INK+'" stroke-width="1.8" stroke-linejoin="round"/>',
+    sash:'<path d="M30 99 L45 95 L108 126 L94 134 Z" fill="#FFE047" stroke="'+INK+'" stroke-width="2.5" stroke-linejoin="round"/><text x="73" y="119" font-size="10" font-weight="900" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif" fill="'+INK+'" text-anchor="middle" transform="rotate(27 73 116)">大使</text>',
+    hg:'<path d="M27 54 Q30 15 60 15 Q90 15 93 54" fill="none" stroke="'+INK+'" stroke-width="10" stroke-linecap="round"/><path d="M27 54 Q30 15 60 15 Q90 15 93 54" fill="none" stroke="#FFE047" stroke-width="5" stroke-linecap="round"/><ellipse cx="25" cy="62" rx="10" ry="13" fill="#FFE047" stroke="'+INK+'" stroke-width="2.5"/><ellipse cx="95" cy="62" rx="10" ry="13" fill="#FFE047" stroke="'+INK+'" stroke-width="2.5"/>'
+  };
+  var HAIRS={
+    spiky:'<path d="M24 60 C20 38 28 22 44 18 L46 6 L56 15 L64 3 L70 16 L82 9 L82 21 C96 28 100 44 96 60 C92 46 84 38 74 36 L70 44 L63 35 L56 44 L50 35 L44 43 C34 42 28 50 24 60 Z" fill="'+HAIR+'" '+ln2+'/>',
+    bowl:'<path d="M23 58 C20 30 36 18 60 18 C84 18 100 30 97 58 L94 43 C80 46 40 46 26 43 Z" fill="'+HAIR+'" '+ln2+'/>',
+    bob:'<path d="M21 86 C12 44 26 18 60 18 C94 18 108 44 99 86 L88 86 C93 64 91 50 85 43 C70 46 52 42 42 35 C34 46 29 62 32 86 Z" fill="'+HAIR+'" '+ln2+'/><rect x="78" y="33" width="13" height="6" rx="2" fill="#FFE047" stroke="'+INK+'" stroke-width="2" transform="rotate(-24 84 36)"/>',
+    bald:'<path d="M26 68 C21 56 24 47 31 43 C31 52 33 58 37 63 Z M94 68 C99 56 96 47 89 43 C89 52 87 58 83 63 Z" fill="#9A98A6" stroke="'+INK+'" stroke-width="2"/><path d="M44 31 Q52 25 62 26" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>',
+    part:'<path d="M24 56 C22 30 38 19 62 19 C86 19 99 32 96 56 C94 44 90 38 84 35 C70 40 52 38 45 30 C38 38 30 44 24 56 Z" fill="#3B2E28" '+ln2+'/>',
+    bun:'<circle cx="60" cy="13" r="12" fill="#5A3A28" '+ln2+'/><path d="M23 62 C18 30 36 18 60 18 C84 18 102 30 97 62 C95 46 88 38 78 34 C66 40 50 40 42 34 C32 40 26 48 23 62 Z" fill="#5A3A28" '+ln2+'/>'
+  };
+  var GL={
+    round:'<circle cx="46" cy="60" r="11" fill="rgba(255,255,255,.3)" stroke="'+INK+'" stroke-width="2.5"/><circle cx="74" cy="60" r="11" fill="rgba(255,255,255,.3)" stroke="'+INK+'" stroke-width="2.5"/><path d="M57 59 Q60 56 63 59" fill="none" stroke="'+INK+'" stroke-width="2.5"/>',
+    square:'<rect x="35" y="52" width="22" height="16" rx="2" fill="rgba(255,255,255,.25)" stroke="'+INK+'" stroke-width="2.5"/><rect x="63" y="52" width="22" height="16" rx="2" fill="rgba(255,255,255,.25)" stroke="'+INK+'" stroke-width="2.5"/><path d="M57 59 H63" stroke="'+INK+'" stroke-width="2.5"/>'
+  };
+  var STACHE='<path d="M46 73 Q53 66 60 71 Q67 66 74 73 Q67 76.5 60 73.5 Q53 76.5 46 73Z" fill="#6E6C7A" stroke="'+INK+'" stroke-width="2"/>';
+  function curly(){var s='<path d="M27 50 C28 24 44 18 60 18 C76 18 92 24 93 50 Z" fill="#4A3426"/>';for(var k=0;k<9;k++){var a=Math.PI*(1.04+k*0.115);s+='<circle cx="'+(60+33*Math.cos(a)).toFixed(1)+'" cy="'+(52+30*Math.sin(a)).toFixed(1)+'" r="8.5" fill="#4A3426" stroke="'+INK+'" stroke-width="2"/>';}return s;}
+  function laurel(){var s='';for(var k=0;k<11;k++){var a=Math.PI*(1.02+k*0.096),x=60+38*Math.cos(a),y=54+36*Math.sin(a),d=a*180/Math.PI+90+28;s+='<ellipse cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" rx="7" ry="3.4" transform="rotate('+d.toFixed(0)+' '+x.toFixed(1)+' '+y.toFixed(1)+')" fill="#2E9E6B" stroke="'+INK+'" stroke-width="1.5"/>';}return s;}
+  function body(o){
+    var base='<path d="M8 134 Q10 102 44 95 L60 102 L76 95 Q110 102 112 134 Z" fill="'+o.body+'" '+ln+'/>';
+    if(o.kind==='jacket')return base+'<path d="M17 121 Q22 105 40 99 M103 121 Q98 105 80 99" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M44 95 L60 110 L76 95" fill="none" '+ln+'/><path d="M60 110 V134" stroke="'+INK+'" stroke-width="2.5"/>';
+    if(o.kind==='suit')return base+'<path d="M46 95 L60 126 L74 95 Z" fill="#fff" '+ln+'/><path d="M57 101 H63 L65 118 L60 125 L55 118 Z" fill="'+o.tie+'" stroke="'+INK+'" stroke-width="2" stroke-linejoin="round"/>';
+    if(o.kind==='singlet')return base+'<path d="M40 98 L46 133 M80 98 L74 133" stroke="'+o.trim+'" stroke-width="6" stroke-linecap="round"/><path d="M44 95 Q60 113 76 95" fill="none" '+ln+'/>';
+    if(o.kind==='tee')return base+'<path d="M44 95 Q60 106 76 95" fill="none" '+ln+'/><rect x="72" y="112" width="15" height="12" fill="#D8D3C2" stroke="'+INK+'" stroke-width="2" transform="rotate(-8 79 118)"/><path d="M74 115 l3 3 M80 113 l3 3 M77 120 l3 3" stroke="'+INK+'" stroke-width="1.4"/><path d="M26 124 l6 -5 l3 7" fill="none" stroke="'+INK+'" stroke-width="2" stroke-linejoin="round"/>';
+    return base+'<path d="M32 98 L46 95 L106 128 L92 134 Z" fill="#B3262B" stroke="'+INK+'" stroke-width="2.5" stroke-linejoin="round"/><path d="M28 112 Q34 122 32 134 M78 104 Q72 118 76 134" stroke="'+INK+'" stroke-width="2" fill="none" stroke-linecap="round"/>';
+  }
+  function chr(c,e,extra){
+    var o=CH[c]||CH.you, x=EXP[e]||EXP.smile, fx=(x[3]+' '+(extra||'')).split(/\s+/).filter(Boolean), s='';
+    s+='<rect x="51" y="80" width="18" height="20" fill="'+SK+'" '+ln+'/>';
+    s+=body(o);
+    if(fx.indexOf('sash')>-1)s+=FX.sash;
+    s+='<ellipse cx="25.5" cy="61" rx="6" ry="8" fill="'+SK+'" '+ln+'/><ellipse cx="94.5" cy="61" rx="6" ry="8" fill="'+SK+'" '+ln+'/>';
+    s+='<ellipse cx="60" cy="56" rx="35" ry="34" fill="'+SK+'" '+ln+'/>';
+    s+=o.hair==='curly'?curly():HAIRS[o.hair];
+    if(o.laurel)s+=laurel();
+    s+=EYES[x[0]](46)+EYES[x[0]](74);
+    s+='<path d="'+BROWS[x[1]]+'" fill="none" stroke="'+INK+'" stroke-width="3.2" stroke-linecap="round"/>';
+    if(o.gl)s+=GL[o.gl];
+    s+=MOUTH[x[2]];
+    if(o.stache)s+=STACHE;
+    fx.forEach(function(f){if(f!=='sash'&&FX[f])s+=FX[f];});
+    return '<svg viewBox="0 0 120 134" role="img" aria-label="'+o.n+'（'+(EXN[e]||'')+'）">'+s+'</svg>';
+  }
+  function paint(el){el.innerHTML=chr(el.dataset.c,el.dataset.e,el.dataset.x);}
+  document.querySelectorAll('.chr[data-c]').forEach(paint);
+
+  /* ---------- deck ---------- */
+  var $=function(id){return document.getElementById(id);};
+  var deck=$('deck'), slides=[].slice.call(deck.querySelectorAll('.slide')), N=slides.length;
+  var mq=window.matchMedia('(max-width: 760px), (orientation: portrait) and (max-width: 1100px)');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur=0, S=1;
+  slides.forEach(function(s,k){s.setAttribute('aria-label','第 '+(k+1)+' 頁：'+(s.dataset.title||''));var p=document.createElement('span');p.className='pg';p.setAttribute('aria-hidden','true');p.textContent='P.'+String(k+1).padStart(2,'0');s.appendChild(p);});
+  $('totN').textContent=N;
+
+  function fit(){
+    if(mq.matches){S=1;deck.style.removeProperty('--s');return;}
+    var r=deck.getBoundingClientRect();
+    S=Math.max(.1,Math.min(r.width/1280,r.height/720));
+    deck.style.setProperty('--s',S.toFixed(4));
+  }
+  function render(){
+    var stack=mq.matches;
+    slides.forEach(function(s,k){
+      s.classList.toggle('on',k===cur);s.classList.toggle('before',k<cur);s.classList.toggle('after',k>cur);
+      var hide=!stack&&k!==cur;s.inert=hide;
+      if(hide)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');
+    });
+    $('curN').textContent=cur+1;
+    $('barTitle').textContent=(slides[cur].dataset.title||'')+(slides[cur].dataset.skip?'　· 時間不夠可略過':'');
+    $('progFill').style.width=((cur+1)/N*100)+'%';
+    $('prevBtn').disabled=cur===0;$('nextBtn').disabled=cur===N-1;
+    var nt=slides[cur].querySelector('.notes');
+    $('notesPanel').innerHTML='<b>P.'+(cur+1)+'　'+(slides[cur].dataset.title||'')+'</b>'+(nt?nt.innerHTML:'');
+  }
+  function go(n){
+    cur=Math.max(0,Math.min(N-1,n));render();
+    try{history.replaceState(null,'','#p'+(cur+1));}catch(e){}
+  }
+  function jump(n){
+    if(mq.matches){slides[n].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}else go(n);
+  }
+  function toggleNotes(){var p=$('notesPanel');p.hidden=!p.hidden;$('notesBtn').setAttribute('aria-pressed',String(!p.hidden));}
+  function toggleFs(){
+    try{
+      if(document.fullscreenElement){var x=document.exitFullscreen();if(x&&x.catch)x.catch(function(){});}
+      else if(document.documentElement.requestFullscreen){var y=document.documentElement.requestFullscreen();if(y&&y.catch)y.catch(function(){});}
+    }catch(e){}
+  }
+  if(!document.fullscreenEnabled)$('fsBtn').hidden=true;
+
+  $('prevBtn').addEventListener('click',function(){go(cur-1);});
+  $('nextBtn').addEventListener('click',function(){go(cur+1);});
+  $('notesBtn').addEventListener('click',toggleNotes);
+  $('fsBtn').addEventListener('click',toggleFs);
+  document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){jump(+b.dataset.go-1);});});
+
+  document.addEventListener('keydown',function(e){
+    if(mq.matches||e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;
+    var onBtn=t&&t.closest&&t.closest('button');
+    switch(e.key){
+      case 'ArrowRight':case 'PageDown':go(cur+1);e.preventDefault();break;
+      case 'ArrowLeft':case 'PageUp':go(cur-1);e.preventDefault();break;
+      case ' ':if(onBtn)return;go(e.shiftKey?cur-1:cur+1);e.preventDefault();break;
+      case 'Home':go(0);e.preventDefault();break;
+      case 'End':go(N-1);e.preventDefault();break;
+      case 'n':case 'N':toggleNotes();break;
+      case 'p':case 'P':openPresenter();break;
+      case 'f':case 'F':toggleFs();break;
+    }
+  });
+  var tx=null,ty=null;
+  deck.addEventListener('touchstart',function(e){if(mq.matches)return;var t=e.touches[0];tx=t.clientX;ty=t.clientY;},{passive:true});
+  deck.addEventListener('touchend',function(e){
+    if(mq.matches||tx===null)return;var t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;tx=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)go(cur+(dx<0?1:-1));
+  },{passive:true});
+  window.addEventListener('resize',fit);
+  var onMode=function(){fit();render();};
+  if(mq.addEventListener)mq.addEventListener('change',onMode);else if(mq.addListener)mq.addListener(onMode);
+
+  /* ---------- episode 2: how to give (A/B) ---------- */
+  var V={
+    a:{e:'gloom',tag:'被放上舞台',good:false,t:'鞋子拿到了，可是全網路都知道「他們很窮」。下一場比賽站上墊子，他還抬得起頭嗎？'},
+    b:{e:'happy',tag:'保住尊嚴',good:true,t:'拿到需要的裝備，也保住了那份自尊。沒有人欠誰一個鏡頭。'}
+  };
+  var opts=[].slice.call(document.querySelectorAll('.opt')), verdict=$('verdict');
+  opts.forEach(function(b){b.addEventListener('click',function(){
+    opts.forEach(function(o){o.setAttribute('aria-pressed',String(o===b));});
+    var v=V[b.dataset.k];
+    verdict.className='verdict on '+(v.good?'good':'bad');
+    verdict.innerHTML='<i class="chr" style="--w:118px">'+chr('wr',v.e,'')+'</i><div><span class="vtag">'+v.tag+'</span><p>'+v.t+'</p></div>';
+  });});
+
+  /* ---------- episode 3: likes & receipt ---------- */
+  var rc=$('rcpt'), likeN=$('likeN'), rcT=[], LIKES=128;
+  function rcFill(n,done){
+    likeN.textContent=n;
+    $('rcLikes').textContent=done?'讚 ×'+n:'讚 ×＿＿';
+    $('rcState').textContent=done?'已經全數收到':'＿＿';
+    $('rcBal').textContent=done?'0':'＿＿';
+  }
+  $('postBtn').addEventListener('click',function(){
+    if(rc.classList.contains('paid'))return;
+    rcT.forEach(clearTimeout);rcT=[];
+    var steps=reduce?1:16, gap=reduce?0:55;
+    for(var k=1;k<=steps;k++)(function(k){rcT.push(setTimeout(function(){likeN.textContent=Math.round(LIKES*k/steps);},k*gap));})(k);
+    rcT.push(setTimeout(function(){rcFill(LIKES,true);rc.classList.add('paid');},steps*gap+220));
+  });
+  $('postReset').addEventListener('click',function(){rcT.forEach(clearTimeout);rcT=[];rc.classList.remove('paid');rcFill(0,false);});
+
+  /* ---------- flip boxes：點一下翻面（自我表揚計分牌、被看見雷達、三個信封） ---------- */
+  document.querySelectorAll('[data-flip]').forEach(function(b){b.addEventListener('click',function(){
+    var box=b.closest('.flipbox');if(!box)return;
+    var on=box.classList.toggle('on');b.setAttribute('aria-pressed',String(on));
+  });});
+
+  /* ---------- final: choose a level（單選，可以取消） ---------- */
+  var lvls=[].slice.call(document.querySelectorAll('.lvl'));
+  lvls.forEach(function(b){b.addEventListener('click',function(){
+    var was=b.getAttribute('aria-pressed')==='true';
+    lvls.forEach(function(o){o.setAttribute('aria-pressed','false');});
+    b.setAttribute('aria-pressed',String(!was));
+  });});
+
+  /* ---------- checklists（發文前健檢、隱藏版規則）：點一下打勾 ---------- */
+  document.querySelectorAll('.day,.task').forEach(function(d){d.addEventListener('click',function(){d.setAttribute('aria-pressed',String(d.getAttribute('aria-pressed')!=='true'));});});
+
+  /* ---------- presenter window ---------- */
+  /* 講者視窗（2026-10-25 加）：按 P 或導覽列的「講者視窗」，另開一個視窗放在筆電螢幕上（投影機設成延伸桌面）。
+     視窗裡有：投影中的這一頁（可以直接點按鈕、在格子裡打字，會傳到投影畫面）、下一頁預覽、講者備註、計時。
+     在任一個視窗翻頁，另一個會跟著翻。計時在第一次翻頁時自動開始。
+     公開版由 make_public.py 把這一段整段拿掉（到 end presenter window 為止）。 */
+  var TALK_MIN=40; /* 課堂長度（分鐘）：剩 5 分鐘時計時變黃，超過變紅 */
+  var pv=null, pvCurDoc=null, pvNxDoc=null, pvShown=-1, pvMO=null, pvDue=0, pvIv=0;
+  var pvAcc=0, pvFrom=0, pvIdle=true, pvFs=20;
+  try{var pvFs0=+localStorage.getItem('deck-presenter-fs');if(pvFs0>=14&&pvFs0<=34)pvFs=pvFs0;}catch(e){}
+  var PV_CSS=[
+    '*,*::before,*::after{box-sizing:border-box}',
+    'html,body{height:100%;margin:0}',
+    'body{background:#17171F;color:#FFFDF6;font:16px/1.5 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}',
+    '[hidden]{display:none!important}',
+    'button{font:inherit;font-size:14px;font-weight:700;color:#FFFDF6;background:transparent;border:2px solid rgba(255,253,246,.35);height:34px;min-width:38px;padding:0 12px;cursor:pointer;flex:none}',
+    'button:hover:not(:disabled){border-color:#FFE047;color:#FFE047}',
+    'button:disabled{opacity:.3;cursor:default}',
+    'button:focus-visible{outline:3px solid #FFE047;outline-offset:2px}',
+    '#pvRoot{height:100%;display:flex;flex-direction:column}',
+    '.top{flex:none;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:2px solid rgba(255,253,246,.14);white-space:nowrap;min-width:0}',
+    '.pno{flex:none;font-size:22px;font-weight:900;font-variant-numeric:tabular-nums;min-width:4.4em;text-align:center}',
+    '.pno b{color:#FFE047}',
+    '.ttl{font-weight:700;font-size:17px;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto;padding-left:4px}',
+    '.skip{flex:none;background:#E5383B;color:#fff;font-weight:900;font-size:13px;padding:1px 8px;letter-spacing:.06em}',
+    '.sp{flex:1 1 0;min-width:8px}',
+    '.tm{flex:none;font:700 26px/1 ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}',
+    '.tm.warn{color:#FFE047}.tm.over{color:#FF6B6E}',
+    '.tmax{flex:none;color:rgba(255,253,246,.6);font-size:14px}',
+    '.clock{flex:none;color:rgba(255,253,246,.7);font-variant-numeric:tabular-nums;padding-left:12px;border-left:1px solid rgba(255,253,246,.25)}',
+    '.grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;padding:12px 16px 16px}',
+    '.col{display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0}',
+    '.lab{flex:none;display:flex;align-items:center;gap:8px;min-height:28px;font-size:13px;font-weight:700;letter-spacing:.06em;color:rgba(255,253,246,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+    '.lab button{height:28px;font-size:13px;padding:0 8px}',
+    '.box{position:relative;overflow:hidden;min-height:0}',
+    '.box iframe{position:absolute;left:0;top:0;width:1280px;height:720px;border:0;transform-origin:0 0;background:#FFFDF6}',
+    '.cur{flex:1}',
+    '.nxrow{flex:none;display:flex;gap:14px;align-items:stretch;margin-top:6px}',
+    '.nx{flex:none;width:48%;aspect-ratio:16/9;cursor:pointer;opacity:.9}',
+    '.nx:hover{opacity:1}',
+    '.nx iframe{pointer-events:none}',
+    '.end{position:absolute;inset:0;display:grid;place-items:center;border:2px dashed rgba(255,253,246,.3);background:#17171F;color:rgba(255,253,246,.6);font-weight:700}',
+    '.nxinfo{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}',
+    '.nxt{font-weight:700;font-size:16px;line-height:1.45;color:rgba(255,253,246,.9)}',
+    '.navbig{margin-top:auto;display:flex;gap:10px}',
+    '.navbig button{flex:1;height:48px;font-size:16px}',
+    '.pvn{flex:1;min-height:0;overflow:auto;background:#FFFDF6;color:#17171F;padding:14px 18px;line-height:1.75;border-left:6px solid #FFE047}',
+    '.pvn .skip{display:inline-block;margin-right:8px;font-size:.7em;vertical-align:.12em}',
+    '.pvn .none{color:#555463}',
+    '.pvn p{margin:0}.pvn p+p{margin-top:.5em}',
+    '.pvn .ntm{font-weight:700;color:#555463}',
+    '.pvn .ntl{padding-left:1.2em}',
+    '.pvn .ntp{color:#555463;font-size:.92em}',
+    '.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid #17171F;font-size:.7em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.14em;white-space:nowrap;color:#17171F}',
+    '.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}',
+    '@media (max-width:900px){.grid{display:flex;flex-direction:column}.grid>.col:first-child{flex:none}.cur{flex:none;height:34vh}.grid>.col:last-child{flex:1}.nx{display:none}.tmax,.clock{display:none}}'
+  ].join('\n');
+  function pvHTML(){
+    var t=document.title.replace(/[<>&]/g,'');
+    return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>講者視窗｜'+t+'</title><style>'+PV_CSS+'</style></head><body><div id="pvRoot">'+
+      '<header class="top">'+
+        '<span class="pno"><b id="pvN">1</b> / '+N+'</span>'+
+        '<span class="ttl" id="pvTitle"></span><span class="skip" id="pvSkip" hidden>時間不夠可略過</span>'+
+        '<span class="sp"></span>'+
+        '<span class="tm" id="pvTime">00:00</span><span class="tmax">/ '+TALK_MIN+':00</span>'+
+        '<button id="pvPause">開始</button><button id="pvReset">歸零</button>'+
+        '<span class="clock" id="pvClock"></span>'+
+      '</header>'+
+      '<main class="grid">'+
+        '<section class="col"><div class="lab">投影中 · 這一頁的按鈕可以直接點，格子可以直接打字</div>'+
+          '<div class="box cur"><iframe id="pvCur" title="投影中的這一頁"></iframe></div>'+
+          '<div class="nxrow">'+
+            '<div class="box nx" id="pvNxBox" title="點一下翻到下一頁"><iframe id="pvNx" title="下一頁預覽" tabindex="-1"></iframe><div class="end" id="pvEnd" hidden>已經是最後一頁</div></div>'+
+            '<div class="nxinfo"><div class="lab">下一頁</div><div class="nxt" id="pvNxLab"></div>'+
+              '<div class="navbig"><button id="pvPrev">◀ 上一頁</button><button id="pvNext">下一頁 ▶</button></div></div>'+
+          '</div></section>'+
+        '<section class="col">'+
+          '<div class="lab">講者備註<span class="sp"></span><button id="pvSm" aria-label="備註字縮小">A−</button><button id="pvLg" aria-label="備註字放大">A＋</button></div>'+
+          '<div class="pvn" id="pvNotes"></div></section>'+
+      '</main></div></body></html>';
+  }
+  function pvAlive(){try{return !!(pv&&!pv.closed&&pv.document.getElementById('pvRoot'));}catch(e){return false;}}
+  function pvFrame(ifr){
+    var d=ifr.contentDocument, h='', defs=document.querySelector('svg.defs');
+    document.querySelectorAll('head style, head link[rel="stylesheet"]').forEach(function(n){h+=n.outerHTML;});
+    h+='<style>html,body{background:transparent!important}.deck{position:fixed;inset:0;--s:1}.slide{transition:none!important;box-shadow:none!important}</style>';
+    d.open();d.write('<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">'+h+'</head><body>'+(defs?defs.outerHTML:'')+'<div class="deck"></div></body></html>');d.close();
+    return d;
+  }
+  function pvFix(c,live){c.classList.add('on');c.classList.remove('before','after');c.removeAttribute('aria-hidden');if(live)c.removeAttribute('inert');else c.setAttribute('inert','');}
+  function pvVals(a,b){
+    var x=a.querySelectorAll('input,textarea,select'), y=b.querySelectorAll('input,textarea,select');
+    for(var i=0;i<x.length&&i<y.length;i++){y[i].value=x[i].value;if(x[i].type==='checkbox'||x[i].type==='radio')y[i].checked=x[i].checked;}
+  }
+  function pvPut(d,k,live){
+    var host=d.querySelector('.deck');if(!host)return;
+    host.textContent='';
+    if(k<0||k>=N)return;
+    var c=d.importNode(slides[k],true);pvVals(slides[k],c);pvFix(c,live);host.appendChild(c);
+  }
+  /* 把投影畫面上這一頁的變化（點了選項、蓋章、打字）同步到講者視窗，只改有變的地方，正在打字的格子不動 */
+  function pvPatch(a,b,d){
+    if(a.nodeType!==1){if(b.nodeValue!==a.nodeValue)b.nodeValue=a.nodeValue;return;}
+    var i,n,at=b.attributes;
+    for(i=at.length-1;i>=0;i--){n=at[i].name;if(!a.hasAttribute(n))b.removeAttribute(n);}
+    at=a.attributes;
+    for(i=0;i<at.length;i++){if(b.getAttribute(at[i].name)!==at[i].value)b.setAttribute(at[i].name,at[i].value);}
+    if(/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)){if(d.activeElement!==b&&b.value!==a.value)b.value=a.value;if(b.checked!==a.checked)b.checked=a.checked;}
+    var x=a.childNodes, y=b.childNodes, same=x.length===y.length;
+    for(i=0;same&&i<x.length;i++)if(x[i].nodeName!==y[i].nodeName)same=false;
+    if(same){for(i=0;i<x.length;i++)pvPatch(x[i],y[i],d);return;}
+    var ae=d.activeElement;if(ae&&ae!==d.body&&b.contains(ae))return;
+    var f=d.createDocumentFragment();for(i=0;i<x.length;i++)f.appendChild(d.importNode(x[i],true));
+    b.textContent='';b.appendChild(f);pvVals(a,b);
+  }
+  function pvSync(){
+    if(!pvAlive())return;
+    var d=pv.document, k=cur;
+    if(k!==pvShown){
+      if(pvShown>=0&&pvIdle){pvIdle=false;pvFrom=Date.now();}
+      pvShown=k;
+      pvPut(pvCurDoc,k,true);pvPut(pvNxDoc,k+1,false);
+      var s=slides[k], nt=s.querySelector('.notes'), el=d.getElementById('pvNotes');
+      d.getElementById('pvN').textContent=k+1;
+      d.getElementById('pvTitle').textContent=s.dataset.title||'';
+      d.getElementById('pvSkip').hidden=!s.dataset.skip;
+      d.getElementById('pvPrev').disabled=k===0;d.getElementById('pvNext').disabled=k===N-1;
+      d.getElementById('pvNxLab').textContent=k<N-1?'P.'+(k+2)+'　'+(slides[k+1].dataset.title||''):'（已經是最後一頁）';
+      d.getElementById('pvEnd').hidden=k<N-1;
+      el.innerHTML=nt&&nt.innerHTML.trim()?nt.innerHTML:'<span class="none">這一頁沒有備註。</span>';
+      el.scrollTop=0;
+      pvTick();
+    }else{
+      var root=pvCurDoc.querySelector('.deck > .slide');
+      if(root){pvPatch(slides[k],root,pvCurDoc);pvFix(root,true);}else pvPut(pvCurDoc,k,true);
+    }
+  }
+  function pvFit(){
+    if(!pvAlive())return;
+    var d=pv.document;
+    ['pvCur','pvNx'].forEach(function(id){
+      var f=d.getElementById(id), b=f.parentNode, w=b.clientWidth, h=b.clientHeight;
+      if(!w||!h)return;
+      var k=Math.min(w/1280,h/720);
+      f.style.transform='translate('+((w-1280*k)/2).toFixed(1)+'px,'+((h-720*k)/2).toFixed(1)+'px) scale('+k.toFixed(4)+')';
+    });
+  }
+  /* 在講者視窗裡點這一頁：找到投影畫面上同一個位置的元素，替它按一下 */
+  function pvTwin(t){
+    var root=pvCurDoc&&pvCurDoc.querySelector('.deck > .slide'), p=[], m=slides[cur], i;
+    if(!root||!t)return null;
+    while(t&&t!==root){var u=t.parentElement;if(!u)return null;p.unshift([].indexOf.call(u.children,t));t=u;}
+    if(t!==root)return null;
+    for(i=0;i<p.length&&m;i++)m=m.children[p[i]];
+    return m||null;
+  }
+  function pvClick(e){
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,label'))return;
+    e.preventDefault();
+    var m=pvTwin(t);if(!m)return;
+    if(typeof m.click==='function')m.click();else m.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
+  }
+  function pvFwd(t){
+    var m=pvTwin(t);if(!m||!('value' in m)||m.value===t.value)return;
+    m.value=t.value;m.dispatchEvent(new Event('input',{bubbles:true}));
+  }
+  function pvKey(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;
+    var onBtn=t&&t.closest&&t.closest('button');
+    switch(e.key){
+      case 'ArrowRight':case 'PageDown':go(cur+1);e.preventDefault();break;
+      case 'ArrowLeft':case 'PageUp':go(cur-1);e.preventDefault();break;
+      case ' ':if(onBtn)return;go(e.shiftKey?cur-1:cur+1);e.preventDefault();break;
+      case 'Home':go(0);e.preventDefault();break;
+      case 'End':go(N-1);e.preventDefault();break;
+      case 'f':case 'F':pvFull();break;
+    }
+  }
+  function pvFull(){
+    try{
+      var d=pv.document;
+      if(d.fullscreenElement){var x=d.exitFullscreen();if(x&&x.catch)x.catch(function(){});}
+      else if(d.documentElement.requestFullscreen){var y=d.documentElement.requestFullscreen();if(y&&y.catch)y.catch(function(){});}
+    }catch(e){}
+  }
+  function pvMs(){return pvAcc+(pvFrom?Date.now()-pvFrom:0);}
+  function pvTick(){
+    if(!pvAlive()){if(pv)pvEnd();return;}
+    var d=pv.document, s=Math.floor(pvMs()/1000), m=Math.floor(s/60), el=d.getElementById('pvTime'), c=new Date();
+    el.textContent=String(m).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+    el.className='tm'+(m>=TALK_MIN?' over':m>=TALK_MIN-5?' warn':'');
+    d.getElementById('pvClock').textContent=String(c.getHours()).padStart(2,'0')+':'+String(c.getMinutes()).padStart(2,'0');
+    d.getElementById('pvPause').textContent=pvIdle?'開始':pvFrom?'暫停':'繼續';
+  }
+  function pvToggleTime(){
+    if(pvIdle){pvIdle=false;pvFrom=Date.now();}
+    else if(pvFrom){pvAcc+=Date.now()-pvFrom;pvFrom=0;}
+    else pvFrom=Date.now();
+    pvTick();
+  }
+  function pvResetTime(){pvAcc=0;pvFrom=0;pvIdle=true;pvTick();}
+  function pvSize(dl){
+    pvFs=Math.max(14,Math.min(34,pvFs+dl));
+    try{localStorage.setItem('deck-presenter-fs',String(pvFs));}catch(e){}
+    if(pvAlive())pv.document.getElementById('pvNotes').style.fontSize=pvFs+'px';
+  }
+  function pvSay(msg){
+    var bt=$('barTitle');bt.textContent=msg;
+    setTimeout(function(){if(bt.textContent===msg)render();},6000);
+  }
+  function pvEnd(){
+    if(pvMO){pvMO.disconnect();pvMO=null;}
+    if(pvIv){clearInterval(pvIv);pvIv=0;}
+    if(pvDue){clearTimeout(pvDue);pvDue=0;}
+    pv=null;pvCurDoc=pvNxDoc=null;pvShown=-1;
+    $('pvBtn').setAttribute('aria-pressed','false');
+  }
+  function pvBuild(w){
+    var d=w.document, g=function(id){return d.getElementById(id);};
+    d.open();d.write(pvHTML());d.close();
+    pv=w;pvShown=-1;
+    pvCurDoc=pvFrame(g('pvCur'));pvNxDoc=pvFrame(g('pvNx'));
+    g('pvPrev').addEventListener('click',function(){go(cur-1);});
+    g('pvNext').addEventListener('click',function(){go(cur+1);});
+    g('pvNxBox').addEventListener('click',function(){go(cur+1);});
+    g('pvPause').addEventListener('click',pvToggleTime);
+    g('pvReset').addEventListener('click',pvResetTime);
+    g('pvSm').addEventListener('click',function(){pvSize(-2);});
+    g('pvLg').addEventListener('click',function(){pvSize(2);});
+    d.addEventListener('keydown',pvKey);
+    pvCurDoc.addEventListener('keydown',pvKey);
+    pvCurDoc.addEventListener('click',pvClick,true);
+    pvCurDoc.addEventListener('input',function(e){if(!e.isComposing)pvFwd(e.target);});
+    pvCurDoc.addEventListener('compositionend',function(e){pvFwd(e.target);});
+    pvCurDoc.addEventListener('focusout',function(){setTimeout(pvSync,0);});
+    w.addEventListener('resize',pvFit);
+    pvSize(0);pvSync();pvFit();setTimeout(pvFit,150);
+    pvMO=new MutationObserver(function(){if(!pvDue)pvDue=setTimeout(function(){pvDue=0;pvSync();},40);});
+    pvMO.observe(deck,{subtree:true,childList:true,attributes:true,characterData:true});
+    pvIv=setInterval(pvTick,500);pvTick();
+    $('pvBtn').setAttribute('aria-pressed','true');
+    if(!$('notesPanel').hidden)toggleNotes();
+  }
+  function openPresenter(){
+    if(pvAlive()){try{pv.focus();}catch(e){}return;}
+    if(pv)pvEnd();
+    var w=null;
+    try{w=window.open('','','popup=yes,width=1200,height=760');}catch(e){}
+    if(!w){pvSay('講者視窗被瀏覽器擋住了：請允許這個網頁開彈出式視窗，再按一次 P');return;}
+    try{pvBuild(w);try{w.focus();}catch(e){}}
+    catch(e){try{w.close();}catch(x){}pvEnd();pvSay('這個瀏覽器開不了講者視窗，請改用 Chrome');}
+  }
+  $('pvBtn').addEventListener('click',openPresenter);
+  window.addEventListener('pagehide',function(){try{if(pv&&!pv.closed)pv.close();}catch(e){}});
+  /* ---------- end presenter window ---------- */
+
+  /* ---------- boot ---------- */
+  function fromHash(){var m=(location.hash||'').match(/^#p(\d+)$/);return m?Math.min(N,Math.max(1,+m[1]))-1:0;}
+  function start(d){
+    fit();
+    var n=(d&&typeof d.i==='number')?d.i:fromHash();
+    cur=Math.max(0,Math.min(N-1,n));render();
+    if(mq.matches&&cur>0)slides[cur].scrollIntoView({block:'start'});
+  }
+  try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(function(){return {i:cur};});}catch(e){}
+  var hot=window.claude&&window.claude.hot;
+  if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data?hot.data:{});
+})();
+</script>
+
+</body>
+</html>
