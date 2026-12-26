@@ -374,13 +374,88 @@ a.nb{text-decoration:none}
 .cmp.nt{gap:7px}
 .cmp.nt .cmp-r{padding:7px 20px}
 .cmp.nt .hb{font-size:24px;line-height:1.3}
+.nw{white-space:nowrap}
+/* ---------- 大字版（2026-12-26）：教室 60 吋螢幕用 ----------
+   --k 是整頁內容的倍率：一般頁 1.08；字多的頁 class d1（1）；有空間的頁 class u0（1.14）、u1（1.2）。
+   某一頁要再放大或縮小，改那一頁 <div class="page …"> 的 class 就好。 */
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+:root{--k:1.08;--mute:#574F47}
+.page{--fs-h:41px;--fs-lead:calc(32px*var(--k));--fs-body:calc(28px*var(--k));--fs-small:calc(27px*var(--k));--fs-tiny:calc(24px*var(--k));--fs-verse:calc(30px*var(--k));padding:20px 44px 36px 108px;gap:14px}
+.page.d1{--k:1}
+.page.u0{--k:1.14}
+.page.u1{--k:1.2}
+.rh{font-size:21px;padding-bottom:5px}
+.pg{font-size:23px;bottom:7px}
+.ttl{line-height:1.22}
+.ttl small{font-size:26px;line-height:1.35}
+.kick{letter-spacing:.08em;line-height:1.4}
+.small{line-height:1.5}
+.tiny{line-height:1.45}
+.lead{line-height:1.42}
+.vs{line-height:1.56}
+.vs.sm{line-height:1.5}
+.vs sup{line-height:0}
+.vs cite{margin-top:2px;line-height:1.4}
+.aq{line-height:1.45}
+.aq .en,.oq .en{font-size:calc(25px*var(--k))}
+.oq{line-height:1.5}
+.oq::before{font-size:calc(20px*var(--k));top:-17px}
+.mg{line-height:1.38}
+.tag{font-size:calc(21px*var(--k));letter-spacing:.06em}
+.legend li{grid-template-columns:116px 1fr;font-size:24px;line-height:1.35}
+.sticky{line-height:1.4;padding:18px 20px 16px}
+.sticky .h{font-size:calc(22px*var(--k));letter-spacing:.08em;margin-bottom:2px}
+.cv-top .en{font-size:calc(24px*var(--k))}
+.cv-en{font-size:calc(27px*var(--k))}
+.toc button{font-size:calc(26px*var(--k));line-height:1.36;padding:4px 6px;grid-template-columns:42px auto 1fr auto}
+.toc .n{font-size:calc(27px*var(--k))}
+.toc .t small{font-size:calc(23px*var(--k))}
+.chap-k .h{letter-spacing:.08em}
+.btn{font-size:calc(21px*var(--k));padding:5px 16px}
+.nc{padding:12px 16px}
+.nc p{font-size:calc(26px*var(--k));line-height:1.42}
+.nc.lg{padding:16px 20px;gap:8px}
+.nc.lg h3{font-size:calc(32px*var(--k))}
+.nc.lg p{font-size:calc(27px*var(--k));line-height:1.42}
+.box{padding:12px 18px}
+.box h3{margin-bottom:3px}
+.lst li{line-height:1.4}
+.dot li{line-height:1.42}
+.dot li+li{margin-top:4px}
+.shift{padding:10px 16px}
+.shift .from{line-height:1.35}
+.shift small{font-size:calc(24px*var(--k))}
+.tline .ev p{font-size:calc(26px*var(--k));line-height:1.42}
+.chip{font-size:calc(24px*var(--k))}
+.foot{padding-top:8px}
+.chi-r{font-size:calc(27px*var(--k));padding:9px 14px}
+.chi-r .l,.chi-r.ax .l{font-size:calc(27px*var(--k))}
+.chi-r .en{font-size:calc(26px*var(--k))}
+.cmp{gap:7px}
+.cmp-r{grid-template-columns:112px 1fr 1fr;font-size:calc(26px*var(--k));line-height:1.36;padding:8px 16px;gap:16px}
+.cmp-r .k{letter-spacing:.04em}
+.cmp-r small{font-size:calc(24px*var(--k))}
+.cmp-r.hd{font-size:calc(30px*var(--k));padding:0 16px 4px}
+.cmp.nt .cmp-r{padding:5px 16px}
+.cmp.nt .hb{font-size:calc(31px*var(--k))}
+.figt text{font-size:29px}
+li .en,.small .en{font-size:1.1em}
+.cmp.nt .hb{white-space:nowrap}
+.ttl small .hb,.small .hb,.tiny .hb,.nc h3 .hb,.nc p .hb{font-size:1.2em;line-height:1.2}
+.read{justify-content:center}
+.read{padding:14px 34px}
+.read .vs{font-size:calc(31px*var(--k));line-height:1.56}
+.read.r25 .vs{font-size:calc(27.5px*var(--k));line-height:1.52}
+.rv3 .shift{grid-template-columns:1.22fr 40px 1fr}
+.page p,.page li,.sticky{text-wrap:pretty}
+}
 @media (max-width:760px),(orientation:portrait) and (max-width:1100px){
   .cmp-r,.cmp.nt .cmp-r{grid-template-columns:1fr;gap:3px;padding:10px 14px;font-size:16.5px}
   .cmp-r small{font-size:14px;white-space:normal}
-  .cmp-r span:nth-child(2){border-left:3px solid var(--rule);padding-left:10px}
-  .cmp-r span:nth-child(3){border-left:3px solid var(--red);padding-left:10px;margin-top:3px}
+  .cmp-r>span:nth-child(2){border-left:3px solid var(--rule);padding-left:10px}
+  .cmp-r>span:nth-child(3){border-left:3px solid var(--red);padding-left:10px;margin-top:3px}
   .cmp-r.hd{display:flex;gap:22px;padding:0 0 6px;font-size:18px}
-  .cmp-r.hd span:first-child{display:none}
+  .cmp-r.hd>span:first-child{display:none}
   .chi-r{margin:0!important}
   .chi-r span[style]{text-align:left!important}
   .chi-r .en{font-size:15px}
@@ -388,7 +463,18 @@ a.nb{text-decoration:none}
   .shift{grid-template-columns:1fr!important}
   .vs[style],.lead[style],.big-q[style],.aq[style]{font-size:18px!important}
   .big-q[style]{font-size:23px!important}
+  :root{--k:.76}
+  .tag,.oq::before,.sticky .h,.toc .t small,.legend li,.chip,.nc p,.shift small,.cmp-r small,.vs sup{font-size:16px}
+  .legend li .tag{justify-self:start}
+  .tiny,.kick,.rh,.vs cite,.aq .by,.oq .by{font-size:16px}
+  .chi-r .en{font-size:17px}
+  .figt text{font-size:32px}
 }
+/* 全螢幕（F）：導覽列收起來，整頁放到最大；滑鼠或手指移到最下面就出現 */
+.bar{transition:transform .2s}
+body.fs .viewport{bottom:0;padding:0}
+body.fs .bar{transform:translateY(100%)}
+body.fs.barup .bar{transform:none}
 .credit{font-size:var(--fs-tiny);color:var(--mute);line-height:1.5;border-top:1px dashed var(--rule);padding-top:10px}
 </style>
 </head>
@@ -409,9 +495,9 @@ a.nb{text-decoration:none}
     <div class="cv-top"><span>成人主日學 ⦁ 列王紀下</span><span class="en">2026 / 12 / 27</span></div>
     <div class="cols grow" style="--c:1.3fr 1fr">
       <div class="stack ctr" style="--g:16px">
-        <p class="kick">釋經講道 ⦁ 列王紀下 2:1–25</p>
-        <h1 class="cv-title" style="font-size:60px"><span>以利亞升天</span><span>與以利沙接棒</span><span class="r">超越王權的先知話語</span></h1>
-        <p class="cv-en">2 Kings 2:1–25 — The Word That Outlasts the Throne</p>
+        <p class="kick">釋經講道 ⦁ 列王紀下 <span class="nw">2:1–25</span></p>
+        <h1 class="cv-title" style="font-size:calc(60px*var(--k))"><span>以利亞升天</span><span>與以利沙接棒</span><span class="r">超越王權的先知話語</span></h1>
+        <p class="cv-en">2 Kings <span class="nw">2:1–25</span> —<br>The Word That Outlasts the Throne</p>
         <p class="cv-meta"><span><b>王權的時鐘暫停了</b></span><span>神的話語沒有空窗</span></p>
         <p class="mg" style="margin-top:8px">領袖會退場，局勢會失控；神的話，一直都在。</p>
       </div>
@@ -437,18 +523,18 @@ a.nb{text-decoration:none}
 <!-- 2 -->
 <section class="slide" data-title="今天的路線">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">目次</span><span class="src">點一行，直接翻過去</span></header>
-    <div class="cols grow" style="--c:1.35fr 1fr;--g:34px">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">目次</span><span class="src">點一行，直接翻過去</span></header>
+    <div class="cols grow" style="--c:1.2fr 1fr;--g:30px">
       <div class="toc" style="justify-content:center">
         <button data-go="3"><span class="n">序</span><span class="t">引言<small>王權的時鐘突然暫停</small></span><span class="dots"></span><span class="p">3</span></button>
-        <button data-go="9"><span class="n">一</span><span class="t">壓抑的長廊與忠誠的考驗<small>2:1–8</small></span><span class="dots"></span><span class="p">9</span></button>
-        <button data-go="18"><span class="n">二</span><span class="t">旋風中的長子權與真正的國防<small>2:9–18</small></span><span class="dots"></span><span class="p">18</span></button>
-        <button data-go="32"><span class="n">三</span><span class="t">走回頭路的雙重印證<small>2:19–25</small></span><span class="dots"></span><span class="p">32</span></button>
-        <button data-go="49"><span class="n">新</span><span class="t">兩幅新約的圖畫<small>仰望升天的元首</small></span><span class="dots"></span><span class="p">49</span></button>
-        <button class="st" data-go="51"><span class="n">應</span><span class="t">三個生命反思</span><span class="dots"></span><span class="p">51</span></button>
-        <button data-go="55"><span class="n">結</span><span class="t">今天的一句話</span><span class="dots"></span><span class="p">55</span></button>
-        <button data-go="56"><span class="n">附</span><span class="t">和合本與原文<small>出入對照</small></span><span class="dots"></span><span class="p">56</span></button>
-        <button data-go="57"><span class="n">附</span><span class="t">經文、文獻與人名<small>回去再讀</small></span><span class="dots"></span><span class="p">57</span></button>
+        <button data-go="9"><span class="n">一</span><span class="t">壓抑的長廊與忠誠的考驗<small><span class="nw">2:1–8</span></small></span><span class="dots"></span><span class="p">9</span></button>
+        <button data-go="19"><span class="n">二</span><span class="t">旋風中的長子權與真正的國防<small><span class="nw">2:9–18</span></small></span><span class="dots"></span><span class="p">19</span></button>
+        <button data-go="34"><span class="n">三</span><span class="t">走回頭路的雙重印證<small><span class="nw">2:19–25</span></small></span><span class="dots"></span><span class="p">34</span></button>
+        <button data-go="53"><span class="n">新</span><span class="t">兩幅新約的圖畫<small>仰望升天的元首</small></span><span class="dots"></span><span class="p">53</span></button>
+        <button class="st" data-go="55"><span class="n">應</span><span class="t">三個生命反思</span><span class="dots"></span><span class="p">55</span></button>
+        <button data-go="59"><span class="n">結</span><span class="t">今天的一句話</span><span class="dots"></span><span class="p">59</span></button>
+        <button data-go="60"><span class="n">附</span><span class="t">和合本與原文<small>出入對照</small></span><span class="dots"></span><span class="p">60</span></button>
+        <button data-go="61"><span class="n">附</span><span class="t">經文、文獻與人名<small>回去再讀</small></span><span class="dots"></span><span class="p">61</span></button>
       </div>
       <div class="legend" style="align-self:center">
         <h3>這份筆記怎麼讀</h3>
@@ -467,13 +553,13 @@ a.nb{text-decoration:none}
 
 <!-- 3 -->
 <section class="slide" data-title="引言：巨人退場的那一天" id="open">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">引言</span><span class="src">想像一下</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">想像一下</span></header>
     <h2 class="ttl">一個時代的屬靈巨人，要退場了</h2>
     <div class="cols grow" style="--c:1.15fr 1fr;--g:36px;align-items:center">
       <div class="stack" style="--g:20px">
         <p class="small">在歷史上，每到這種時候，留下來的人心裡都會浮現同一種焦慮：</p>
-        <p class="big-q" style="font-size:38px">「接下來怎麼辦？<br>誰接得住這個位子？<br>這個世代會不會<br><span class="r">從此陷入黑暗</span>？」</p>
+        <p class="big-q" style="font-size:calc(42px*var(--k))">「接下來怎麼辦？<br>誰接得住這個位子？<br>這個世代會不會<br><span class="r">從此陷入黑暗</span>？」</p>
       </div>
       <div class="stack" style="--g:22px">
         <div class="sticky"><span class="h">在心裡回答</span>你經歷過一位很倚賴的屬靈長輩離開嗎？<br>那時候，你最怕什麼？</div>
@@ -485,13 +571,13 @@ a.nb{text-decoration:none}
 
 <!-- 4 -->
 <section class="slide" data-title="引言：被切碎的一章">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">引言</span><span class="src">我們怎麼讀過它</span></header>
+  <div class="page u0">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">我們怎麼讀過它</span></header>
     <h2 class="ttl">大家耳熟能詳，卻常常被切成小故事</h2>
     <div class="g3 grow" style="align-items:stretch">
       <div class="nc lg"><span class="no">火</span><h3>主日學的圖片</h3><p>火車火馬，以利亞升天，畫面壯觀。</p><p class="tiny">2:11</p></div>
       <div class="nc lg"><span class="no">靈</span><h3>激勵人心的短講</h3><p>「求加倍的靈！」</p><p class="tiny">2:9</p></div>
-      <div class="nc lg hot"><span class="no">熊</span><h3>查經班裡舉起的手</h3><p>「兩隻母熊和四十二個小孩，到底是什麼意思？以利沙是不是被笑禿頭，就惱羞成怒？」</p><p class="tiny">2:23–24</p></div>
+      <div class="nc lg hot"><span class="no">熊</span><h3>查經班裡舉起的手</h3><p>「兩隻母熊和四十二個小孩，到底是什麼意思？以利沙是不是被笑禿頭，就惱羞成怒？」</p><p class="tiny"><span class="nw">2:23–24</span></p></div>
     </div>
     <p class="foot">切成四、五個道德小故事，就聽不見作者寫的<span class="r">整首交響曲</span>。</p>
   </div>
@@ -499,13 +585,13 @@ a.nb{text-decoration:none}
 
 <!-- 5 -->
 <section class="slide" data-title="引言：列王紀是一本怎樣的書">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">引言</span><span class="src">正典裡的位置</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">正典裡的位置</span></header>
     <h2 class="ttl">列王紀不是一本中立的政治編年史</h2>
     <div class="cols grow" style="--c:1fr 1.15fr;--g:30px">
       <div class="stack" style="--g:14px">
         <div class="box"><h3>它放在「前先知書」</h3><p class="small">希伯來聖經裡，《列王紀》上下原本是一卷書，和《約書亞記》《士師記》《撒母耳記》排在一起，屬於先知書。</p></div>
-        <div class="box"><h3>它寫給國破家亡的人</h3><p class="small">全書收在被擄的猶大王約雅斤身上（王下 25:27–30）。作者用神與先知的眼光，替被擄的人解釋：我們怎麼會走到這一步？</p></div>
+        <div class="box"><h3>它寫給國破家亡的人</h3><p class="small">全書收在被擄的猶大王約雅斤身上（<span class="nw">王下 25:27–30</span>）。作者用神與先知的眼光，替被擄的人解釋：我們怎麼會走到這一步？</p></div>
       </div>
       <div class="box" style="border:2px solid var(--ink);padding:18px 22px;display:flex;flex-direction:column;gap:12px;justify-content:center">
         <p class="kick">外層：王國的興衰</p>
@@ -513,7 +599,7 @@ a.nb{text-decoration:none}
         <div class="box" style="border-color:var(--red);border-width:2.5px;background:var(--paper)">
           <p class="kick">內層：速度突然放慢</p>
           <p class="small">北國的暗利王朝與亞哈家。站在舞台中央的不是王，是兩位先知：</p>
-          <p style="margin-top:8px"><span class="chip">以利亞　王上 17 章出場</span><span class="chip">以利沙　王下 13 章去世</span></p>
+          <p style="margin-top:8px"><span class="chip">以利亞　<span class="nw">王上 17 章</span>出場</span><span class="chip">以利沙　<span class="nw">王下 13 章</span>去世</span></p>
         </div>
         <p class="mg" style="align-self:center">今天這一章，正好在兩位先知的交接點上。</p>
       </div>
@@ -524,13 +610,13 @@ a.nb{text-decoration:none}
 <!-- 6 -->
 <section class="slide" data-title="引言：作者按下暫停鍵">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">引言</span><span class="src">敘事的停頓</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">敘事的停頓</span></header>
     <h2 class="ttl">作者在兩個王之間，按下了暫停鍵</h2>
     <div class="stack grow ctr" style="--g:30px">
       <div class="tline" style="--n:3">
-        <div class="ev"><span class="yr">1:17–18</span><p><b>亞哈謝死了</b><br>他兄弟約蘭接續他作王。照慣例，接下來該是新王登基的年表。</p></div>
-        <div class="ev bad"><span class="yr" style="color:var(--red)">2:1–25　❚❚</span><p><b class="red">先知交棒</b><br>整整一章，沒有王的名字，也沒有王的年號。</p></div>
-        <div class="ev"><span class="yr">3:1–3</span><p><b>約蘭登基</b><br>「猶大王約沙法十八年，亞哈的兒子約蘭在撒馬利亞登基……」年表接著走。</p></div>
+        <div class="ev"><span class="yr"><span class="nw">1:17–18</span></span><p><b>亞哈謝死了</b><br>他兄弟約蘭接續他作王。照慣例，接著該是新王的年表。</p></div>
+        <div class="ev bad"><span class="yr" style="color:var(--red)"><span class="nw">2:1–25</span>　❚❚</span><p><b class="red">先知交棒</b><br>整整一章，沒有王的名字，也沒有王的年號。</p></div>
+        <div class="ev"><span class="yr"><span class="nw">3:1–3</span></span><p><b>約蘭登基</b><br>「猶大王約沙法十八年，亞哈的兒子約蘭在撒馬利亞登基……」年表接著走。</p></div>
       </div>
       <div class="box" style="border-color:var(--red);border-width:2.5px;padding:18px 26px"><p class="lead" style="font-family:var(--f-serif);text-align:center">地上的王權會更迭、會腐敗、會傾覆；<br>耶和華先知的話語與權柄，<span class="red">不受制於地上的政治年表</span>。</p></div>
     </div>
@@ -540,14 +626,14 @@ a.nb{text-decoration:none}
 <!-- 7 -->
 <section class="slide" data-title="引言：地理的交叉對稱">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">引言</span><span class="src">文學結構</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">文學結構</span></header>
     <h2 class="ttl">把地名連起來，是一條去了又回的路<small>交叉對稱結構（chiasm）｜參孔恩（Robert L. Cohn）</small></h2>
     <div class="chi grow">
-      <div class="chi-r"><span class="l">A</span><span><b>吉甲</b>　二人出發　<i class="en">2:1–2</i></span><span style="text-align:right"><b>撒馬利亞</b>　以利沙回到王城　<i class="en">2:25</i>　A′</span></div>
-      <div class="chi-r" style="margin:0 50px"><span class="l">B</span><span><b>伯特利</b>　<i class="en">2:2–3</i></span><span style="text-align:right"><b>伯特利</b>　審判　<i class="en">2:23–24</i>　B′</span></div>
-      <div class="chi-r" style="margin:0 100px"><span class="l">C</span><span><b>耶利哥</b>　<i class="en">2:4–5</i></span><span style="text-align:right"><b>耶利哥</b>　醫治　<i class="en">2:19–22</i>　C′</span></div>
-      <div class="chi-r" style="margin:0 150px"><span class="l">D</span><span><b>約旦河</b>　<i class="en">2:6–8</i></span><span style="text-align:right"><b>約旦河</b>　<i class="en">2:13–18</i>　D′</span></div>
-      <div class="chi-r ax" style="margin:0 200px;border-color:var(--red)"><span class="l red">E</span><span class="w">約旦河東：以利亞升天，以利沙承接職分　<i class="en">2:9–12</i></span></div>
+      <div class="chi-r"><span class="l">A</span><span><b>吉甲</b>　二人出發　<i class="en"><span class="nw">2:1–2</span></i></span><span style="text-align:right"><b>撒馬利亞</b>　以利沙回到王城　<i class="en">2:25</i>　A′</span></div>
+      <div class="chi-r" style="margin:0 50px"><span class="l">B</span><span><b>伯特利</b>　<i class="en"><span class="nw">2:2–3</span></i></span><span style="text-align:right"><b>伯特利</b>　審判　<i class="en"><span class="nw">2:23–24</span></i>　B′</span></div>
+      <div class="chi-r" style="margin:0 100px"><span class="l">C</span><span><b>耶利哥</b>　<i class="en"><span class="nw">2:4–5</span></i></span><span style="text-align:right"><b>耶利哥</b>　醫治　<i class="en"><span class="nw">2:19–22</span></i>　C′</span></div>
+      <div class="chi-r" style="margin:0 150px"><span class="l">D</span><span><b>約旦河</b>　<i class="en"><span class="nw">2:6–8</span></i></span><span style="text-align:right"><b>約旦河</b>　<i class="en"><span class="nw">2:13–18</span></i>　D′</span></div>
+      <div class="chi-r ax" style="margin:0 200px;border-color:var(--red)"><span class="l red">E</span><span class="w">約旦河東：以利亞升天，以利沙承接職分　<i class="en"><span class="nw">2:9–12</span></i></span></div>
     </div>
     <p class="mg" style="align-self:center">左邊由上往下走，右邊由下往上讀。回來的路，只剩以利沙一個人。</p>
   </div>
@@ -556,23 +642,23 @@ a.nb{text-decoration:none}
 <!-- 8 -->
 <section class="slide" data-title="引言：三幕">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">引言</span><span class="src">今天的三幕</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">今天的三幕</span></header>
     <h2 class="ttl">跟著這條路，走進三幕</h2>
     <div class="g3 grow" style="align-items:stretch">
-      <div class="nc lg"><span class="no">壹</span><h3>壓抑的長廊與忠誠的考驗</h3><p class="en" style="font-style:normal">2:1–8</p><p>每個人都知道今天會發生什麼事，沒有人敢說破。</p></div>
-      <div class="nc lg hot"><span class="no">貳</span><h3>旋風中的長子權與真正的國防</h3><p class="en" style="font-style:normal">2:9–18</p><p>以利沙求的是什麼？保衛以色列的又是什麼？</p></div>
-      <div class="nc lg"><span class="no">參</span><h3>走回頭路的雙重印證</h3><p class="en" style="font-style:normal">2:19–25</p><p>耶利哥得了醫治，伯特利遇見審判。</p></div>
+      <div class="nc lg"><span class="no">壹</span><h3>壓抑的長廊<br>與忠誠的考驗</h3><p class="en" style="font-style:normal"><span class="nw">2:1–8</span></p><p>每個人都知道今天會發生什麼事，沒有人敢說破。</p></div>
+      <div class="nc lg hot"><span class="no">貳</span><h3>旋風中的長子權<br>與真正的國防</h3><p class="en" style="font-style:normal"><span class="nw">2:9–18</span></p><p>以利沙求的是什麼？保衛以色列的又是什麼？</p></div>
+      <div class="nc lg"><span class="no">參</span><h3>走回頭路的<br>雙重印證</h3><p class="en" style="font-style:normal"><span class="nw">2:19–25</span></p><p>耶利哥得了醫治，伯特利遇見審判。</p></div>
     </div>
-    <p class="mg" style="align-self:center;font-size:23px">神在旋風中完成交棒，再藉著新的先知，向這片背道的土地發動一場「屬靈的再征服」。</p>
+    <p class="mg" style="align-self:center;text-align:center">神在旋風中完成交棒，再藉著新的先知，<br>向這片背道的土地發動一場「屬靈的再征服」。</p>
   </div>
 </section>
 
 <!-- 9 -->
 <section class="slide chap" data-title="一 扉頁：壓抑的長廊" id="s1">
-  <div class="page">
+  <div class="page u1">
     <p class="chap-n">壹</p>
     <div class="chap-b">
-      <p class="kick">列王紀下 2:1–8 ⦁ 第一幕</p>
+      <p class="kick">列王紀下 <span class="nw">2:1–8</span> ⦁ 第一幕</p>
       <h2 class="chap-t">壓抑的長廊<br>與忠誠的考驗</h2>
       <p class="chap-s">誰配得承接神的話語？</p>
       <ul class="chap-k"><li class="h">這一段會看到</li><li>作者第一句話就說破結局</li><li>三次「我必不離開你」</li><li>五十個人遠遠站著，兩個人走到河邊</li></ul>
@@ -581,28 +667,29 @@ a.nb{text-decoration:none}
 </section>
 
 <!-- 10 -->
-<section class="slide" data-title="一 經文：列王紀下 2:1–8">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">新標點和合本</span></header>
-    <div class="cols grow" style="--c:1fr 1fr;--g:24px">
-      <div class="vsg">
-        <p class="vs" style="font-size:22px"><sup>1</sup><mark>耶和華要用旋風接以利亞升天的時候</mark>，以利亞與以利沙從吉甲前往。<sup>2</sup>以利亞對以利沙說：「耶和華差我往伯特利去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark>我必不離開你</mark>。」於是二人下到伯特利。<sup>3</sup>住伯特利的先知門徒出來見以利沙，對他說：「耶和華今日要接你的師傅離開你，你知道不知道？」他說：「我知道，你們不要作聲。」<sup>4</sup>以利亞對以利沙說：「耶和華差遣我往耶利哥去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark>我必不離開你</mark>。」於是二人到了耶利哥。</p>
-      </div>
-      <div class="vsg">
-        <p class="vs" style="font-size:22px"><sup>5</sup>住耶利哥的先知門徒就近以利沙，對他說：「耶和華今日要接你的師傅離開你，你知道不知道？」他說：「我知道，你們不要作聲。」<sup>6</sup>以利亞對以利沙說：「耶和華差遣我往約旦河去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark>我必不離開你</mark>。」於是二人一同前往。<sup>7</sup>有先知門徒去了五十人，遠遠地站在他們對面；二人在約旦河邊站住。<sup>8</sup>以利亞將自己的外衣捲起來，用以打水，水就左右分開，二人走乾地而過。<cite>列王紀下 2:1–8</cite></p>
-      </div>
-    </div>
+<section class="slide" data-title="一 經文：列王紀下 2:1–4">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read grow"><p class="vs"><sup>1</sup><mark>耶和華要用旋風接以利亞升天的時候</mark>，以利亞與以利沙從吉甲前往。<span class="nw"><sup>2</sup>以</span>利亞對以利沙說：「耶和華差我往伯特利去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark class="nw">我必不離開你</mark>。」於是二人下到伯特利。<span class="nw"><sup>3</sup>住</span>伯特利的先知門徒出來見以利沙，對他說：「耶和華今日要接你的師傅離開你，你知道不知道？」他說：「我知道，你們不要作聲。」<span class="nw"><sup>4</sup>以</span>利亞對以利沙說：「耶和華差遣我往耶利哥去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark class="nw">我必不離開你</mark>。」於是二人到了耶利哥。<cite>列王紀下 <span class="nw">2:1–4</span></cite></p></div>
   </div>
 </section>
 
 <!-- 11 -->
+<section class="slide" data-title="一 經文：列王紀下 2:5–8">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read grow"><p class="vs"><span class="nw"><sup>5</sup>住</span>耶利哥的先知門徒就近以利沙，對他說：「耶和華今日要接你的師傅離開你，你知道不知道？」他說：「我知道，你們不要作聲。」<span class="nw"><sup>6</sup>以</span>利亞對以利沙說：「耶和華差遣我往約旦河去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark class="nw">我必不離開你</mark>。」於是二人一同前往。<span class="nw"><sup>7</sup>有</span>先知門徒去了五十人，遠遠地站在他們對面；二人在約旦河邊站住。<span class="nw"><sup>8</sup>以</span>利亞將自己的外衣捲起來，用以打水，水就左右分開，二人走乾地而過。<cite>列王紀下 <span class="nw">2:5–8</span></cite></p></div>
+  </div>
+</section>
+
+<!-- 12 -->
 <section class="slide" data-title="一 第一句話就說破結局">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">2:1</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">2:1</span></header>
     <h2 class="ttl">作者第一句話就「劇透」了</h2>
     <div class="cols grow" style="--c:1fr 1.15fr;--g:36px;align-items:center">
       <div class="stack" style="--g:18px">
-        <div class="vsg" style="padding:24px 28px"><p class="vs" style="font-size:28px"><sup>1</sup><mark>耶和華要用旋風接以利亞升天的時候</mark>，以利亞與以利沙從吉甲前往。<cite>列王紀下 2:1</cite></p></div>
+        <div class="vsg" style="padding:24px 28px"><p class="vs" style="font-size:calc(32px*var(--k))"><sup>1</sup><mark>耶和華要用旋風接以利亞升天的時候</mark>，以利亞與以利沙從吉甲前往。<cite>列王紀下 2:1</cite></p></div>
         <p class="tiny">原文開頭是一個時間子句：「當耶和華用旋風使以利亞升上去的時候」。結局先擺出來，故事才開始。</p>
       </div>
       <div class="stack" style="--g:16px">
@@ -615,10 +702,10 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 12 -->
+<!-- 13 -->
 <section class="slide" data-title="一 「下到」伯特利">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">一個動詞</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">一個動詞</span></header>
     <h2 class="ttl">去伯特利是上坡，經文卻說「下到」<small>2:2　<span class="hb" lang="he">וַיֵּרְדוּ</span>（<span class="tr">wayyērĕdû</span>）｜伯特利在中央山地，比約旦河谷高得多</small></h2>
     <div class="cols grow" style="--c:1.1fr 1fr;--g:28px">
       <div class="stack" style="--g:12px">
@@ -634,20 +721,20 @@ a.nb{text-decoration:none}
       </div>
       <div class="stack" style="--g:12px">
         <p class="kick">伯特利在當時代表什麼</p>
-        <p class="vs sm">不要往吉甲去，<mark>不要上到伯‧亞文</mark>，也不要指著永生的耶和華起誓。<cite>何西阿書 4:15（伯‧亞文，貶稱伯特利）</cite></p>
-        <p class="small">耶羅波安在那裡安了金牛犢（王上 12:28–29）。先知去伯特利，不是去朝聖的。</p>
-        <div class="box dash"><p class="tiny"><b style="color:var(--ink)">也要留意：</b>有學者認為這裡的吉甲是山地的另一個吉甲（參 4:38），不是約旦河邊那一個。</p></div>
+        <p class="vs sm">不要往吉甲去，<mark>不要上到伯‧亞文</mark>，也不要指著永生的耶和華起誓。<cite>何西阿<span class="nw">書 4:15</span>（伯‧亞文，貶稱伯特利）</cite></p>
+        <p class="small">耶羅波安在那裡安了金牛犢（<span class="nw">王上 12:28–29</span>）。<br>先知去伯特利，不是去朝聖的。</p>
+        <div class="box dash"><p class="tiny"><b style="color:var(--ink)">也要留意：</b>有學者認為這裡的吉甲是山地的另一個吉甲（<span class="nw">參 4:38</span>），不是約旦河邊那一個。</p></div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 13 -->
+<!-- 14 -->
 <section class="slide" data-title="一 壓抑的懸念">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">2:2–6 的氣氛</span></header>
+  <div class="page u0">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src"><span class="nw">2:2–6</span> 的氣氛</span></header>
     <h2 class="ttl">每個人都知道，沒有人敢說破</h2>
-    <div class="cols grow" style="--c:1fr 1.05fr;--g:34px;align-items:center">
+    <div class="cols grow" style="--c:1.12fr 1fr;--g:30px;align-items:center">
       <div class="stack" style="--g:18px">
         <div class="g2" style="gap:12px">
           <div class="nc"><h3>以利亞</h3><p>知道</p></div>
@@ -655,86 +742,86 @@ a.nb{text-decoration:none}
           <div class="nc"><h3>伯特利的先知門徒</h3><p>知道</p></div>
           <div class="nc"><h3>耶利哥的先知門徒</h3><p>知道</p></div>
         </div>
-        <p class="aq" style="font-size:23px">這六節瀰漫著一種「壓抑的懸念」。<span class="en">suppressed tension</span><span class="by">戴維斯（Dale Ralph Davis）｜大意</span></p>
+        <p class="aq" style="font-size:calc(28px*var(--k))">這六節瀰漫著一種「壓抑的懸念」。<span class="en">suppressed tension</span><span class="by">戴維斯（Dale Ralph Davis）｜大意</span></p>
       </div>
       <div class="stack" style="--g:18px">
-        <div class="vsg" style="padding:22px 28px"><p class="vs"><sup>3</sup>住伯特利的先知門徒出來見以利沙，對他說：「耶和華今日要接你的師傅離開你，<mark>你知道不知道？</mark>」他說：「<mark>我知道，你們不要作聲。</mark>」<cite>列王紀下 2:3（2:5 在耶利哥又問一次）</cite></p></div>
+        <div class="vsg" style="padding:22px 28px"><p class="vs"><span class="nw"><sup>3</sup>住</span>伯特利的先知門徒出來見以利沙，對他說：「耶和華今日要接你的師傅離開你，<mark>你知道不知道？</mark>」他說：「<mark>我知道，你們不要作聲。</mark>」<cite>列王紀下 2:3<br>（2:5 在耶利哥又問一次）</cite></p></div>
         <p class="mg r" style="align-self:center">今天要發生大事了。<br>大家都心照不宣。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 14 -->
+<!-- 15 -->
 <section class="slide" data-title="一 三次對話的循環">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">2:2、4、6</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">2:2、4、6</span></header>
     <h2 class="ttl">同樣的對話，走了三遍</h2>
-    <div class="cols grow" style="--c:1.45fr 1fr;--g:30px;align-items:center">
-      <div class="rvbox">
-        <div class="shift rv" data-h="吉甲"><div class="rv-c from"><b>吉甲</b>　2:2<small style="font-family:var(--f-sans);font-style:normal;font-size:17px">「你可以在這裡等候。」</small></div><span class="arw rv-c">→</span><div class="rv-c to">「我必不離開你。」</div></div>
-        <div class="shift rv" data-h="伯特利"><div class="rv-c from"><b>伯特利</b>　2:3–4<small style="font-family:var(--f-sans);font-style:normal;font-size:17px">門徒來問，以利沙叫他們不要作聲<br>「你可以在這裡等候。」</small></div><span class="arw rv-c">→</span><div class="rv-c to">「我必不離開你。」</div></div>
-        <div class="shift rv" data-h="耶利哥"><div class="rv-c from"><b>耶利哥</b>　2:5–6<small style="font-family:var(--f-sans);font-style:normal;font-size:17px">門徒又來問，以利沙叫他們不要作聲<br>「你可以在這裡等候。」</small></div><span class="arw rv-c">→</span><div class="rv-c to">「我必不離開你。」</div></div>
+    <div class="cols grow" style="--c:1.62fr 1fr;--g:26px;align-items:center">
+      <div class="rvbox rv3">
+        <div class="shift rv" data-h="吉甲"><div class="rv-c from"><b>吉甲</b>　2:2<small style="font-family:var(--f-sans);font-style:normal;font-size:calc(24px*var(--k))">「你可以在這裡等候。」</small></div><span class="arw rv-c">→</span><div class="rv-c to">「我必不離開你。」</div></div>
+        <div class="shift rv" data-h="伯特利"><div class="rv-c from"><b>伯特利</b>　<span class="nw">2:3–4</span><small style="font-family:var(--f-sans);font-style:normal;font-size:calc(24px*var(--k))">門徒來問，他叫他們別作聲<br>「你可以在這裡等候。」</small></div><span class="arw rv-c">→</span><div class="rv-c to">「我必不離開你。」</div></div>
+        <div class="shift rv" data-h="耶利哥"><div class="rv-c from"><b>耶利哥</b>　<span class="nw">2:5–6</span><small style="font-family:var(--f-sans);font-style:normal;font-size:calc(24px*var(--k))">門徒又問，他叫他們別作聲<br>「你可以在這裡等候。」</small></div><span class="arw rv-c">→</span><div class="rv-c to">「我必不離開你。」</div></div>
         <div class="rv-ctl"><button class="btn pri rv-next">下一站</button><button class="btn rv-all">全部打開</button></div>
       </div>
       <div class="stack" style="--g:18px">
         <p class="vs">我指著<mark>永生的耶和華</mark>，又敢在你面前起誓，我必不離開你。<cite>列王紀下 2:2、4、6</cite></p>
         <p class="mg">他用的是舊約裡最莊重的起誓。<br>一次就夠重了，他說了三次。</p>
-        <div class="sticky" style="font-size:21px">弟兄姊妹，作者為什麼不厭其煩，重複三次？</div>
+        <div class="sticky" style="font-size:calc(27px*var(--k))">弟兄姊妹，作者為什麼不厭其煩，重複三次？</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 15 -->
+<!-- 16 -->
 <section class="slide" data-title="一 為什麼三次：對照第 1 章">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">第 1 章對第 2 章</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">第 1 章對第 2 章</span></header>
     <h2 class="ttl">第一個理由：要和第 1 章的「三次」對著看</h2>
     <div class="g2 grow" style="align-items:stretch">
       <div class="nc lg">
         <p class="kick">第 1 章　王三次差遣五十夫長</p>
         <h3>「神人哪，王吩咐你下來！」</h3>
         <p>亞哈謝要把以利亞捉下山。前兩次，王權用命令的口氣對先知說話，火就從天上降下來。</p>
-        <p class="mg" style="font-size:22px">王權對神僕人的傲慢與抗拒</p>
+        <p class="mg" style="font-size:calc(28px*var(--k))">王權對神僕人的傲慢與抗拒</p>
       </div>
       <div class="nc lg hot">
         <p class="kick">第 2 章　以利沙三次起誓</p>
         <h3>「我必不離開你。」</h3>
         <p>以利亞三次勸他留下，他三次不肯。這條路越走越靠近離別，他還是跟。</p>
-        <p class="mg r" style="font-size:22px">門徒對神僕人的忠誠與不離不棄</p>
+        <p class="mg r" style="font-size:calc(28px*var(--k))">門徒對神僕人的忠誠與不離不棄</p>
       </div>
     </div>
-    <div class="box dash" style="padding:10px 20px"><p class="small"><b class="red">第 1 章還有第三位五十夫長：</b>他「雙膝跪在以利亞面前」哀求，就保全了（1:13–15）。對神的話，傲慢和謙卑的結局不同；第三幕的兩座城，會再走一次。</p></div>
+    <div class="box dash" style="padding:10px 20px"><p class="small"><b class="red">第 1 章還有第三位五十夫長：</b>他「雙膝跪在以利亞面前」哀求，就保全了（<span class="nw">1:13–15</span>）。對神的話，傲慢和謙卑的結局不同；第三幕的兩座城，會再走一次。</p></div>
   </div>
 </section>
 
-<!-- 16 -->
+<!-- 17 -->
 <section class="slide" data-title="一 為什麼三次：屬靈的篩選">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">2:3、5 的原文</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">2:3、5 的原文</span></header>
     <h2 class="ttl">第二個理由：這是一場屬靈的篩選</h2>
     <div class="cols grow" style="--c:1.1fr 1fr;--g:34px">
       <div class="stack ctr" style="--g:14px">
         <p class="kick">先知門徒怎麼說</p>
-        <p class="vs" style="font-size:25px">耶和華今日要接你的師傅<mark>離開你</mark>，你知道不知道？<cite>和合本 2:3、5</cite></p>
-        <div class="box"><p class="hb" lang="he" style="font-size:32px;text-align:left">מֵעַל רֹאשֶׁךָ</p><p class="small"><span class="tr">mē‘al rō’šekā</span>｜原文直譯：把你的主人「<b class="red">從你頭上</b>」接去。和合本沒有譯出「頭」這個字。</p></div>
-        <p class="small">在他們眼中，以利亞是以利沙的「頭」，是他的遮蓋和保護傘。「你的靠山今天要走了喔！」沒了這個頭，你就什麼都不是了。</p>
+        <p class="vs" style="font-size:calc(30px*var(--k))">耶和華今日要接你的師傅<mark>離開你</mark>，你知道不知道？<cite>和合本 2:3、5</cite></p>
+        <div class="box"><p class="hb" lang="he" style="font-size:calc(36px*var(--k));text-align:left">מֵעַל רֹאשֶׁךָ</p><p class="small"><span class="tr">mē‘al rō’šekā</span>｜原文直譯：把你的主人「<b class="red nw">從你頭上</b>」接去。和合本沒有譯出「頭」這個字。</p></div>
+        <p class="small">在他們眼中，以利亞是以利沙的「頭」，<br>是他的遮蓋和保護傘。<br>沒了這個頭，你就什麼都不是了。</p>
       </div>
       <div class="stack ctr" style="--g:18px">
         <p class="kick">以利沙怎麼回</p>
         <p class="big-q">「你們<span class="r">不要作聲</span>。」</p>
         <p class="tiny">原文只有一個字：<span class="hb" lang="he">הֶחֱשׁוּ</span>（<span class="tr">heḥĕšû</span>）</p>
-        <p class="mg" style="font-size:23px">他不是不知道離別的痛。<br>正因為他愛這位屬靈的父親，<br>他不讓這個神聖的時刻，<br>被廉價的議論消費掉。</p>
+        <p class="mg" style="font-size:calc(28px*var(--k))">他不是不知道離別的痛。<br>正因為他愛這位屬靈的父親，<br>他不讓這個神聖的時刻，<br>被廉價的議論消費掉。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 17 -->
+<!-- 18 -->
 <section class="slide" data-title="一 視覺的界線">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">一｜壓抑的長廊</span><span class="src">2:7–8</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src"><span class="nw">2:7–8</span></span></header>
     <h2 class="ttl">五十個人遠遠站著，兩個人走到河邊</h2>
     <div class="cols grow" style="--c:1.2fr 1fr;--g:32px;align-items:center">
       <div class="stack" style="--g:14px">
@@ -745,9 +832,9 @@ a.nb{text-decoration:none}
           <path d="M262 24 V222" stroke="#A3432A" stroke-width="3.5" stroke-dasharray="10 9"/>
           <g fill="#2A2521"><use href="#fig" x="322" y="92" width="42" height="104"/></g><g fill="#A3432A"><use href="#fig" x="368" y="96" width="40" height="100"/></g>
           <g fill="none" stroke="#2C3A5A" stroke-width="4" stroke-linecap="round"><path d="M430 180 q14 -12 28 0 t28 0 t28 0 t28 0 t28 0"/><path d="M430 204 q14 -12 28 0 t28 0 t28 0 t28 0 t28 0"/><path d="M430 228 q14 -12 28 0 t28 0 t28 0 t28 0 t28 0"/></g>
-          <g font-family="Noto Sans TC, PingFang TC, sans-serif" font-weight="700" font-size="21"><text x="52" y="58" fill="#6F665C">先知門徒五十人</text><text x="74" y="88" fill="#6F665C" font-size="19">「遠遠地站」</text><text x="312" y="58" fill="#2A2521">二人在河邊</text><text x="468" y="150" fill="#2C3A5A">約旦河</text></g>
+          <g class="figt" font-family="Noto Sans TC, PingFang TC, sans-serif" font-weight="700"><text x="26" y="52" fill="#6F665C">先知門徒五十人</text><text x="40" y="92" fill="#6F665C">「遠遠地站」</text><text x="296" y="52" fill="#2A2521">二人在河邊</text><text x="458" y="150" fill="#2C3A5A">約旦河</text></g>
         </svg>
-        <p class="vs sm"><sup>7</sup>有先知門徒去了五十人，<mark>遠遠地站在他們對面</mark>；二人在約旦河邊站住。<cite>列王紀下 2:7</cite></p>
+        <p class="vs sm"><span class="nw"><sup>7</sup>有</span>先知門徒去了五十人，<mark>遠遠地站在他們對面</mark>；二人在約旦河邊站住。<cite>列王紀下 2:7</cite></p>
       </div>
       <div class="stack" style="--g:14px">
         <div class="box"><h3>站在界線這邊</h3><p class="small">像一位筆記做得極完整的植物學家：每朵花都記得清清楚楚，自己卻從來沒有被花打動。</p></div>
@@ -758,12 +845,12 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 18 -->
+<!-- 19 -->
 <section class="slide chap" data-title="二 扉頁：旋風中的長子權" id="s2">
-  <div class="page">
+  <div class="page u1">
     <p class="chap-n">貳</p>
     <div class="chap-b">
-      <p class="kick">列王紀下 2:9–18 ⦁ 第二幕</p>
+      <p class="kick">列王紀下 <span class="nw">2:9–18</span> ⦁ 第二幕</p>
       <h2 class="chap-t">旋風中的長子權<br>與真正的國防</h2>
       <p class="chap-s">以利沙求的是什麼？保衛以色列的又是什麼？</p>
       <ul class="chap-k"><li class="h">這一段會看到</li><li>「加倍的靈」到底在求什麼</li><li>火車火馬、旋風，和一聲「我父啊」</li><li>新摩西、新約書亞</li></ul>
@@ -771,25 +858,26 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 19 -->
-<section class="slide" data-title="二 經文：列王紀下 2:9–18">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">新標點和合本</span></header>
-    <div class="cols grow" style="--c:1fr 1fr;--g:22px">
-      <div class="vsg" style="padding:12px 24px">
-        <p class="vs" style="font-size:20.5px;line-height:1.66"><sup>9</sup>過去之後，以利亞對以利沙說：「我未曾被接去離開你，你要我為你做甚麼，只管求我。」以利沙說：「<mark>願感動你的靈加倍地感動我</mark>。」<sup>10</sup>以利亞說：「你所求的難得。雖然如此，我被接去離開你的時候，<mark>你若看見我，就必得著</mark>；不然，必得不著了。」<sup>11</sup>他們正走著說話，忽有火車火馬將二人隔開，以利亞就乘旋風升天去了。<sup>12</sup>以利沙看見，就呼叫說：「我父啊！我父啊！<mark>以色列的戰車馬兵啊！</mark>」以後不再見他了。於是以利沙把自己的衣服撕為兩片。<sup>13</sup>他拾起以利亞身上掉下來的外衣，回去站在約旦河邊。</p>
-      </div>
-      <div class="vsg" style="padding:12px 24px">
-        <p class="vs" style="font-size:20.5px;line-height:1.66"><sup>14</sup>他用以利亞身上掉下來的外衣打水，說：「<mark>耶和華─以利亞的神在哪裡呢？</mark>」打水之後，水也左右分開，以利沙就過來了。<sup>15</sup>住耶利哥的先知門徒從對面看見他，就說：「感動以利亞的靈感動以利沙了。」他們就來迎接他，在他面前俯伏於地，<sup>16</sup>對他說：「僕人們這裡有五十個壯士，求你容他們去尋找你師傅，或者耶和華的靈將他提起來，投在某山某谷。」以利沙說：「你們不必打發人去。」<sup>17</sup>他們再三催促他，他難以推辭，就說：「你們打發人去吧！」他們便打發五十人去，尋找了三天，也沒有找著。<sup>18</sup>以利沙仍然在耶利哥等候他們回到他那裡；他對他們說：「我豈沒有告訴你們不必去嗎？」<cite>列王紀下 2:9–18</cite></p>
-      </div>
-    </div>
+<!-- 20 -->
+<section class="slide" data-title="二 經文：列王紀下 2:9–13">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read grow"><p class="vs"><span class="nw"><sup>9</sup>過</span>去之後，以利亞對以利沙說：「我未曾被接去離開你，你要我為你做甚麼，只管求我。」以利沙說：「<mark>願感動你的靈加倍地感動我</mark>。」<span class="nw"><sup>10</sup>以</span>利亞說：「你所求的難得。雖然如此，我被接去離開你的時候，<mark>你若看見我，就必得著</mark>；不然，必得不著了。」<span class="nw"><sup>11</sup>他</span>們正走著說話，忽有火車火馬將二人隔開，以利亞就乘旋風升天去了。<span class="nw"><sup>12</sup>以</span>利沙看見，就呼叫說：「我父啊！我父啊！<mark>以色列的戰車馬兵啊！</mark>」以後不再見他了。於是以利沙把自己的衣服撕為兩片。<span class="nw"><sup>13</sup>他</span>拾起以利亞身上掉下來的外衣，回去站在約旦河邊。<cite>列王紀下 <span class="nw">2:9–13</span></cite></p></div>
   </div>
 </section>
 
-<!-- 20 -->
+<!-- 21 -->
+<section class="slide" data-title="二 經文：列王紀下 2:14–18">
+  <div class="page u0">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read grow"><p class="vs"><span class="nw"><sup>14</sup>他</span>用以利亞身上掉下來的外衣打水，說：「<mark>耶和華─以利亞的神在哪裡呢？</mark>」打水之後，水也左右分開，以利沙就過來了。<span class="nw"><sup>15</sup>住</span>耶利哥的先知門徒從對面看見他，就說：「感動以利亞的靈感動以利沙了。」他們就來迎接他，在他面前俯伏於地，<span class="nw"><sup>16</sup>對</span>他說：「僕人們這裡有五十個壯士，求你容他們去尋找你師傅，或者耶和華的靈將他提起來，投在某山某谷。」以利沙說：「你們不必打發人去。」<span class="nw"><sup>17</sup>他</span>們再三催促他，他難以推辭，就說：「你們打發人去吧！」他們便打發五十人去，尋找了三天，也沒有找著。<span class="nw"><sup>18</sup>以</span>利沙仍然在耶利哥等候他們回到他那裡；他對他們說：「我豈沒有告訴你們不必去嗎？」<cite>列王紀下 <span class="nw">2:14–18</span></cite></p></div>
+  </div>
+</section>
+
+<!-- 22 -->
 <section class="slide" data-title="二 「加倍」不是兩倍的超能力">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:9 的原文</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">2:9 的原文</span></header>
     <h2 class="ttl">「加倍的靈」，被誤解得太深了</h2>
     <div class="cols grow" style="--c:1fr 1.1fr;--g:32px">
       <div class="stack ctr" style="--g:14px">
@@ -797,7 +885,7 @@ a.nb{text-decoration:none}
         <div class="box" style="border-color:var(--red);border-width:2.5px;background:var(--note)"><p class="kick">以利沙其實在求</p><p class="lead" style="margin-top:4px">求你立我作你的<span class="red">屬靈長子</span>，讓我繼承你的職分，承擔你未竟的使命。</p></div>
       </div>
       <div class="stack ctr" style="--g:14px">
-        <div class="box"><p class="hb" lang="he" style="font-size:34px;text-align:left">פִּי־שְׁנַיִם</p><p class="small"><span class="tr">pî-šĕnayim</span>｜字面意思是「兩份」。同一個詞，在律法書裡是長子繼承的份：</p></div>
+        <div class="box"><p class="hb" lang="he" style="font-size:calc(38px*var(--k));text-align:left">פִּי־שְׁנַיִם</p><p class="small"><span class="tr nw">pî-šĕnayim</span>｜字面意思是「兩份」。同一個詞，在律法書裡是長子繼承的份：</p></div>
         <p class="vs">卻要認所惡之妻生的兒子為長子，將產業<mark>多加一分</mark>給他；因這兒子是他力量強壯的時候生的，<mark>長子的名分</mark>本當歸他。<cite>申命記 21:17</cite></p>
         <p class="mg r">不是比師父多一倍，<br>是比其他兄弟多一份：長子的那一份。</p>
       </div>
@@ -805,115 +893,117 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 21 -->
+<!-- 23 -->
 <section class="slide" data-title="二 求作長子的代價">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">以利沙接下了什麼</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">以利沙接下了什麼</span></header>
     <h2 class="ttl">在那個年代，作以利亞的長子意味著什麼？</h2>
     <div class="g3 grow" style="align-items:stretch">
-      <div class="nc lg"><span class="no">敵</span><h3>接手他所有的敵人</h3><p>耶洗別正在殺害耶和華的先知。</p><p class="tiny">王上 18:4、19:2</p></div>
-      <div class="nc lg"><span class="no">孤</span><h3>接手他所有的孤單</h3><p>「只剩下我一個人，他們還要尋索我的命。」</p><p class="tiny">王上 19:10</p></div>
-      <div class="nc lg"><span class="no">王</span><h3>接手對抗王權的危險</h3><p>王派來的五十夫長，下一次找的就是他。</p><p class="tiny">王下 1:9–15；參 6:13–14</p></div>
+      <div class="nc lg"><span class="no">敵</span><h3>接手他所有的敵人</h3><p>耶洗別正在殺害<br>耶和華的先知。</p><p class="tiny"><span class="nw">王上 18:4</span>、19:2</p></div>
+      <div class="nc lg"><span class="no">孤</span><h3>接手他所有的孤單</h3><p>「只剩下我一個人，他們還要尋索我的命。」</p><p class="tiny"><span class="nw">王上 19:10</span></p></div>
+      <div class="nc lg"><span class="no">王</span><h3>接手對抗王權的危險</h3><p>王派來的五十夫長，下一次找的就是他。</p><p class="tiny"><span class="nw">王下 1:9–15</span>；<span class="nw">參 6:13–14</span></p></div>
     </div>
     <p class="foot">這不是貪求超能力的野心，這是<span class="r">甘願背起十字架的承擔</span>。</p>
   </div>
 </section>
 
-<!-- 22 -->
+<!-- 24 -->
 <section class="slide" data-title="二 「你所求的難得」">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:10</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">2:10</span></header>
     <h2 class="ttl">難在哪裡？以利亞自己給不起</h2>
     <div class="cols grow" style="--c:1.05fr 1fr;--g:34px;align-items:center">
       <div class="stack" style="--g:16px">
-        <div class="vsg" style="padding:22px 28px"><p class="vs" style="font-size:26px"><sup>10</sup>你所求的<mark>難得</mark>。雖然如此，我被接去離開你的時候，<mark>你若看見我，就必得著</mark>；不然，必得不著了。<cite>列王紀下 2:10</cite></p></div>
-        <p class="mg">聖靈的主權不在以利亞手裡，在耶和華手裡。</p>
+        <div class="vsg" style="padding:22px 28px"><p class="vs" style="font-size:calc(31px*var(--k))"><span class="nw"><sup>10</sup>你</span>所求的<mark>難得</mark>。雖然如此，我被接去離開你的時候，<mark>你若看見我，就必得著</mark>；不然，必得不著了。<cite>列王紀下 2:10</cite></p></div>
+        <p class="mg">聖靈的主權不在以利亞手裡，<br>在耶和華手裡。</p>
+        <p class="small">神打開他的眼睛，讓他看見肉眼看不見的實際。這就是神親自揀選他的印證。</p>
       </div>
       <div class="stack" style="--g:14px">
         <p class="kick">關鍵的動詞：看見</p>
         <div class="box"><h3>2:10　條件</h3><p class="small">「你若<b class="red">看見</b>我」</p></div>
         <div class="box"><h3>2:12　應驗</h3><p class="small">「以利沙<b class="red">看見</b>，就呼叫說……」</p></div>
-        <div class="box"><h3>6:17　後來</h3><p class="small">以利沙為少年人禱告，耶和華開他的眼目，「他就<b class="red">看見</b>滿山有火車火馬圍繞以利沙」。</p></div>
-        <p class="small">神打開他的眼睛，讓他看見肉眼看不見的實際。這就是神親自揀選他的印證。</p>
+        <div class="box"><h3>6:17　後來</h3><p class="small">以利沙為少年人禱告，耶和華開他的眼目，「他就<b class="red">看見</b>滿山有火車火馬圍繞<span class="nw">以利沙</span>」。</p></div>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- 23 -->
-<section class="slide" data-title="二 忽有火車火馬">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:11</span></header>
-    <h2 class="ttl">他們正走著說話，忽然……</h2>
-    <div class="cols grow" style="--c:1.1fr 1fr;--g:34px;align-items:center">
-      <div class="vsg" style="padding:28px 32px"><p class="vs" style="font-size:32px"><sup>11</sup>他們正走著說話，<mark>忽有</mark>火車火馬<mark>將二人隔開</mark>，以利亞就<mark>乘旋風</mark>升天去了。<cite>列王紀下 2:11</cite></p></div>
-      <div class="stack" style="--g:12px">
-        <div class="nc"><h3>「忽有」　<span class="hb" lang="he">וְהִנֵּה</span>（<span class="tr">wĕhinnēh</span>）</h3><p>「看哪！」鏡頭突然一轉，讀者和以利沙一起抬頭。</p></div>
-        <div class="nc"><h3>火車火馬</h3><p>做的事是把兩個人<b>隔開</b>。</p></div>
-        <div class="nc hot"><h3>旋風　<span class="hb" lang="he">סְעָרָה</span>（<span class="tr">sĕ‘ārâ</span>）</h3><p>接走以利亞的是<b>旋風</b>（2:1、2:11 都這樣說）。神向約伯說話，也是「從旋風中」（伯 38:1，同一個字）。</p></div>
-        <p class="mg r">圖畫裡他常坐在火車上；經文說的是乘旋風。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 24 -->
-<section class="slide" data-title="二 羅騰樹下的禱告">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">一個動詞的伏筆</span></header>
-    <h2 class="ttl">他求過神取他的命，神沒有答應</h2>
-    <div class="cols grow" style="--c:1fr 70px 1fr;--g:16px;align-items:stretch">
-      <div class="nc lg">
-        <p class="kick">昔日　羅騰樹下</p>
-        <p class="vs" style="font-size:25px">耶和華啊，罷了！求你<mark>取</mark>我的性命，因為我不勝於我的列祖。<cite>列王紀上 19:4</cite></p>
-        <p class="small"><span class="hb" lang="he">קַח</span>（<span class="tr">qaḥ</span>）　迦密山大勝之後，被耶洗別追殺，精疲力竭地求死。</p>
-        <p class="mg" style="font-size:22px">神拒絕了他絕望中的請求。</p>
-      </div>
-      <p class="vsx" style="font-size:54px">→</p>
-      <div class="nc lg hot">
-        <p class="kick">今日　約旦河東</p>
-        <p class="vs" style="font-size:25px">耶和華今日要<mark>接</mark>你的師傅離開你<cite>列王紀下 2:3、5（2:9、10 同一個動詞）</cite></p>
-        <p class="small"><span class="hb" lang="he">לֹקֵחַ</span>（<span class="tr">lōqēaḥ</span>）　同一個動詞 <span class="tr">lāqaḥ</span>。神親自來接祂的忠僕，不嘗死味。</p>
-        <p class="mg r" style="font-size:22px">神用自己的方式，應允了他。</p>
-      </div>
-    </div>
-    <p class="foot">同一個動詞也用在以諾身上：「神將他<span class="r">取去</span>，他就不在世了。」<span class="tiny">（創 5:24）</span></p>
   </div>
 </section>
 
 <!-- 25 -->
-<section class="slide" data-title="二 他喊的是誰">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:12</span></header>
-    <h2 class="ttl">「以色列的戰車馬兵啊！」他在喊誰？</h2>
-    <div class="cols grow" style="--c:1.05fr 1fr;--g:34px;align-items:center">
-      <div class="stack" style="--g:18px">
-        <div class="vsg" style="padding:26px 30px"><p class="vs" style="font-size:33px;line-height:1.6">「我父啊！我父啊！<br><mark>以色列的戰車馬兵啊！</mark>」<cite>列王紀下 2:12</cite></p></div>
-        <p class="mg" style="font-size:23px">他喊的不是天上發光的火車火馬。<br>他喊的，就是<b>以利亞</b>。</p>
+<section class="slide" data-title="二 忽有火車火馬">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">2:11</span></header>
+    <h2 class="ttl">他們正走著說話，忽然……</h2>
+    <div class="cols grow" style="--c:1fr 1.25fr;--g:28px;align-items:center">
+      <div class="stack" style="--g:20px">
+        <div class="vsg" style="padding:24px 26px"><p class="vs" style="font-size:calc(33px*var(--k))"><span class="nw"><sup>11</sup>他</span>們正走著說話，<mark>忽有</mark>火車火馬<mark>將二人隔開</mark>，以利亞就<mark>乘旋風</mark>升天去了。<cite>列王紀下 2:11</cite></p></div>
+        <p class="mg r">圖畫裡他常坐在火車上；<br>經文說的是乘旋風。</p>
       </div>
-      <div class="stack" style="--g:14px">
-        <div class="box"><p class="hb" lang="he" style="font-size:28px;text-align:left">רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו</p><p class="small"><span class="tr">rekeb yiśrā’ēl ûpārāšāyw</span>｜「以色列的戰車，和<b class="red">它的</b>馬兵」。這是一句稱呼，接在「我父啊」後面。</p></div>
-        <div class="box" style="border-color:var(--red);border-width:2.5px"><h3>幾十年後，同一句話再出現一次</h3><p class="small">以利沙快死了，以色列王約阿施伏在他臉上哭，說的一字不差：「我父啊！我父啊！以色列的戰車馬兵啊！」（13:14）那時候沒有火車火馬，只有一位臨終的先知。</p></div>
+      <div class="stack" style="--g:12px">
+        <div class="nc"><h3>「忽有」　<span class="hb" lang="he">וְהִנֵּה</span>（<span class="tr">wĕhinnēh</span>）</h3><p>「看哪！」鏡頭突然一轉，<br>讀者和以利沙一起抬頭。</p></div>
+        <div class="nc"><h3>火車火馬</h3><p>做的事是把兩個人<b>隔開</b>。</p></div>
+        <div class="nc hot"><h3>旋風　<span class="hb" lang="he">סְעָרָה</span>（<span class="tr">sĕ‘ārâ</span>）</h3><p>接走以利亞的是<b>旋風</b>（2:1、2:11 都這樣說）。神向約伯說話，也是「從旋風中」（<span class="nw">伯 38:1</span>，同一個字）。</p></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- 26 -->
-<section class="slide" data-title="二 真正的國防">
+<section class="slide" data-title="二 羅騰樹下的禱告">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">政治神學</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">一個動詞的伏筆</span></header>
+    <h2 class="ttl">他求過神取他的命，神沒有答應</h2>
+    <div class="cols grow" style="--c:1fr 70px 1fr;--g:16px;align-items:stretch">
+      <div class="nc lg">
+        <p class="kick">昔日　羅騰樹下</p>
+        <p class="vs" style="font-size:calc(30px*var(--k))">耶和華啊，罷了！求你<mark>取</mark>我的性命，因為我不勝於我的列祖。<cite>列王紀上 19:4</cite></p>
+        <p class="small"><span class="hb" lang="he">קַח</span>（<span class="tr">qaḥ</span>）　迦密山大勝之後，被耶洗別追殺，精疲力竭地求死。</p>
+        <p class="mg" style="font-size:calc(28px*var(--k))">神拒絕了他絕望中的請求。</p>
+      </div>
+      <p class="vsx" style="font-size:calc(54px*var(--k))">→</p>
+      <div class="nc lg hot">
+        <p class="kick">今日　約旦河東</p>
+        <p class="vs" style="font-size:calc(30px*var(--k))">耶和華今日要<mark>接</mark>你的師傅離開你<cite>列王紀下 2:3、5<br>（2:9、10 同一個動詞）</cite></p>
+        <p class="small"><span class="hb" lang="he">לֹקֵחַ</span>（<span class="tr">lōqēaḥ</span>）　同一個動詞 <span class="tr">lāqaḥ</span>。神親自來接祂的忠僕，不嘗死味。</p>
+        <p class="mg r" style="font-size:calc(28px*var(--k))">神用自己的方式，應允了他。</p>
+      </div>
+    </div>
+    <p class="foot">同一個動詞也用在以諾身上：「神將他<span class="r">取去</span>，他就不在世了。」<span class="tiny">（<span class="nw">創 5:24</span>）</span></p>
+  </div>
+</section>
+
+<!-- 27 -->
+<section class="slide" data-title="二 他喊的是誰">
+  <div class="page">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">2:12</span></header>
+    <h2 class="ttl">「以色列的戰車馬兵啊！」他在喊誰？</h2>
+    <div class="cols grow" style="--c:1.05fr 1fr;--g:34px;align-items:center">
+      <div class="stack" style="--g:18px">
+        <div class="vsg" style="padding:26px 30px"><p class="vs" style="font-size:calc(37px*var(--k));line-height:1.6">「我父啊！我父啊！<br><mark>以色列的戰車馬兵啊！</mark>」<cite>列王紀下 2:12</cite></p></div>
+        <p class="mg" style="font-size:calc(28px*var(--k))">他喊的不是天上發光的火車火馬。<br>他喊的，就是<b>以利亞</b>。</p>
+      </div>
+      <div class="stack" style="--g:14px">
+        <div class="box"><p class="hb" lang="he" style="font-size:calc(32px*var(--k));text-align:left">רֶכֶב יִשְׂרָאֵל וּפָרָשָׁיו</p><p class="small"><span class="tr">rekeb yiśrā’ēl ûpārāšāyw</span>｜「以色列的戰車，和<b class="red">它的</b>馬兵」。這是一句稱呼，接在「我父啊」後面。</p></div>
+        <div class="box" style="border-color:var(--red);border-width:2.5px"><h3>幾十年後，同一句話再出現一次</h3><p class="small">以利沙快死了，以色列王約阿施伏在他臉上哭，說的一字不差：「我父啊！我父啊！以色列的戰車馬兵啊！」（13:14）那時候沒有火車火馬，只有一位臨終的先知。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 28 -->
+<section class="slide" data-title="二 真正的國防">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">政治神學</span></header>
     <h2 class="ttl">真正保衛以色列的，是誰？</h2>
     <div class="cols grow" style="--c:1fr auto 1fr;--g:22px;align-items:center">
       <div class="stack" style="--g:16px">
         <p class="kick">世人的眼睛看見</p>
-        <div class="oq" style="font-size:26px">以色列人亞哈：<b>戰車二千輛</b>，兵一萬人。<span class="by">亞述王撒縵以色三世，庫爾克石碑（Kurkh Monolith）｜節譯</span></div>
-        <p class="small">主前 853 年，夸夸（Qarqar）之役。碑文上的反亞述聯軍裡，亞哈出的戰車最多。</p>
+        <div class="oq" style="font-size:calc(31px*var(--k))">以色列人亞哈：<br><b>戰車二千輛</b>，兵一萬人。<span class="by">亞述王撒縵以色三世，庫爾克石碑（Kurkh Monolith）｜節譯</span></div>
+        <p class="small">主前 853 年，夸夸（Qarqar）之役。碑文上的反亞述聯軍裡，<br>亞哈出的戰車最多。</p>
       </div>
-      <p class="vsx" style="font-size:44px">vs.</p>
+      <p class="vsx" style="font-size:calc(46px*var(--k))">vs.</p>
       <div class="stack" style="--g:16px">
         <p class="kick">以利沙看見</p>
-        <div class="box" style="border-color:var(--red);border-width:2.5px;padding:22px 26px"><p class="lead" style="font-family:var(--f-serif);font-size:30px">一個孤單站在神面前、<br>承載耶和華話語的<span class="red">先知</span>。</p></div>
+        <div class="box" style="border-color:var(--red);border-width:2.5px;padding:22px 26px"><p class="lead" style="font-family:var(--f-serif);font-size:calc(34px*var(--k))">一個孤單站在神面前、<br>承載耶和華話語的<span class="red">先知</span>。</p></div>
         <p class="mg">讓這個國家還沒有徹底毀滅的，<br>不是王宮裡的馬。</p>
       </div>
     </div>
@@ -921,86 +1011,86 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 27 -->
+<!-- 29 -->
 <section class="slide" data-title="二 兩份、兩片、一件外衣">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:9、12、13</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">2:9、12、13</span></header>
     <h2 class="ttl">作者藏在原文裡的雙關</h2>
     <div class="g3 grow" style="align-items:stretch">
-      <div class="nc lg"><span class="no">2:9</span><h3>他求「兩份」</h3><p class="hb" lang="he" style="font-size:30px;text-align:left">פִּי־<b class="red">שְׁנַיִם</b></p><p>長子的名分。</p></div>
-      <div class="nc lg"><span class="no">2:12</span><h3>他撕成「兩片」</h3><p class="hb" lang="he" style="font-size:30px;text-align:left">לִ<b class="red">שְׁנַיִם</b> קְרָעִים</p><p>同一個字 <span class="tr">šĕnayim</span>。他在悲痛中，把自己的衣服撕開。</p></div>
-      <div class="nc lg hot"><span class="no">2:13</span><h3>他拾起一件外衣</h3><p class="hb" lang="he" style="font-size:30px;text-align:left">אַדֶּרֶת</p><p><span class="tr">’adderet</span>，以利亞的外衣。當年以利亞呼召他，就是把外衣搭在他身上（王上 19:19）。</p></div>
+      <div class="nc lg"><span class="no">2:9</span><h3>他求「兩份」</h3><p class="hb" lang="he" style="font-size:calc(34px*var(--k));text-align:left">פִּי־<b class="red">שְׁנַיִם</b></p><p>長子的名分。</p></div>
+      <div class="nc lg"><span class="no">2:12</span><h3>他撕成「兩片」</h3><p class="hb" lang="he" style="font-size:calc(34px*var(--k));text-align:left">לִ<b class="red">שְׁנַיִם</b> קְרָעִים</p><p>同一個字 <span class="tr">šĕnayim</span>。他在悲痛中，把自己的衣服撕開。</p></div>
+      <div class="nc lg hot"><span class="no">2:13</span><h3>他拾起一件外衣</h3><p class="hb" lang="he" style="font-size:calc(34px*var(--k));text-align:left">אַדֶּרֶת</p><p><span class="tr">’adderet</span>，以利亞的外衣。當年以利亞呼召他，就是把外衣搭在他身上（<span class="nw">王上 19:19</span>）。</p></div>
     </div>
     <p class="foot">舊的身分<span class="r">撕裂</span>了，長子的職分<span class="r">披戴</span>上去了。</p>
   </div>
 </section>
 
-<!-- 28 -->
+<!-- 30 -->
 <section class="slide" data-title="二 以利亞的神在哪裡">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:14</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">2:14</span></header>
     <h2 class="ttl">外衣沒有魔法</h2>
-    <div class="cols grow" style="--c:1.05fr 1fr;--g:34px;align-items:center">
-      <div class="stack" style="--g:16px">
-        <div class="vsg" style="padding:24px 28px"><p class="vs" style="font-size:27px"><sup>14</sup>他用以利亞身上掉下來的外衣打水，說：「<mark>耶和華─以利亞的神在哪裡呢？</mark>」打水之後，水也左右分開，以利沙就過來了。<cite>列王紀下 2:14</cite></p></div>
-        <p class="mg" style="font-size:23px">以利亞走了。以利亞的神，還在不在？</p>
+    <div class="cols grow" style="--c:1fr 1.08fr;--g:28px;align-items:center">
+      <div class="stack" style="--g:14px">
+        <div class="vsg" style="padding:20px 24px"><p class="vs" style="font-size:calc(31px*var(--k))"><span class="nw"><sup>14</sup>他</span>用以利亞身上掉下來的外衣打水，說：「<mark>耶和華─以利亞的神在哪裡呢？</mark>」打水之後，水也左右分開，以利沙就過來了。<cite>列王紀下 2:14</cite></p></div>
+        <p class="mg" style="font-size:calc(28px*var(--k))">以利亞走了。以利亞的神，還在不在？</p>
         <div class="box dash"><p class="small"><b>球拍和冠軍：</b>贏得比賽的，從來不是那支球拍，是握著球拍的人。</p></div>
       </div>
       <div class="stack" style="--g:12px">
         <p class="kick">原文的順序</p>
         <div class="nc"><h3>① 他打水</h3></div>
-        <div class="nc"><h3>② 他問：「耶和華─以利亞的神在哪裡呢？」</h3></div>
-        <div class="nc hot"><h3>③ 「他也打水」　<span class="hb" lang="he">אַף־הוּא</span>（<span class="tr">’ap-hû’</span>）</h3><p>原文第二次寫「打水」。和合本譯作「打水之後」。</p></div>
+        <div class="nc"><h3>② 他呼求：以利亞的神在哪裡</h3></div>
+        <div class="nc hot"><h3>③ 「他也打水」　<span class="hb" lang="he">אַף־הוּא</span>（<span class="tr nw">’ap-hû’</span>）</h3><p>原文第二次寫「打水」。<br>和合本譯作「打水之後」。</p></div>
         <div class="nc"><h3>④ 水就左右分開</h3></div>
-        <p class="small">分開約旦河的，不是以利亞的遺物，是<b class="red">以利亞的神</b>。</p>
+        <p class="small">分開約旦河的，不是以利亞的遺物，是<b class="red nw">以利亞的神</b>。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 29 -->
+<!-- 31 -->
 <section class="slide" data-title="二 新摩西與新約書亞">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">救贖歷史的回聲</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">救贖歷史的回聲</span></header>
     <h2 class="ttl">這條路，以色列人走過一次</h2>
     <div class="cmp grow ctr">
       <div class="cmp-r hd"><span></span><span>昔日</span><span class="red">今日</span></div>
-      <div class="cmp-r"><span class="k">過水</span><span>摩西分開紅海，百姓走乾地 <small>出 14:21</small></span><span>以利亞分開約旦河，二人走乾地 <small>王下 2:8</small></span></div>
-      <div class="cmp-r"><span class="k">離世</span><span>摩西死在約旦河東的摩押地，「沒有人知道他的墳墓」 <small>申 34:5–6</small></span><span>以利亞在約旦河東升天，五十人找了三天「也沒有找著」 <small>2:17</small></span></div>
-      <div class="cmp-r"><span class="k">接棒</span><span>約書亞「被智慧的靈充滿」，百姓聽從他 <small>申 34:9；書 4:14</small></span><span>「感動以利亞的靈感動以利沙了」，門徒俯伏 <small>2:15</small></span></div>
-      <div class="cmp-r"><span class="k">再過河</span><span>約書亞過約旦河，第一站是耶利哥 <small>書 3–6 章</small></span><span>以利沙過約旦河，第一站是耶利哥 <small>2:14–18</small></span></div>
+      <div class="cmp-r"><span class="k">過水</span><span>摩西分開紅海，百姓走乾地 <small><span class="nw">出 14:21</span></small></span><span>以利亞分開約旦河，二人走乾地 <small><span class="nw">王下 2:8</span></small></span></div>
+      <div class="cmp-r"><span class="k">離世</span><span>摩西死在約旦河東的摩押地，「沒有人知道他的墳墓」 <small><span class="nw">申 34:5–6</span></small></span><span>以利亞在約旦河東升天，五十人找了三天「也沒有找著」 <small>2:17</small></span></div>
+      <div class="cmp-r"><span class="k">接棒</span><span>約書亞「被智慧的靈充滿」，百姓聽從他 <small><span class="nw">申 34:9</span>；<span class="nw">書 4:14</span></small></span><span>「感動以利亞的靈感動以利沙了」，門徒俯伏 <small>2:15</small></span></div>
+      <div class="cmp-r"><span class="k">再過河</span><span>約書亞過約旦河，第一站是耶利哥 <small><span class="nw">書 3–6 章</span></small></span><span>以利沙過約旦河，第一站是耶利哥 <small><span class="nw">2:14–18</span></small></span></div>
       <div class="cmp-r"><span class="k">名字</span><span>約書亞：「耶和華是拯救」</span><span>以利沙：「我的神是拯救」</span></div>
     </div>
     <p class="mg" style="align-self:center">以利亞是新的摩西，以利沙是新的約書亞。</p>
   </div>
 </section>
 
-<!-- 30 -->
+<!-- 32 -->
 <section class="slide" data-title="二 屬靈的再征服">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">小結</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">小結</span></header>
     <h2 class="ttl">新的出埃及，新的進迦南</h2>
     <div class="stack grow ctr" style="--g:22px">
       <div class="cols" style="--c:1fr 80px 1fr;--g:14px;align-items:stretch">
-        <div class="nc lg"><p class="kick">亞哈和耶洗別做的事</p><h3>應許之地，重新變成迦南</h3><p>亞哈在撒馬利亞建造巴力的廟，為巴力築壇，又做亞舍拉（王上 16:32–33）。神的百姓活得和迦南人沒有兩樣。</p></div>
-        <p class="vsx" style="font-size:54px">→</p>
+        <div class="nc lg"><p class="kick">亞哈和耶洗別做的事</p><h3>應許之地，重新變成迦南</h3><p>亞哈在撒馬利亞建造巴力的廟，為巴力築壇，又做亞舍拉（<span class="nw">王上 16:32–33</span>）。神的百姓活得和迦南人沒有兩樣。</p></div>
+        <p class="vsx" style="font-size:calc(54px*var(--k))">→</p>
         <div class="nc lg hot"><p class="kick">神做的事</p><h3>興起新的約書亞，再征服一次</h3><p>這一次不靠刀劍。以利沙手上只有一件外衣，和耶和華的話。</p></div>
       </div>
-      <p class="big-q" style="text-align:center;font-size:38px">屬靈的「<span class="r">再征服</span>」<span class="en" style="font-size:26px;color:var(--mute)">　reconquest</span></p>
+      <p class="big-q" style="text-align:center;font-size:calc(42px*var(--k))">屬靈的「<span class="r">再征服</span>」<span class="en" style="font-size:calc(31px*var(--k));color:var(--mute)">　reconquest</span></p>
     </div>
   </div>
 </section>
 
-<!-- 31 -->
+<!-- 33 -->
 <section class="slide" data-title="二 五十個壯士找了三天">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">二｜長子權與國防</span><span class="src">2:15–18</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src"><span class="nw">2:15–18</span></span></header>
     <h2 class="ttl">嘴巴承認了，心裡還在用老方法想</h2>
     <div class="stack grow ctr" style="--g:22px">
       <div class="tline" style="--n:4">
         <div class="ev"><span class="yr">2:15</span><p><b>俯伏在地</b><br>「感動以利亞的靈感動以利沙了。」</p><p class="tiny">原文：以利亞的靈「<b class="red">停在</b>」以利沙身上（<span class="tr">nāḥâ</span>）</p></div>
         <div class="ev"><span class="yr">2:16</span><p><b>下一秒</b><br>「我們有五十個壯士，去找找你師傅吧，也許掉在哪座山上了。」<span class="tiny">（大意）</span></p></div>
-        <div class="ev bad"><span class="yr">2:17</span><p><b>再三催促</b><br>「他難以推辭」，只好讓他們去。</p><p class="tiny">原文：催到他「<b class="red">不好意思</b>」（<span class="tr">‘ad-bōš</span>）</p></div>
+        <div class="ev bad"><span class="yr">2:17</span><p><b>再三催促</b><br>「他難以推辭」，只好讓他們去。</p><p class="tiny">原文：催到他「<b class="red">不好意思</b>」（<span class="tr nw">‘ad-bōš</span>）</p></div>
         <div class="ev"><span class="yr">2:18</span><p><b>三天以後</b><br>「我豈沒有告訴你們不必去嗎？」</p></div>
       </div>
       <div class="cols" style="--c:1.2fr 1fr;--g:30px;align-items:center">
@@ -1011,12 +1101,12 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 32 -->
+<!-- 34 -->
 <section class="slide chap" data-title="三 扉頁：走回頭路的雙重印證" id="s3">
-  <div class="page">
+  <div class="page u1">
     <p class="chap-n">參</p>
     <div class="chap-b">
-      <p class="kick">列王紀下 2:19–25 ⦁ 第三幕</p>
+      <p class="kick">列王紀下 <span class="nw">2:19–25</span> ⦁ 第三幕</p>
       <h2 class="chap-t">走回頭路的<br>雙重印證</h2>
       <p class="chap-s">耶利哥的恩典，伯特利的審判</p>
       <ul class="chap-k"><li class="h">這一段會看到</li><li>一座被咒詛的城，得了醫治</li><li>「禿頭的上去吧」到底在罵什麼</li><li>兩隻母熊，和一條寫了很久的盟約</li></ul>
@@ -1024,47 +1114,42 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 33 -->
+<!-- 35 -->
 <section class="slide" data-title="三 經文：列王紀下 2:19–25">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">新標點和合本</span></header>
-    <div class="cols grow" style="--c:1.75fr 1fr;--g:26px">
-      <div class="vsg">
-        <p class="vs" style="font-size:22px"><sup>19</sup>耶利哥城的人對以利沙說：「這城的地勢美好，我主看見了；只是<mark>水惡劣，土產不熟而落</mark>。」<sup>20</sup>以利沙說：「你們拿一個新瓶來，裝鹽給我」；他們就拿來給他。<sup>21</sup>他出到水源，將鹽倒在水中，說：「<mark>耶和華如此說</mark>：『我治好了這水，從此必不再使人死，也不再使地土不生產。』」<sup>22</sup>於是那水治好了，直到今日，正如以利沙所說的。<br><sup>23</sup>以利沙從那裡上伯特利去，正上去的時候，有些童子從城裡出來，戲笑他說：「<mark>禿頭的上去吧！禿頭的上去吧！</mark>」<sup>24</sup>他回頭看見，就<mark>奉耶和華的名</mark>咒詛他們。於是有兩個母熊從林中出來，撕裂他們中間四十二個童子。<sup>25</sup>以利沙從伯特利上迦密山，又從迦密山回到撒馬利亞。<cite>列王紀下 2:19–25</cite></p>
-      </div>
-      <div class="stack ctr" style="--g:18px">
-        <p class="mg">兩座城，<br>兩種迎接先知的方式。</p>
-        <p class="mg r">留意兩次「耶和華」：<br>「耶和華如此說」，<br>「奉耶和華的名」。</p>
-      </div>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read r25 grow">
+        <p class="vs"><span class="nw"><sup>19</sup>耶</span>利哥城的人對以利沙說：「這城的地勢美好，我主看見了；只是<mark>水惡劣，土產不熟而落</mark>。」<span class="nw"><sup>20</sup>以</span>利沙說：「你們拿一個新瓶來，裝鹽給我」；他們就拿來給他。<span class="nw"><sup>21</sup>他</span>出到水源，將鹽倒在水中，說：「<mark>耶和華如此說</mark>：『我治好了這水，從此必不再使人死，也不再使地土不生產。』」<span class="nw"><sup>22</sup>於</span>是那水治好了，直到今日，正如以利沙所說的。<br><span class="nw"><sup>23</sup>以</span>利沙從那裡上伯特利去，正上去的時候，有些童子從城裡出來，戲笑他說：「<mark>禿頭的上去吧！禿頭的上去吧！</mark>」<span class="nw"><sup>24</sup>他</span>回頭看見，就<mark>奉耶和華的名</mark>咒詛他們。於是有兩個母熊從林中出來，撕裂他們中間四十二個童子。<span class="nw"><sup>25</sup>以</span>利沙從伯特利上迦密山，又從迦密山回到撒馬利亞。<cite>列王紀下 <span class="nw">2:19–25</span></cite></p>
     </div>
+    <p class="mg" style="align-self:center">兩座城，兩種迎接先知的方式。</p>
   </div>
 </section>
 
-<!-- 34 -->
+<!-- 36 -->
 <section class="slide" data-title="三 故事為什麼沒有停在第 18 節">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">結構的問題</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">結構的問題</span></header>
     <h2 class="ttl">如果只是「接棒成功」，第 18 節就可以結束了</h2>
     <div class="g2 grow" style="align-items:stretch">
-      <div class="nc lg" style="background:var(--note)"><p class="kick">2:19–22　耶利哥</p><h3 style="font-size:32px">恩典的記號</h3><p>曾經被咒詛的城，得了醫治。</p></div>
-      <div class="nc lg hot"><p class="kick">2:23–24　伯特利</p><h3 style="font-size:32px;color:var(--red)">審判的記號</h3><p>名叫「神的殿」的城，遇見審判。</p></div>
+      <div class="nc lg" style="background:var(--note)"><p class="kick"><span class="nw">2:19–22</span>　耶利哥</p><h3 style="font-size:calc(36px*var(--k))">恩典的記號</h3><p>曾經被咒詛的城，得了醫治。</p></div>
+      <div class="nc lg hot"><p class="kick"><span class="nw">2:23–24</span>　伯特利</p><h3 style="font-size:calc(36px*var(--k));color:var(--red)">審判的記號</h3><p>名叫「神的殿」的城，遇見審判。</p></div>
     </div>
     <div class="box" style="padding:14px 24px"><p class="small" style="text-align:center">「新的約書亞」踏進應許之地，作者立刻讓全以色列看見：<br><b class="red">耶和華的話語，在這個世代要怎樣運作。</b></p></div>
   </div>
 </section>
 
-<!-- 35 -->
+<!-- 37 -->
 <section class="slide" data-title="三 耶利哥：水惡劣">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:19、21 的原文</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">2:19、21 的原文</span></header>
     <h2 class="ttl">不只是農作物歉收</h2>
     <div class="cols grow" style="--c:1fr 1.1fr;--g:32px">
       <div class="stack ctr" style="--g:16px">
-        <p class="vs" style="font-size:25px"><sup>19</sup>這城的地勢美好，我主看見了；只是水惡劣，<mark>土產不熟而落</mark>。<cite>列王紀下 2:19</cite></p>
-        <p class="mg" style="font-size:23px">耶利哥的人來了，稱他「我主」，<br>把城裡的苦處老實告訴他。</p>
+        <p class="vs" style="font-size:calc(30px*var(--k))"><span class="nw"><sup>19</sup>這</span>城的地勢美好，我主看見了；只是水惡劣，<mark>土產不熟而落</mark>。<cite>列王紀下 2:19</cite></p>
+        <p class="mg" style="font-size:calc(28px*var(--k))">耶利哥的人來了，稱他「我主」，<br>把城裡的苦處老實告訴他。</p>
       </div>
       <div class="stack ctr" style="--g:14px">
-        <div class="box"><p class="hb" lang="he" style="font-size:34px;text-align:left">מְשַׁכָּלֶת</p><p class="small"><span class="tr">mĕšakkelet</span>，字根 <span class="tr">šākal</span>｜本義是「<b class="red">流產、使人喪子</b>」。2:19 和 2:21 都用這個字。</p></div>
+        <div class="box"><p class="hb" lang="he" style="font-size:calc(38px*var(--k));text-align:left">מְשַׁכָּלֶת</p><p class="small"><span class="tr">mĕšakkelet</span>，字根 <span class="tr">šākal</span>｜本義是「<b class="red">流產、使人喪子</b>」。2:19 和 2:21 都用這個字。</p></div>
         <div class="box"><h3>翻譯怎麼處理</h3><ul class="dot small">
           <li><b>和合本</b>　「土產不熟而落」（2:19）、「地土不生產」（2:21）</li>
           <li><b>ESV、NRSV</b>　2:19 作 <span class="en">unfruitful</span>，2:21 作 <span class="en">miscarriage</span>（流產）</li>
@@ -1075,72 +1160,72 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 36 -->
+<!-- 38 -->
 <section class="slide" data-title="三 耶利哥：咒詛之城">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">書 6:26；王上 16:34</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src"><span class="nw">書 6:26</span>；<span class="nw">王上 16:34</span></span></header>
     <h2 class="ttl">為什麼耶利哥是一座「喪子之城」？</h2>
     <div class="stack grow ctr" style="--g:22px">
       <div class="tline" style="--n:3">
-        <div class="ev"><span class="yr" style="font-size:30px">約書亞的時候</span><p class="vs sm" style="border-left-width:3px">有興起重修這耶利哥城的人，當在耶和華面前受咒詛。他立根基的時候，<mark>必喪長子</mark>，安門的時候，<mark>必喪幼子</mark>。<cite>約書亞記 6:26</cite></p></div>
-        <div class="ev bad"><span class="yr" style="font-size:30px;color:var(--red)">亞哈年間</span><p class="vs sm" style="border-left-width:3px">有<mark>伯特利人</mark>希伊勒重修耶利哥城；立根基的時候，喪了長子亞比蘭；安門的時候，喪了幼子西割，正如耶和華藉嫩的兒子約書亞所說的話。<cite>列王紀上 16:34</cite></p></div>
-        <div class="ev"><span class="yr" style="font-size:30px">現在</span><p style="font-size:21px">「新的約書亞」以利沙過了約旦河，第一站，走進舊的約書亞所咒詛的城。</p><p class="mg" style="font-size:22px">城裡的人，就活在這個咒詛的陰影底下。</p></div>
+        <div class="ev"><span class="yr" style="font-size:calc(34px*var(--k))">約書亞的時候</span><p class="vs sm" style="border-left-width:3px">有興起重修這耶利哥城的人，當在耶和華面前受咒詛。他立根基的時候，<mark>必喪長子</mark>，安門的時候，<mark>必喪幼子</mark>。<cite>約書亞記 6:26</cite></p></div>
+        <div class="ev bad"><span class="yr" style="font-size:calc(34px*var(--k));color:var(--red)">亞哈年間</span><p class="vs sm" style="border-left-width:3px">有<mark>伯特利人</mark>希伊勒重修耶利哥城；立根基的時候，喪了長子亞比蘭；安門的時候，喪了幼子西割，正如耶和華藉嫩的兒子約書亞所說的話。<cite>列王紀上 16:34</cite></p></div>
+        <div class="ev"><span class="yr" style="font-size:calc(34px*var(--k))">現在</span><p style="font-size:calc(27px*var(--k))">「新的約書亞」以利沙過了約旦河，第一站，走進舊的約書亞所咒詛的城。</p><p class="mg" style="font-size:calc(28px*var(--k))">城裡的人，就活在這個咒詛的陰影底下。</p></div>
       </div>
       <p class="foot">耶利哥，是以色列歷史上最有名的<span class="r">咒詛之城</span>。</p>
     </div>
   </div>
 </section>
 
-<!-- 37 -->
+<!-- 39 -->
 <section class="slide" data-title="三 耶利哥：新瓶與鹽">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:20–21</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src"><span class="nw">2:20–21</span></span></header>
     <h2 class="ttl">治好水的，不是鹽</h2>
     <div class="cols grow" style="--c:1fr 1.15fr;--g:32px;align-items:center">
       <div class="stack" style="--g:14px">
-        <div class="box"><h3>新瓶和鹽：看得見的記號</h3><p class="small">一瓶鹽倒進水源，只會讓水更鹹。鹽在律法裡是「立約的鹽」（利 2:13），指向潔淨和盟約。</p></div>
-        <div class="box"><h3>就像瑪拉的那棵樹</h3><p class="small">摩西把樹丟進苦水裡，「水就變甜了」。那一次神說：「我─耶和華是醫治你的。」（出 15:25–26）</p></div>
+        <div class="box"><h3>新瓶和鹽：看得見的記號</h3><p class="small">一瓶鹽倒進水源，只會讓水更鹹。鹽在律法裡是「立約的鹽」（<span class="nw">利 2:13</span>），指向潔淨和盟約。</p></div>
+        <div class="box"><h3>就像瑪拉的那棵樹</h3><p class="small">摩西把樹丟進苦水裡，「水就變甜了」。那一次神說：「我─耶和華是醫治你的。」（<span class="nw">出 15:25–26</span>）</p></div>
       </div>
       <div class="stack" style="--g:18px">
-        <div class="vsg" style="padding:26px 30px"><p class="vs" style="font-size:29px"><sup>21</sup><mark>耶和華如此說</mark>：「<mark>我治好了這水</mark>，從此必不再使人死，也不再使地土不生產。」<cite>列王紀下 2:21</cite></p></div>
-        <p class="mg r" style="font-size:23px">說話的是耶和華，<br>動手醫治的也是耶和華。</p>
+        <div class="vsg" style="padding:26px 30px"><p class="vs" style="font-size:calc(33px*var(--k))"><sup>21</sup><mark>耶和華如此說</mark>：「<mark>我治好了這水</mark>，從此必不再使人死，也不再使地土不生產。」<cite>列王紀下 2:21</cite></p></div>
+        <p class="mg r" style="font-size:calc(28px*var(--k))">說話的是耶和華，<br>動手醫治的也是耶和華。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 38 -->
+<!-- 40 -->
 <section class="slide" data-title="三 耶利哥：從水源醫治">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:21 的一個動作</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">2:21 的一個動作</span></header>
     <h2 class="ttl">他走到水源那裡去</h2>
     <div class="cols grow" style="--c:1.1fr 1fr;--g:34px;align-items:center">
       <div class="stack" style="--g:18px">
-        <div class="oq" style="font-size:24px">我在義大利北部山谷的一間小旅店住過，地板髒得可怕。我本來想勸老闆娘好好刷一刷；仔細一看，那地板是泥做的。她越刷，只會越糟。<span class="en">Ours is not a case for mending, but for making new.</span><span class="by">司布真（C. H. Spurgeon），講章第 743 篇｜節譯</span></div>
-        <p class="mg" style="font-size:22px">我們的光景不是修補就好，是要重新造過。</p>
+        <div class="oq" style="font-size:calc(29px*var(--k))">我在義大利北部山谷的一間小旅店住過，地板髒得可怕。我本來想勸老闆娘好好刷一刷；仔細一看，那地板是泥做的。她越刷，只會越糟。<span class="en">Ours is not a case for mending,<br>but for making new.</span><span class="by">司布真（C. H. Spurgeon）<br>講章第 743 篇｜節譯</span></div>
+        <p class="mg" style="font-size:calc(28px*var(--k))">不是修補就好，是要重新造過。</p>
       </div>
       <div class="stack" style="--g:16px">
-        <p class="vs" style="font-size:26px"><sup>21</sup>他<mark>出到水源</mark>，將鹽倒在水中<cite>列王紀下 2:21</cite></p>
-        <div class="shift"><div class="from"><span class="strike">在下游清理溝渠</span></div><span class="arw">→</span><div class="to">從<span class="red">源頭</span>醫治</div></div>
+        <p class="vs" style="font-size:calc(31px*var(--k))"><span class="nw"><sup>21</sup>他</span><mark>出到水源</mark>，將鹽倒在水中<cite>列王紀下 2:21</cite></p>
+        <div class="shift"><div class="from"><span class="strike">在下游清理</span></div><span class="arw">→</span><div class="to">從<span class="red">源頭</span>醫治</div></div>
         <p class="small">耶利哥的地勢美好，看得見的都不差。壞的是源頭。源頭不改變，底下再怎麼整理，流出來的還是死水。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 39 -->
+<!-- 41 -->
 <section class="slide" data-title="三 從咒詛城到恩典鎮">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:22</span></header>
+  <div class="page u0">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">2:22</span></header>
     <h2 class="ttl">咒詛之城，變成恩典之城</h2>
     <div class="stack grow ctr" style="--g:26px">
       <div class="shift" style="padding:26px 34px;grid-template-columns:1fr 90px 1fr">
-        <div class="from" style="font-size:38px;font-weight:900">咒詛城<small style="font-size:24px">Curseville</small></div>
-        <span class="arw" style="font-size:54px">→</span>
-        <div class="to" style="font-size:44px;color:var(--red)">恩典鎮<small style="font-size:24px">Graceburgh</small></div>
+        <div class="from" style="font-size:calc(42px*var(--k));font-weight:900">咒詛城<small style="font-size:calc(29px*var(--k))">Curseville</small></div>
+        <span class="arw" style="font-size:calc(54px*var(--k))">→</span>
+        <div class="to" style="font-size:calc(46px*var(--k));color:var(--red)">恩典鎮<small style="font-size:calc(29px*var(--k))">Graceburgh</small></div>
       </div>
       <div class="cols" style="--c:1.2fr 1fr;--g:34px;align-items:center">
-        <p class="vs" style="font-size:26px"><sup>22</sup>於是那水治好了，<mark>直到今日</mark>，正如以利沙所說的。<cite>列王紀下 2:22</cite></p>
+        <p class="vs" style="font-size:calc(31px*var(--k))"><span class="nw"><sup>22</sup>於</span>是那水治好了，<mark>直到今日</mark>，正如以利沙所說的。<cite>列王紀下 2:22</cite></p>
         <div class="stack" style="--g:12px">
           <p class="small">作者跳出故事，對讀者說：你現在去看，那水還是好的。</p>
           <p class="tiny">「咒詛城」「恩典鎮」是戴維斯（Dale Ralph Davis）的說法｜大意</p>
@@ -1151,15 +1236,15 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 40 -->
+<!-- 42 -->
 <section class="slide" data-title="三 最常被拿來攻擊的經文">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:23–24</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src"><span class="nw">2:23–24</span></span></header>
     <h2 class="ttl">這大概是舊約最常被質疑的兩節經文</h2>
     <div class="cols grow" style="--c:1.25fr 1fr;--g:30px;align-items:center">
-      <div class="vsg" style="padding:24px 30px"><p class="vs" style="font-size:26px"><sup>23</sup>以利沙從那裡上伯特利去，正上去的時候，有些<mark>童子</mark>從城裡出來，戲笑他說：「禿頭的上去吧！禿頭的上去吧！」<sup>24</sup>他回頭看見，就奉耶和華的名咒詛他們。於是有兩個母熊從林中出來，<mark>撕裂</mark>他們中間四十二個童子。<cite>列王紀下 2:23–24</cite></p></div>
+      <div class="vsg" style="padding:24px 30px"><p class="vs" style="font-size:calc(31px*var(--k))"><span class="nw"><sup>23</sup>以</span>利沙從那裡上伯特利去，正上去的時候，有些<mark>童子</mark>從城裡出來，戲笑他說：「禿頭的上去吧！禿頭的上去吧！」<span class="nw"><sup>24</sup>他</span>回頭看見，就奉耶和華的名咒詛他們。於是有兩個母熊從林中出來，<mark>撕裂</mark>他們中間四十二個童子。<cite>列王紀下 <span class="nw">2:23–24</span></cite></p></div>
       <div class="stack" style="--g:16px">
-        <div class="sticky p" style="font-size:21px"><span class="h">大家真正想問的</span>被笑一句禿頭，就叫熊來咬小孩？<br>這樣的神，我敢信嗎？</div>
+        <div class="sticky p" style="font-size:calc(27px*var(--k))"><span class="h">大家真正想問的</span>被笑一句禿頭，就叫熊來咬小孩？<br>這樣的神，我敢信嗎？</div>
         <div class="box"><h3>我們要看四個細節</h3><ul class="lst small" style="gap:6px">
           <li><b>1</b><span>地點是伯特利</span></li>
           <li><b>2</b><span>「童子」是誰</span></li>
@@ -1171,121 +1256,136 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 41 -->
+<!-- 43 -->
 <section class="slide" data-title="三 細節一：地點是伯特利">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">細節 1</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">細節 1</span></header>
     <h2 class="ttl">第一，這裡是伯特利</h2>
     <div class="cols grow" style="--c:1fr 1.05fr;--g:32px;align-items:center">
       <div class="stack" style="--g:16px">
-        <p class="big-q" style="font-size:38px">名字叫「神的殿」，<br>裡面供的是<span class="r">金牛犢</span>。</p>
+        <p class="big-q" style="font-size:calc(42px*var(--k))">名字叫「神的殿」，<br>裡面供的是<span class="r">金牛犢</span>。</p>
         <p class="small">王國分裂以後，耶羅波安在這裡安了金牛犢、築了壇、立了自己的祭司。伯特利是北國偶像崇拜的大本營。</p>
-        <p class="small">後來有人直接對先知阿摩司說：「不要在伯特利再說預言；因為這裡有<b class="red">王的聖所</b>。」（摩 7:13）</p>
+        <p class="small">後來有人直接對先知阿摩司說：「不要在伯特利再說預言；因為這裡有<b class="red nw">王的聖所</b>。」（<span class="nw">摩 7:13</span>）</p>
       </div>
       <div class="stack" style="--g:18px">
-        <p class="vs"><sup>28</sup>耶羅波安王就籌劃定妥，鑄造了兩個金牛犢，對眾民說：「……這就是領你們出埃及地的神。」<sup>29</sup>他就把牛犢一隻安在<mark>伯特利</mark>，一隻安在但。<cite>列王紀上 12:28–29</cite></p>
-        <p class="mg r" style="font-size:22px">「從城裡出來」：<br>他們是出城來，迎面擋住他。</p>
+        <p class="vs"><span class="nw"><sup>28</sup>耶</span>羅波安王就籌劃定妥，鑄造了兩個金牛犢，對眾民說：「……這就是領你們出埃及地的神。」<span class="nw"><sup>29</sup>他</span>就把牛犢一隻安在<mark>伯特利</mark>，一隻安在但。<cite>列王紀上 <span class="nw">12:28–29</span></cite></p>
+        <p class="mg r" style="font-size:calc(28px*var(--k))">「從城裡出來」：<br>他們是出城來，迎面擋住他。</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 42 -->
+<!-- 44 -->
 <section class="slide" data-title="三 細節二：「童子」是誰">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">細節 2</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">細節 2</span></header>
     <h2 class="ttl">第二，他們多半不是天真的幼兒<small>2:23　<span class="hb" lang="he">נְעָרִים קְטַנִּים</span>（<span class="tr">nĕ‘ārîm qĕṭannîm</span>）；2:24　<span class="hb" lang="he">יְלָדִים</span>（<span class="tr">yĕlādîm</span>）</small></h2>
-    <div class="g2" style="align-items:stretch">
-      <div class="nc hot" style="padding:16px 20px"><h3>同樣的詞，可以指年輕人</h3><ul class="dot small">
-        <li>所羅門已經登基，還自稱「<b>幼童</b>」<span class="tiny">（王上 3:7）</span></li>
-        <li>便雅憫被稱為「小孩子」，他下埃及時名下列了十個兒子<span class="tiny">（創 44:20、46:21）</span></li>
-        <li>na‘ar 也指<b>僕役、屬下</b>：洗巴有十五個兒子<span class="tiny">（撒下 9:10、16:1）</span></li>
+    <div class="g2 grow" style="align-items:stretch">
+      <div class="nc lg hot"><h3>同樣的詞，可以指年輕人</h3><ul class="dot small">
+        <li>所羅門已經登基，還自稱「<b class="nw">幼童</b>」<span class="tiny">（<span class="nw">王上 3:7</span>）</span></li>
+        <li>便雅憫被稱為「小孩子」，他下埃及時名下列了十個兒子<span class="tiny">（<span class="nw">創 44:20</span>、46:21）</span></li>
+        <li><span class="tr">na‘ar</span> 也指<b>僕役、屬下</b>：洗巴有十五個兒子<span class="tiny">（<span class="nw">撒下 9:10</span>、16:1）</span></li>
       </ul></div>
-      <div class="nc" style="padding:16px 20px"><h3>同樣的詞，也可以指小孩</h3><ul class="dot small">
-        <li>乃縵的肉「好像<b>小孩子</b>的肉」<span class="tiny">（王下 5:14）</span></li>
-        <li>「<b>小孩子</b>要牽引牠們」<span class="tiny">（賽 11:6）</span></li>
-      </ul><p class="mg" style="font-size:20px;margin-top:6px">光靠這個詞，不能決定年齡。要看上下文。</p></div>
+      <div class="nc lg"><h3>同樣的詞，也可以指小孩</h3><ul class="dot small">
+        <li>乃縵的肉「<span class="nw">好像<b>小孩子</b>的肉</span>」<span class="tiny">（<span class="nw">王下 5:14</span>）</span></li>
+        <li>「<b>小孩子</b>要牽引牠們」<span class="tiny">（<span class="nw">賽 11:6</span>）</span></li>
+      </ul></div>
     </div>
-    <div class="g3 grow" style="align-items:center">
-      <div class="box"><h3>人很多</h3><p class="small">「他們<b class="red">中間</b>四十二個」（<span class="tr">mēhem</span>）：在場的不只四十二人。</p></div>
-      <div class="box"><h3>有組織</h3><p class="small">一起出城，對著先知，喊同一句話。</p></div>
-      <div class="box"><h3>可能和神廟有關</h3><p class="small">萊特哈特（Peter Leithart）推測，他們是金牛犢神廟的年輕僕役。</p></div>
-    </div>
+    <p class="mg" style="align-self:center">光靠這個詞，不能決定年齡。要看上下文。</p>
   </div>
 </section>
 
-<!-- 43 -->
+<!-- 45 -->
+<section class="slide" data-title="三 細節二：上下文的線索">
+  <div class="page u0">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">細節 2</span></header>
+    <h2 class="ttl">上下文給了三個線索</h2>
+    <div class="g3 grow" style="align-items:stretch">
+      <div class="nc lg"><span class="no">1</span><h3>人很多</h3><p>「他們<b class="red">中間</b>四十二個」（<span class="tr">mēhem</span>）：在場的不只四十二人。</p></div>
+      <div class="nc lg"><span class="no">2</span><h3>有組織</h3><p>一起出城，對著先知，喊同一句話。</p></div>
+      <div class="nc lg"><span class="no">3</span><h3>可能和神廟有關</h3><p>萊特哈特（Peter Leithart）推測，他們是金牛犢神廟的年輕僕役。</p></div>
+    </div>
+    <p class="foot">不像幾個調皮的小孩，比較像<span class="r">一群充滿敵意的伯特利年輕人</span>。</p>
+  </div>
+</section>
+
+<!-- 46 -->
 <section class="slide" data-title="三 細節三：「禿頭的上去吧」">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">細節 3</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">細節 3</span></header>
     <h2 class="ttl">第三，他們罵的不是髮型<small>2:23　<span class="hb" lang="he">עֲלֵה קֵרֵחַ</span>（<span class="tr">‘ălēh qērēaḥ</span>），連喊兩次</small></h2>
     <div class="g2 grow" style="align-items:stretch">
       <div class="nc lg">
         <h3>「禿頭的」</h3>
         <p>以利亞的樣子，原文直譯是「<b>多毛的人</b>」（1:8 <span class="hb" lang="he">בַּעַל שֵׂעָר</span>，<span class="tr">ba‘al śē‘ār</span>；和合本作「身穿毛衣」）。</p>
         <p>門徒也才說過，神要把他的主人「<b>從你頭上</b>」接去（2:3、5）。</p>
-        <div class="sticky p" style="font-size:20px;margin-top:6px">「你光禿禿的，一點都不像以利亞！<br>你的『頭』沒了，你算什麼先知！」</div>
+        <div class="sticky p" style="font-size:calc(26px*var(--k));margin-top:6px">「你光禿禿的，一點都不像以利亞！<br>你的『頭』沒了，你算什麼先知！」</div>
       </div>
       <div class="nc lg hot">
         <h3>「上去吧！」</h3>
         <p><span class="tr">‘ālâ</span>，和以利亞「<b>升</b>天」是同一個動詞（2:1、2:11）。</p>
         <p>他們在譏笑以利亞升天這件事，也在趕走眼前這位先知。</p>
-        <div class="sticky p" style="font-size:20px;margin-top:6px">「你師父不是升上去了嗎？<br>那你也上去啊！別來我們伯特利！」</div>
+        <div class="sticky p" style="font-size:calc(26px*var(--k));margin-top:6px">「你師父不是升上去了嗎？<br>那你也上去啊！別來我們伯特利！」</div>
       </div>
     </div>
     <p class="foot">他們嘲笑的，是<span class="r">神剛剛做的事</span>，和神剛剛差來的人。</p>
   </div>
 </section>
 
-<!-- 44 -->
+<!-- 47 -->
 <section class="slide" data-title="三 「下來」與「上去」">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">第 1 章和第 2 章的鏡像</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">第 1 章和第 2 章的鏡像</span></header>
     <h2 class="ttl">兩章放在一起，是一面鏡子</h2>
     <div class="cols grow" style="--c:1fr 1fr;--g:30px;align-items:center">
       <div class="stack" style="--g:14px">
         <p class="kick">第 1 章　王權的命令</p>
-        <div class="nc lg"><h3 style="font-size:34px">「神人哪，王吩咐你<span class="red">下來</span>！」</h3><p>對象：「多毛的」以利亞</p></div>
-        <p class="vsx" style="font-size:40px">↓</p>
-        <div class="box" style="text-align:center"><p class="lead">火從天上降下來</p><p class="tiny">王下 1:9–12</p></div>
+        <div class="nc lg"><h3 style="font-size:calc(34px*var(--k))">「神人哪，王吩咐你<span class="red">下來</span>！」</h3><p>對象：「多毛的」以利亞</p></div>
+        <p class="vsx" style="font-size:calc(42px*var(--k))">↓</p>
+        <div class="box" style="text-align:center"><p class="lead">火從天上降下來</p><p class="tiny"><span class="nw">王下 1:9–12</span></p></div>
       </div>
       <div class="stack" style="--g:14px">
         <p class="kick">第 2 章　偶像城的嘲笑</p>
-        <div class="nc lg hot"><h3 style="font-size:34px">「禿頭的<span class="red">上去</span>吧！」</h3><p>對象：「禿頭的」以利沙</p></div>
-        <p class="vsx" style="font-size:40px">↓</p>
-        <div class="box" style="text-align:center"><p class="lead">母熊從林中出來</p><p class="tiny">王下 2:23–24</p></div>
+        <div class="nc lg hot"><h3 style="font-size:calc(34px*var(--k))">「禿頭的<span class="red">上去</span>吧！」</h3><p>對象：「禿頭的」以利沙</p></div>
+        <p class="vsx" style="font-size:calc(42px*var(--k))">↓</p>
+        <div class="box" style="text-align:center"><p class="lead">母熊從林中出來</p><p class="tiny"><span class="nw">王下 2:23–24</span></p></div>
       </div>
     </div>
     <p class="mg" style="align-self:center">一個用命令，一個用嘲笑；兩邊都不要耶和華的話。</p>
   </div>
 </section>
 
-<!-- 45 -->
+<!-- 48 -->
 <section class="slide" data-title="三 細節四：盟約的母熊">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">細節 4</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">細節 4</span></header>
     <h2 class="ttl">第四，這是「盟約的母熊」</h2>
-    <div class="cols grow" style="--c:1.05fr 1fr;--g:32px">
-      <div class="stack ctr" style="--g:14px">
-        <p class="kick">西奈山立約的時候，早就寫下來了</p>
-        <p class="vs"><sup>21</sup>你們行事若與我反對，<mark>不肯聽從我</mark>……<sup>22</sup>我也要打發<mark>野地的走獸</mark>到你們中間，<mark>搶吃你們的兒女</mark>，吞滅你們的牲畜，使你們的人數減少，道路荒涼。<cite>利未記 26:21–22</cite></p>
-        <p class="aq" style="font-size:24px">牠們是盟約的母熊。<span class="en">They were covenant bears.</span><span class="by">戴維斯（Dale Ralph Davis）</span></p>
-      </div>
-      <div class="stack ctr" style="--g:12px">
-        <p class="kick">一個字根 <span class="tr">šākal</span>（使人喪子），把兩座城連起來</p>
-        <div class="box"><h3>利 26:22　盟約的警告</h3><p class="small"><span class="hb" lang="he">וְשִׁכְּלָה</span>　走獸「使你們喪子」（和合本：搶吃你們的兒女）</p></div>
-        <div class="box" style="background:var(--note)"><h3>王下 2:19、21　耶利哥</h3><p class="small"><span class="hb" lang="he">מְשַׁכָּלֶת</span>　喪子的咒詛，<b>被挪去</b></p></div>
-        <div class="box" style="border-color:var(--red);border-width:2.5px"><h3>王下 2:24　伯特利</h3><p class="small">走獸真的從林中出來，利未記的警告，<b class="red">臨到</b></p></div>
-        <p class="mg">聽從神的話，咒詛離開；<br>藐視神的話，咒詛臨到。</p>
-      </div>
+    <div class="stack grow ctr" style="--g:20px">
+      <p class="kick">西奈山立約的時候，早就寫下來了</p>
+      <p class="vs" style="font-size:calc(32px*var(--k))"><span class="nw"><sup>21</sup>你</span>們行事若與我反對，<mark>不肯聽從我</mark>……<span class="nw"><sup>22</sup>我</span>也要打發<mark>野地的走獸</mark>到你們中間，<mark>搶吃你們的兒女</mark>，吞滅你們的牲畜，使你們的人數減少，道路荒涼。<cite>利未記 <span class="nw">26:21–22</span></cite></p>
+      <p class="aq" style="font-size:calc(31px*var(--k))">牠們是盟約的母熊。<span class="en">They were covenant bears.</span><span class="by">戴維斯（Dale Ralph Davis）</span></p>
     </div>
   </div>
 </section>
 
-<!-- 46 -->
+<!-- 49 -->
+<section class="slide" data-title="三 細節四：一個字根，兩座城">
+  <div class="page u0">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">細節 4</span></header>
+    <h2 class="ttl">一個字根，把兩座城連起來<small><span class="tr">šākal</span>｜使人喪子</small></h2>
+    <div class="g3 grow" style="align-items:stretch">
+      <div class="nc lg"><p class="kick"><span class="nw">利 26:22</span></p><h3>盟約的警告</h3><p><span class="hb" lang="he">וְשִׁכְּלָה</span>　走獸「使你們喪子」（和合本：搶吃你們的兒女）</p></div>
+      <div class="nc lg" style="background:var(--note)"><p class="kick"><span class="nw">王下 2:19</span>、21</p><h3>耶利哥</h3><p><span class="hb" lang="he">מְשַׁכָּלֶת</span>　喪子的咒詛，<b>被挪去</b></p></div>
+      <div class="nc lg hot"><p class="kick"><span class="nw">王下 2:24</span></p><h3>伯特利</h3><p>走獸真的從林中出來，利未記的警告，<b class="red">臨到</b></p></div>
+    </div>
+    <p class="mg" style="align-self:center;text-align:center">聽從神的話，咒詛離開；<br>藐視神的話，咒詛臨到。</p>
+  </div>
+</section>
+
+<!-- 50 -->
 <section class="slide" data-title="三 不是私怨，是預告">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:24</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">2:24</span></header>
     <h2 class="ttl">不是先知的私怨，是給全北國的預告</h2>
     <div class="cols grow" style="--c:1fr 1.1fr;--g:32px">
       <div class="stack ctr" style="--g:14px">
@@ -1296,8 +1396,8 @@ a.nb{text-decoration:none}
       <div class="stack ctr" style="--g:14px">
         <p class="kick">「四十二」，在列王紀下還有一次</p>
         <div class="g2" style="gap:14px">
-          <div class="nc lg"><span class="no" style="font-size:54px">42</span><h3 style="font-size:23px">伯特利的童子</h3><p class="tiny">王下 2:24</p></div>
-          <div class="nc lg hot"><span class="no" style="font-size:54px">42</span><h3 style="font-size:23px">亞哈謝的弟兄</h3><p class="tiny">王下 10:12–14　耶戶審判亞哈家的時候</p></div>
+          <div class="nc lg"><span class="no" style="font-size:calc(54px*var(--k))">42</span><h3 style="font-size:calc(28px*var(--k))">伯特利的童子</h3><p class="tiny"><span class="nw">王下 2:24</span></p></div>
+          <div class="nc lg hot"><span class="no" style="font-size:calc(54px*var(--k))">42</span><h3 style="font-size:calc(28px*var(--k))">亞哈謝的弟兄</h3><p class="tiny"><span class="nw">王下 10:12–14</span><br>耶戶審判亞哈家</p></div>
         </div>
         <p class="small">公然抗拒耶和華話語的，不論是一座偶像的城，還是一個背道的王朝，最後都站不住。</p>
       </div>
@@ -1305,10 +1405,10 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 47 -->
+<!-- 51 -->
 <section class="slide" data-title="三 兩座城，同一位先知">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">並排來看</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">並排來看</span></header>
     <h2 class="ttl">同一位先知，同一位神，兩種結局</h2>
     <div class="cmp grow ctr">
       <div class="cmp-r hd"><span></span><span>耶利哥</span><span class="red">伯特利</span></div>
@@ -1324,18 +1424,18 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 48 -->
+<!-- 52 -->
 <section class="slide" data-title="三 回到王的門前">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">三｜走回頭路</span><span class="src">2:25</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">三｜走回頭路</span><span class="src">2:25</span></header>
     <h2 class="ttl">時鐘又開始走了</h2>
     <div class="cols grow" style="--c:1fr 1.1fr;--g:34px;align-items:center">
       <div class="stack" style="--g:18px">
-        <div class="vsg" style="padding:24px 28px"><p class="vs" style="font-size:28px"><sup>25</sup>以利沙從伯特利上<mark>迦密山</mark>，又從迦密山回到<mark>撒馬利亞</mark>。<cite>列王紀下 2:25</cite></p></div>
-        <p class="mg" style="font-size:23px">一個人，一件外衣，<br>站在背道的王門前。</p>
+        <div class="vsg" style="padding:24px 28px"><p class="vs" style="font-size:calc(32px*var(--k))"><span class="nw"><sup>25</sup>以</span>利沙從伯特利上<mark>迦密山</mark>，又從迦密山回到<mark>撒馬利亞</mark>。<cite>列王紀下 2:25</cite></p></div>
+        <p class="mg" style="font-size:calc(28px*var(--k))">一個人，一件外衣，<br>站在背道的王門前。</p>
       </div>
       <div class="stack" style="--g:14px">
-        <div class="nc lg"><h3>迦密山</h3><p>以利亞當年勝過巴力先知的地方（王上 18 章）。</p></div>
+        <div class="nc lg"><h3>迦密山</h3><p>以利亞當年勝過巴力先知的地方（<span class="nw">王上 18 章</span>）。</p></div>
         <div class="nc lg"><h3>撒馬利亞</h3><p>王城。亞哈建巴力廟的地方，也是下一章約蘭登基的地方（3:1）。</p></div>
         <p class="small">被暫停的王權年表，從這裡接著走。只是現在讀者知道了：<b class="red">王宮外面，有一位先知。</b></p>
       </div>
@@ -1343,86 +1443,86 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 49 -->
+<!-- 53 -->
 <section class="slide" data-title="新約圖畫一：約翰與耶穌" id="nt">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">新約的圖畫</span><span class="src">第一幅</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">新約的圖畫</span><span class="src">第一幅</span></header>
     <h2 class="ttl">第一幅：以利亞與以利沙，施洗約翰與耶穌</h2>
     <div class="cmp grow ctr">
       <div class="cmp-r hd"><span></span><span>列王紀</span><span class="red">福音書</span></div>
-      <div class="cmp-r"><span class="k">先來的</span><span>以利亞：「身穿毛衣，腰束皮帶」 <small>王下 1:8</small></span><span>約翰：「身穿駱駝毛的衣服，腰束皮帶」 <small>太 3:4；參 11:14</small></span></div>
+      <div class="cmp-r"><span class="k">先來的</span><span>以利亞：「身穿毛衣，腰束皮帶」 <small><span class="nw">王下 1:8</span></small></span><span>約翰：「身穿駱駝毛的衣服，腰束皮帶」 <small><span class="nw">太 3:4</span>；<span class="nw">參 11:14</span></small></span></div>
       <div class="cmp-r"><span class="k">名字</span><span>以利沙：「我的神是拯救」</span><span>耶穌（約書亞）：「耶和華是拯救」</span></div>
-      <div class="cmp-r"><span class="k">約旦河</span><span>分開河水以後，開始事奉 <small>2:14</small></span><span>在約旦河受洗，聖靈降下，開始事奉 <small>可 1:9–10</small></span></div>
-      <div class="cmp-r"><span class="k">所做的事</span><span>孩子復活、大痲瘋潔淨、幾個餅給百人吃還有剩 <small>4:32–44、5:1–14</small></span><span>「長大痲瘋的潔淨……死人復活」，五餅二魚 <small>太 11:5、14:13–21</small></span></div>
+      <div class="cmp-r"><span class="k">約旦河</span><span>分開河水以後，開始事奉 <small>2:14</small></span><span>在約旦河受洗，聖靈降下，開始事奉 <small><span class="nw">可 1:9–10</span></small></span></div>
+      <div class="cmp-r"><span class="k">所做的事</span><span>孩子復活、大痲瘋潔淨、幾個餅給百人吃還有剩 <small><span class="nw">4:32–44</span>、<span class="nw">5:1–14</span></small></span><span>「長大痲瘋的潔淨……死人復活」，五餅二魚 <small><span class="nw">太 11:5</span>、<span class="nw">14:13–21</span></small></span></div>
     </div>
-    <div class="box" style="border-color:var(--red);border-width:2.5px;padding:12px 22px"><p class="small">以利沙把咒詛從耶利哥挪開。基督走得更遠：「基督既為我們<b class="red">受了咒詛</b>，就贖出我們脫離律法的咒詛。」（加 3:13）</p></div>
+    <div class="box" style="border-color:var(--red);border-width:2.5px;padding:12px 22px"><p class="small">以利沙把咒詛從耶利哥挪開。基督走得更遠：「基督既為我們<b class="red">受了咒詛</b>，就贖出我們脫離律法的咒詛。」（<span class="nw">加 3:13</span>）</p></div>
   </div>
 </section>
 
-<!-- 50 -->
+<!-- 54 -->
 <section class="slide" data-title="新約圖畫二：升天的元首與教會">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">新約的圖畫</span><span class="src">第二幅</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">新約的圖畫</span><span class="src">第二幅</span></header>
     <h2 class="ttl">第二幅：升天的元首，和地上的教會</h2>
     <div class="cmp grow ctr">
       <div class="cmp-r hd"><span></span><span>以利亞和以利沙</span><span class="red">基督和教會</span></div>
-      <div class="cmp-r"><span class="k">升天</span><span>「以利亞就乘旋風升天去了」 <small>2:11</small></span><span>「這離開你們被接升天的耶穌」 <small>徒 1:11</small></span></div>
-      <div class="cmp-r"><span class="k">看見</span><span>「你若看見我，就必得著」 <small>2:10</small></span><span>「他們正看的時候，他就被取上升」 <small>徒 1:9</small></span></div>
-      <div class="cmp-r"><span class="k">聖靈</span><span>「感動以利亞的靈感動以利沙了」 <small>2:15</small></span><span>「聖靈降臨在你們身上，你們就必得著能力」 <small>徒 1:8</small></span></div>
-      <div class="cmp-r"><span class="k">披上</span><span>拾起以利亞的外衣 <small>2:13</small></span><span>「領受從上頭來的能力」，「領受」原文是「<b>穿上</b>」 <small>路 24:49</small></span></div>
-      <div class="cmp-r"><span class="k">頭</span><span>主人「從你頭上」被接去 <small>2:3 原文</small></span><span>「使他為教會作萬有之首」 <small>弗 1:22</small></span></div>
+      <div class="cmp-r"><span class="k">升天</span><span>「以利亞就乘旋風升天去了」 <small>2:11</small></span><span>「這離開你們被接升天的耶穌」 <small><span class="nw">徒 1:11</span></small></span></div>
+      <div class="cmp-r"><span class="k">看見</span><span>「你若看見我，就必得著」 <small>2:10</small></span><span>「他們正看的時候，他就被取上升」 <small><span class="nw">徒 1:9</span></small></span></div>
+      <div class="cmp-r"><span class="k">聖靈</span><span>「感動以利亞的靈感動以利沙了」 <small>2:15</small></span><span>「聖靈降臨在你們身上，你們就必得著能力」 <small><span class="nw">徒 1:8</span></small></span></div>
+      <div class="cmp-r"><span class="k">披上</span><span>拾起以利亞的外衣 <small>2:13</small></span><span>「領受從上頭來的能力」，「領受」原文是「<b>穿上</b>」 <small><span class="nw">路 24:49</span></small></span></div>
+      <div class="cmp-r"><span class="k">頭</span><span>主人「從你頭上」被接去 <small>2:3 原文</small></span><span>「使他為教會作萬有之首」 <small><span class="nw">弗 1:22</span></small></span></div>
     </div>
-    <p class="foot">以利沙的「頭」離開了他。教會的元首升了天，卻說：<span class="r">「我不撇下你們為孤兒。」</span><span class="tiny">（約 14:18）</span></p>
+    <p class="foot">以利沙的「頭」離開了他。教會的元首升了天，卻說：<span class="r">「我不撇下你們為孤兒。」</span><span class="tiny">（<span class="nw">約 14:18</span>）</span></p>
   </div>
 </section>
 
-<!-- 51 -->
+<!-- 55 -->
 <section class="slide" data-title="回應：三個生命反思" id="act">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">回應</span><span class="src">給我們的三個問題</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">回應</span><span class="src">給我們的三個問題</span></header>
     <h2 class="ttl">三個生命反思</h2>
     <div class="g3 grow" style="align-items:stretch">
-      <div class="nc lg"><span class="no">1</span><h3>眼光往哪裡看</h3><p>從「地上的戰車馬兵」，轉回「超越王權的聖言」。</p><p class="tiny">2:12</p></div>
+      <div class="nc lg"><span class="no">1</span><h3>眼光往哪裡看</h3><p>從「<span class="nw">地上的戰車馬兵</span>」，<br>轉回「<span class="nw">超越王權的聖言</span>」。</p><p class="tiny">2:12</p></div>
       <div class="nc lg"><span class="no">2</span><h3>禱告求的是什麼</h3><p>求「長子的責任」，不求「超能力的虛榮」。</p><p class="tiny">2:9</p></div>
-      <div class="nc lg hot"><span class="no">3</span><h3>福音有沒有被切掉一半</h3><p>「耶利哥的醫治恩典」和「伯特利的聖潔敬畏」，一起領受。</p><p class="tiny">2:19–24</p></div>
+      <div class="nc lg hot"><span class="no">3</span><h3>福音有沒有被切半</h3><p>「耶利哥的醫治恩典」和「伯特利的聖潔敬畏」，一起領受。</p><p class="tiny"><span class="nw">2:19–24</span></p></div>
     </div>
   </div>
 </section>
 
-<!-- 52 -->
+<!-- 56 -->
 <section class="slide" data-title="反思一：眼光">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">回應｜反思一</span><span class="src">2:12</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">回應｜反思一</span><span class="src">2:12</span></header>
     <h2 class="ttl">反思一：從「地上的戰車馬兵」，轉回「超越王權的聖言」</h2>
     <div class="cols grow" style="--c:1fr 1.05fr;--g:32px;align-items:center">
       <div class="stack" style="--g:14px">
         <p class="kick">真正托住歷史和教會的，不是</p>
-        <div class="box"><p class="lead" style="font-size:25px"><span class="strike">某一位明星牧師</span></p></div>
-        <div class="box"><p class="lead" style="font-size:25px"><span class="strike">地上的政經實力</span></p></div>
+        <div class="box"><p class="lead" style="font-size:calc(30px*var(--k))"><span class="strike">某一位明星牧師</span></p></div>
+        <div class="box"><p class="lead" style="font-size:calc(30px*var(--k))"><span class="strike">地上的政經實力</span></p></div>
         <p class="kick">是</p>
-        <div class="box" style="border-color:var(--red);border-width:2.5px;background:var(--note)"><p class="lead" style="font-size:25px">永不改變的「耶和華─以利亞的神」，<br>和祂永不落空的話語。</p></div>
+        <div class="box" style="border-color:var(--red);border-width:2.5px;background:var(--note)"><p class="lead" style="font-size:calc(30px*var(--k))">永不改變的<br>「耶和華─以利亞的神」，<br>和祂永不落空的話語。</p></div>
       </div>
       <div class="stack" style="--g:20px">
-        <p class="mg" style="font-size:23px">屬靈長輩會退場，<br>政治、經濟會動盪。<br>記得第 2 章那個被暫停的王權年表。</p>
+        <p class="mg" style="font-size:calc(28px*var(--k))">屬靈長輩會退場，<br>政治、經濟會動盪。<br>記得第 2 章那個被暫停的王權年表。</p>
         <div class="sticky"><span class="h">這一週，問自己</span>當我為教會、為國家的前途焦慮時，我第一個去看的，是新聞，還是神的話？</div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 53 -->
+<!-- 57 -->
 <section class="slide" data-title="反思二：長子的責任">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">回應｜反思二</span><span class="src">2:9</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">回應｜反思二</span><span class="src">2:9</span></header>
     <h2 class="ttl">反思二：求「長子的責任」，不求「超能力的虛榮」</h2>
     <div class="cols grow" style="--c:1.05fr 1fr;--g:32px;align-items:center">
       <div class="stack" style="--g:18px">
-        <p class="small">下一次禱告求「加倍的靈」，請提醒自己 <span class="tr">pî-šĕnayim</span> 真正的意思。</p>
-        <div class="shift" style="padding:20px 24px"><div class="from" style="font-size:24px">求在人前<br>顯威風的恩賜</div><span class="arw">→</span><div class="to" style="font-size:28px">求<span class="red">長子的心志</span></div></div>
-        <p class="mg" style="font-size:22px">撕裂自己安逸的舊衣服，<br>才拾得起那件外衣。</p>
+        <p class="small">下一次禱告求「加倍的靈」，請提醒自己 <span class="tr nw">pî-šĕnayim</span> 真正的意思。</p>
+        <div class="shift" style="padding:20px 24px"><div class="from" style="font-size:calc(29px*var(--k))">求在人前<br>顯威風的恩賜</div><span class="arw">→</span><div class="to" style="font-size:calc(32px*var(--k))">求<span class="red">長子的心志</span></div></div>
+        <p class="mg" style="font-size:calc(28px*var(--k))">撕裂自己安逸的舊衣服，<br>才拾得起那件外衣。</p>
       </div>
       <div class="stack" style="--g:12px">
-        <p class="kick">在一個充滿偶像與妥協的世代，長子接手的是</p>
+        <p class="kick">在一個充滿偶像與妥協的世代，<br>長子接手的是</p>
         <div class="nc"><h3>傳承真理</h3></div>
         <div class="nc"><h3>牧養群羊</h3></div>
         <div class="nc"><h3>對抗時代的潮流</h3></div>
@@ -1432,45 +1532,45 @@ a.nb{text-decoration:none}
   </div>
 </section>
 
-<!-- 54 -->
+<!-- 58 -->
 <section class="slide" data-title="反思三：恩典與聖潔">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">回應｜反思三</span><span class="src">2:19–24</span></header>
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">回應｜反思三</span><span class="src"><span class="nw">2:19–24</span></span></header>
     <h2 class="ttl">反思三：不要一個只有耶利哥、沒有伯特利的神</h2>
     <div class="g2 grow" style="align-items:stretch">
       <div class="nc lg" style="background:var(--note)">
         <p class="kick">對世界上破碎、絕望的人</p>
         <h3>帶著耶利哥的憐憫</h3>
-        <p>把基督這份能翻轉咒詛的活水，帶給他們。</p>
-        <p class="mg" style="font-size:21px">先有醫治的水，才有生命。</p>
+        <p>把基督這份能翻轉咒詛的活水，<br>帶給他們。</p>
+        <p class="mg" style="font-size:calc(27px*var(--k))">先有醫治的水，才有生命。</p>
       </div>
       <div class="nc lg hot">
         <p class="kick">對我們自己、對教會的敬拜</p>
         <h3>存著伯特利的敬畏</h3>
         <p>不輕慢神的話，不把「神的殿」變成迎合世俗的金牛犢祭壇。</p>
-        <p class="mg r" style="font-size:21px">先查自己，不是先查別人。</p>
+        <p class="mg r" style="font-size:calc(27px*var(--k))">先查自己，不是先查別人。</p>
       </div>
     </div>
     <div class="box" style="padding:14px 24px"><p class="small" style="text-align:center">人喜歡聽神醫治苦水，卻反感神審判罪惡。但恩典之所以寶貴，<b class="red">正是因為神的聖潔與公義是真實的</b>。</p></div>
   </div>
 </section>
 
-<!-- 55 -->
+<!-- 59 -->
 <section class="slide" data-title="結語：今天的一句話" id="end">
   <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">結語</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">結語</span></header>
     <div class="stack grow ctr" style="--g:26px;padding:0 20px">
       <p class="kick">今天的一句話</p>
-      <p class="big-q" style="font-size:40px">我們倚賴的領袖會退場，世界的權勢會失控；<br>神的國度與真理，<span class="r">從來沒有空窗</span>。</p>
+      <p class="big-q" style="font-size:calc(42px*var(--k))">我們倚賴的領袖會退場，世界的權勢會失控；<br>神的國度與真理，<span class="r">從來沒有空窗</span>。</p>
       <p class="lead" style="font-family:var(--f-serif);line-height:1.65">定睛仰望<span class="red">升天的元首</span>，堅持不離地承接祂所賜的<span class="red">聖靈與話語</span>，<br>在充滿咒詛與悖逆的世代，成為見證神醫治恩典與聖潔權柄的器皿。</p>
     </div>
   </div>
 </section>
 
-<!-- 56 -->
+<!-- 60 -->
 <section class="slide" data-title="附錄：和合本與原文" id="ap1">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">附錄</span><span class="src">出入對照</span></header>
+  <div class="page d1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">附錄</span><span class="src">出入對照</span></header>
     <h2 class="ttl">今天提到的：和合本與原文的出入</h2>
     <div class="cmp grow ctr nt">
       <div class="cmp-r hd"><span></span><span>和合本</span><span class="red">希伯來原文</span></div>
@@ -1480,21 +1580,29 @@ a.nb{text-decoration:none}
       <div class="cmp-r"><span class="k">2:15</span><span>感動以利亞的靈感動以利沙了</span><span>以利亞的靈「停在」以利沙身上　<span class="hb" lang="he">נָחָה</span></span></div>
       <div class="cmp-r"><span class="k">2:17</span><span>他難以推辭</span><span>「直到不好意思」　<span class="hb" lang="he">עַד־בֹּשׁ</span></span></div>
       <div class="cmp-r"><span class="k">2:19、21</span><span>土產不熟而落；地土不生產</span><span>「使人流產、喪子」　<span class="hb" lang="he">מְשַׁכָּלֶת</span></span></div>
-      <div class="cmp-r"><span class="k">利 26:22</span><span>搶吃你們的兒女</span><span>「使你們喪子」，同一個字根　<span class="hb" lang="he">וְשִׁכְּלָה</span></span></div>
+      <div class="cmp-r"><span class="k"><span class="nw">利 26:22</span></span><span>搶吃你們的兒女</span><span>「使你們喪子」，同一個字根　<span class="hb" lang="he">וְשִׁכְּלָה</span></span></div>
     </div>
   </div>
 </section>
 
-<!-- 57 -->
-<section class="slide" data-title="附錄：經文、文獻與人名" id="ap2">
-  <div class="page">
-    <header class="rh"><span>列王紀下 2:1–25</span><span class="sec">附錄</span><span class="src">回去再讀</span></header>
-    <h2 class="ttl">今天提到的經文、文獻與人名</h2>
-    <div class="g3 grow" style="align-items:start">
-      <div class="box"><h3>列王紀</h3><ul class="dot small"><li>王上 12:28–33</li><li>王上 16:29–34、17:1</li><li>王上 19:4–21</li><li>王下 1:2–18</li><li><b>王下 2:1–25</b></li><li>王下 3:1–3、4:32–44、5:1–14</li><li>王下 6:17、10:12–14、13:14–20</li></ul></div>
-      <div class="box"><h3>其他經文</h3><ul class="dot small"><li>創 5:24；出 14:21、15:22–26</li><li>利 2:13、26:21–22；申 21:17、34:5–9</li><li>書 3–4 章、6:26；伯 38:1</li><li>何 4:15；摩 7:13</li><li>太 3:4、11:5、14；可 1:9–10</li><li>路 9:54–55、24:49；約 14:18</li><li>徒 1:8–11；加 3:13；弗 1:20–23</li></ul></div>
-      <div class="box"><h3>文獻與人名</h3><ul class="dot small"><li><b>戴維斯</b> <span class="en">Dale Ralph Davis, 2 Kings: The Power and the Fury</span></li><li><b>萊特哈特</b> <span class="en">Peter Leithart, 1 &amp; 2 Kings</span></li><li><b>孔恩</b> <span class="en">Robert L. Cohn, 2 Kings</span></li><li><b>爾文</b> <span class="en">Brian P. Irwin, Tyndale Bulletin 67.1 (2016)</span></li><li><b>司布真</b> <span class="en">C. H. Spurgeon, Sermon 743</span></li><li><b>庫爾克石碑</b> <span class="en">Kurkh Monolith</span></li></ul></div>
+<!-- 61 -->
+<section class="slide" data-title="附錄：今天提到的經文" id="ap2">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">附錄</span><span class="src">回去再讀</span></header>
+    <h2 class="ttl">今天提到的經文</h2>
+    <div class="g2 grow" style="align-items:center">
+      <div class="box"><h3>列王紀</h3><ul class="dot small"><li><span class="nw">王上 12:28–33</span></li><li><span class="nw">王上 16:29–34</span>、17:1</li><li><span class="nw">王上 19:4–21</span></li><li><span class="nw">王下 1:2–18</span></li><li><b><span class="nw">王下 2:1–25</span></b></li><li><span class="nw">王下 3:1–3</span>、<span class="nw">4:32–44</span>、<span class="nw">5:1–14</span></li><li><span class="nw">王下 6:17</span>、<span class="nw">10:12–14</span>、<span class="nw">13:14–20</span></li></ul></div>
+      <div class="box"><h3>其他經文</h3><ul class="dot small"><li><span class="nw">創 5:24</span>；<span class="nw">出 14:21</span>、<span class="nw">15:22–26</span></li><li><span class="nw">利 2:13</span>、<span class="nw">26:21–22</span>；<span class="nw">申 21:17</span>、<span class="nw">34:5–9</span></li><li><span class="nw">書 3–4 章</span>、6:26；<span class="nw">伯 38:1</span></li><li><span class="nw">何 4:15</span>；<span class="nw">摩 7:13</span></li><li><span class="nw">太 3:4</span>、11:5、14；<span class="nw">可 1:9–10</span></li><li><span class="nw">路 9:54–55</span>、24:49；<span class="nw">約 14:18</span></li><li><span class="nw">徒 1:8–11</span>；<span class="nw">加 3:13</span>；<span class="nw">弗 1:20–23</span></li></ul></div>
     </div>
+  </div>
+</section>
+
+<!-- 62 -->
+<section class="slide" data-title="附錄：文獻與人名">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">附錄</span><span class="src">回去再讀</span></header>
+    <h2 class="ttl">今天提到的文獻與人名</h2>
+    <div class="grow stack ctr"><div class="box"><ul class="dot small"><li><b>戴維斯</b> <span class="en">Dale Ralph Davis, 2 Kings: The Power and the Fury</span></li><li><b>萊特哈特</b> <span class="en">Peter Leithart, 1 &amp; 2 Kings</span></li><li><b>孔恩</b> <span class="en">Robert L. Cohn, 2 Kings</span></li><li><b>爾文</b> <span class="en">Brian P. Irwin, Tyndale Bulletin 67.1 (2016)</span></li><li><b>司布真</b> <span class="en">C. H. Spurgeon, Sermon 743</span></li><li><b>庫爾克石碑</b> <span class="en">Kurkh Monolith</span></li></ul></div></div>
   </div>
 </section>
 
@@ -1504,7 +1612,7 @@ a.nb{text-decoration:none}
 <nav class="bar" aria-label="簡報導覽">
   <div class="prog"><span id="progFill"></span></div>
   <button class="nb" id="prevBtn" aria-label="上一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2 L4 8 L11 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-  <span class="count"><b id="curN">1</b> / <span id="totN">57</span></span>
+  <span class="count"><b id="curN">1</b> / <span id="totN">62</span></span>
   <button class="nb" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2 L12 8 L5 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <span class="bt" id="barTitle"></span>
   <button class="nb" id="notesBtn" aria-pressed="false" hidden>講者備註 <kbd>N</kbd></button>
@@ -1561,6 +1669,17 @@ a.nb{text-decoration:none}
   }
   if(!document.fullscreenEnabled)$('fsBtn').hidden=true;
 
+  /* 全螢幕時收起導覽列（2026-12-26）：滑鼠或手指到畫面最下面時出現，離開後收起 */
+  var barT=0;
+  function fsMode(){document.body.classList.toggle('fs',!!document.fullscreenElement);document.body.classList.remove('barup');fit();}
+  function barPeek(e){
+    var c=document.body.classList;if(!c.contains('fs'))return;
+    if(e.clientY>window.innerHeight-90){clearTimeout(barT);barT=0;c.add('barup');}
+    else if(c.contains('barup')&&!barT)barT=setTimeout(function(){barT=0;c.remove('barup');},900);
+  }
+  document.addEventListener('fullscreenchange',fsMode);
+  document.addEventListener('keydown',function(e){if(e.key==='Tab'&&document.body.classList.contains('fs'))setTimeout(function(){document.body.classList.toggle('barup',!!(document.activeElement&&document.activeElement.closest('.bar')));},0);});
+  document.addEventListener('pointermove',barPeek);document.addEventListener('pointerdown',barPeek);
   $('prevBtn').addEventListener('click',function(){go(cur-1);});
   $('nextBtn').addEventListener('click',function(){go(cur+1);});
   $('notesBtn').addEventListener('click',toggleNotes);
