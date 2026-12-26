@@ -374,6 +374,12 @@ a.nb{text-decoration:none}
 .cmp.nt{gap:7px}
 .cmp.nt .cmp-r{padding:7px 20px}
 .cmp.nt .hb{font-size:24px;line-height:1.3}
+.qr{background:#fff;border:1.5px solid #CFC5B3;box-shadow:var(--sh)}
+.qr svg{display:block;width:100%;height:auto}
+.qr-t{font-family:var(--f-serif);font-weight:900;font-size:36px;line-height:1.35}
+.qr-d{font-size:var(--fs-body);line-height:1.5}
+.qr-u{font-family:var(--f-lat);font-weight:600;font-size:21px;line-height:1.4}
+.qr-u a{color:var(--red);text-underline-offset:4px}
 .nw{white-space:nowrap}
 /* ---------- 大字版（2026-12-26）：教室 60 吋螢幕用 ----------
    --k 是整頁內容的倍率：一般頁 1.08；字多的頁 class d1（1）；有空間的頁 class u0（1.14）、u1（1.2）。
@@ -439,6 +445,8 @@ a.nb{text-decoration:none}
 .cmp.nt .cmp-r{padding:5px 16px}
 .cmp.nt .hb{font-size:calc(31px*var(--k))}
 .figt text{font-size:29px}
+.qr-t{font-size:calc(42px*var(--k))}
+.qr-u{font-size:calc(28px*var(--k))}
 li .en,.small .en{font-size:1.1em}
 .cmp.nt .hb{white-space:nowrap}
 .ttl small .hb,.small .hb,.tiny .hb,.nc h3 .hb,.nc p .hb{font-size:1.2em;line-height:1.2}
@@ -450,6 +458,7 @@ li .en,.small .en{font-size:1.1em}
 .page p,.page li,.sticky{text-wrap:pretty}
 }
 @media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .qr{max-width:300px;margin:0 auto}
   .cmp-r,.cmp.nt .cmp-r{grid-template-columns:1fr;gap:3px;padding:10px 14px;font-size:16.5px}
   .cmp-r small{font-size:14px;white-space:normal}
   .cmp-r>span:nth-child(2){border-left:3px solid var(--rule);padding-left:10px}
@@ -495,7 +504,7 @@ body.fs.barup .bar{transform:none}
     <div class="cv-top"><span>成人主日學 ⦁ 列王紀下</span><span class="en">2026 / 12 / 27</span></div>
     <div class="cols grow" style="--c:1.3fr 1fr">
       <div class="stack ctr" style="--g:16px">
-        <p class="kick">釋經講道 ⦁ 列王紀下 <span class="nw">2:1–25</span></p>
+        <p class="kick">列王紀下 <span class="nw">2:1–25</span></p>
         <h1 class="cv-title" style="font-size:calc(60px*var(--k))"><span>以利亞升天</span><span>與以利沙接棒</span><span class="r">超越王權的先知話語</span></h1>
         <p class="cv-en">2 Kings <span class="nw">2:1–25</span> —<br>The Word That Outlasts the Throne</p>
         <p class="cv-meta"><span><b>王權的時鐘暫停了</b></span><span>神的話語沒有空窗</span></p>
@@ -1606,13 +1615,29 @@ body.fs.barup .bar{transform:none}
   </div>
 </section>
 
+<!-- 63 -->
+<section class="slide" data-title="課程網站 QR Code">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">課程網站</span><span class="src">用手機掃描</span></header>
+    <h2 class="ttl">課程網站</h2>
+    <div class="cols grow" style="--c:528px 1fr;--g:44px;align-items:center">
+      <div class="qr"><svg viewBox="0 0 45 45" role="img" aria-label="課程網站的 QR Code" shape-rendering="crispEdges"><rect width="45" height="45" fill="#fff"/><path d="M4 4h7v1h-7zM13 4h2v1h-2zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h2v1h-2zM28 4h2v1h-2zM34 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h4v1h-4zM20 5h1v1h-1zM23 5h1v1h-1zM25 5h2v1h-2zM28 5h4v1h-4zM34 5h1v1h-1zM40 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h8v1h-8zM23 6h4v1h-4zM28 6h1v1h-1zM31 6h2v1h-2zM34 6h1v1h-1zM36 6h3v1h-3zM40 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h3v1h-3zM16 7h4v1h-4zM21 7h1v1h-1zM23 7h2v1h-2zM26 7h1v1h-1zM29 7h3v1h-3zM34 7h1v1h-1zM36 7h3v1h-3zM40 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h6v1h-6zM22 8h3v1h-3zM27 8h1v1h-1zM29 8h1v1h-1zM32 8h1v1h-1zM34 8h1v1h-1zM36 8h3v1h-3zM40 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h4v1h-4zM19 9h2v1h-2zM22 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM28 9h5v1h-5zM34 9h1v1h-1zM40 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h7v1h-7zM12 11h2v1h-2zM16 11h1v1h-1zM20 11h1v1h-1zM23 11h2v1h-2zM28 11h1v1h-1zM30 11h2v1h-2zM4 12h1v1h-1zM6 12h5v1h-5zM15 12h2v1h-2zM19 12h1v1h-1zM22 12h1v1h-1zM24 12h6v1h-6zM32 12h1v1h-1zM34 12h5v1h-5zM4 13h5v1h-5zM11 13h3v1h-3zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h3v1h-3zM25 13h1v1h-1zM28 13h3v1h-3zM32 13h1v1h-1zM35 13h1v1h-1zM37 13h3v1h-3zM5 14h2v1h-2zM10 14h1v1h-1zM17 14h2v1h-2zM24 14h1v1h-1zM30 14h2v1h-2zM35 14h2v1h-2zM39 14h2v1h-2zM4 15h2v1h-2zM7 15h2v1h-2zM11 15h1v1h-1zM14 15h2v1h-2zM17 15h2v1h-2zM20 15h1v1h-1zM22 15h1v1h-1zM25 15h1v1h-1zM27 15h2v1h-2zM31 15h2v1h-2zM34 15h4v1h-4zM40 15h1v1h-1zM4 16h2v1h-2zM9 16h2v1h-2zM13 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM21 16h1v1h-1zM28 16h3v1h-3zM33 16h2v1h-2zM36 16h5v1h-5zM5 17h2v1h-2zM8 17h1v1h-1zM14 17h1v1h-1zM20 17h6v1h-6zM27 17h1v1h-1zM32 17h2v1h-2zM35 17h1v1h-1zM39 17h1v1h-1zM4 18h2v1h-2zM8 18h1v1h-1zM10 18h6v1h-6zM17 18h5v1h-5zM24 18h2v1h-2zM28 18h2v1h-2zM31 18h1v1h-1zM33 18h1v1h-1zM35 18h3v1h-3zM39 18h2v1h-2zM4 19h2v1h-2zM7 19h1v1h-1zM11 19h3v1h-3zM15 19h1v1h-1zM18 19h5v1h-5zM24 19h3v1h-3zM31 19h1v1h-1zM34 19h3v1h-3zM39 19h2v1h-2zM10 20h2v1h-2zM13 20h4v1h-4zM19 20h2v1h-2zM25 20h1v1h-1zM29 20h1v1h-1zM34 20h1v1h-1zM36 20h1v1h-1zM38 20h1v1h-1zM40 20h1v1h-1zM8 21h2v1h-2zM12 21h2v1h-2zM19 21h1v1h-1zM21 21h2v1h-2zM24 21h1v1h-1zM26 21h2v1h-2zM32 21h1v1h-1zM35 21h1v1h-1zM38 21h2v1h-2zM5 22h3v1h-3zM9 22h3v1h-3zM13 22h2v1h-2zM17 22h4v1h-4zM23 22h1v1h-1zM26 22h1v1h-1zM30 22h7v1h-7zM39 22h2v1h-2zM5 23h1v1h-1zM7 23h3v1h-3zM14 23h2v1h-2zM17 23h1v1h-1zM19 23h1v1h-1zM22 23h4v1h-4zM27 23h1v1h-1zM30 23h7v1h-7zM40 23h1v1h-1zM6 24h3v1h-3zM10 24h1v1h-1zM13 24h1v1h-1zM16 24h6v1h-6zM23 24h1v1h-1zM26 24h1v1h-1zM29 24h3v1h-3zM33 24h2v1h-2zM36 24h1v1h-1zM38 24h1v1h-1zM4 25h1v1h-1zM6 25h2v1h-2zM13 25h1v1h-1zM17 25h2v1h-2zM20 25h1v1h-1zM22 25h3v1h-3zM27 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM37 25h1v1h-1zM5 26h2v1h-2zM9 26h5v1h-5zM17 26h4v1h-4zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM30 26h4v1h-4zM35 26h3v1h-3zM39 26h2v1h-2zM5 27h2v1h-2zM11 27h4v1h-4zM17 27h1v1h-1zM23 27h1v1h-1zM28 27h1v1h-1zM30 27h1v1h-1zM33 27h1v1h-1zM35 27h2v1h-2zM40 27h1v1h-1zM4 28h1v1h-1zM7 28h1v1h-1zM9 28h3v1h-3zM13 28h3v1h-3zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h11v1h-11zM36 28h1v1h-1zM38 28h3v1h-3zM4 29h6v1h-6zM13 29h2v1h-2zM17 29h1v1h-1zM19 29h2v1h-2zM27 29h1v1h-1zM32 29h1v1h-1zM35 29h1v1h-1zM37 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM8 30h3v1h-3zM15 30h2v1h-2zM22 30h1v1h-1zM24 30h2v1h-2zM28 30h1v1h-1zM30 30h2v1h-2zM33 30h1v1h-1zM38 30h3v1h-3zM4 31h1v1h-1zM7 31h2v1h-2zM12 31h3v1h-3zM17 31h2v1h-2zM20 31h1v1h-1zM25 31h3v1h-3zM30 31h3v1h-3zM36 31h1v1h-1zM4 32h1v1h-1zM7 32h2v1h-2zM10 32h2v1h-2zM14 32h2v1h-2zM17 32h1v1h-1zM20 32h2v1h-2zM24 32h1v1h-1zM26 32h4v1h-4zM31 32h8v1h-8zM40 32h1v1h-1zM12 33h1v1h-1zM14 33h1v1h-1zM16 33h3v1h-3zM20 33h6v1h-6zM27 33h1v1h-1zM29 33h1v1h-1zM32 33h1v1h-1zM36 33h2v1h-2zM4 34h7v1h-7zM13 34h2v1h-2zM19 34h3v1h-3zM24 34h2v1h-2zM29 34h1v1h-1zM32 34h1v1h-1zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h3v1h-3zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h4v1h-4zM20 35h8v1h-8zM30 35h1v1h-1zM32 35h1v1h-1zM36 35h2v1h-2zM4 36h1v1h-1zM6 36h3v1h-3zM10 36h1v1h-1zM12 36h1v1h-1zM14 36h2v1h-2zM20 36h1v1h-1zM23 36h1v1h-1zM25 36h1v1h-1zM28 36h9v1h-9zM38 36h2v1h-2zM4 37h1v1h-1zM6 37h3v1h-3zM10 37h1v1h-1zM12 37h1v1h-1zM14 37h1v1h-1zM16 37h1v1h-1zM19 37h1v1h-1zM21 37h2v1h-2zM24 37h1v1h-1zM26 37h2v1h-2zM29 37h1v1h-1zM32 37h3v1h-3zM36 37h2v1h-2zM40 37h1v1h-1zM4 38h1v1h-1zM6 38h3v1h-3zM10 38h1v1h-1zM12 38h3v1h-3zM16 38h2v1h-2zM19 38h2v1h-2zM22 38h2v1h-2zM26 38h1v1h-1zM29 38h2v1h-2zM38 38h3v1h-3zM4 39h1v1h-1zM10 39h1v1h-1zM14 39h3v1h-3zM18 39h2v1h-2zM22 39h5v1h-5zM28 39h1v1h-1zM31 39h2v1h-2zM34 39h1v1h-1zM36 39h1v1h-1zM40 39h1v1h-1zM4 40h7v1h-7zM12 40h2v1h-2zM18 40h2v1h-2zM21 40h3v1h-3zM27 40h4v1h-4zM33 40h2v1h-2zM36 40h5v1h-5z" fill="#000"/></svg></div>
+      <div class="stack" style="--g:20px">
+        <p class="qr-t">成人主日學<br>列王紀下</p>
+        <p class="qr-d">用手機相機掃描，<br>看每一課的主題、經文和投影片。</p>
+        <p class="qr-u"><a href="https://hungshinlee.github.io/segullah/sunday-school/adult/2-kings" target="_blank" rel="noopener"><span class="nw">hungshinlee.github.io/</span><wbr><span class="nw">segullah/</span><wbr><span class="nw">sunday-school/</span><wbr><span class="nw">adult/</span><wbr><span class="nw">2-kings</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 </div>
 </main>
 
 <nav class="bar" aria-label="簡報導覽">
   <div class="prog"><span id="progFill"></span></div>
   <button class="nb" id="prevBtn" aria-label="上一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2 L4 8 L11 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-  <span class="count"><b id="curN">1</b> / <span id="totN">62</span></span>
+  <span class="count"><b id="curN">1</b> / <span id="totN">63</span></span>
   <button class="nb" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2 L12 8 L5 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
   <span class="bt" id="barTitle"></span>
   <button class="nb" id="notesBtn" aria-pressed="false" hidden>講者備註 <kbd>N</kbd></button>
