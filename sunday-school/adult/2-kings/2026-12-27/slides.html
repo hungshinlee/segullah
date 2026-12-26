@@ -374,6 +374,17 @@ a.nb{text-decoration:none}
 .cmp.nt{gap:7px}
 .cmp.nt .cmp-r{padding:7px 20px}
 .cmp.nt .hb{font-size:24px;line-height:1.3}
+.ia{display:flex;align-items:center;gap:14px;background:var(--verse-l);color:var(--verse);font-weight:700;font-size:21px;line-height:1.45;padding:9px 18px}
+.ia .k,.sticky .k,.mg .k,.sticky.b .h{display:inline-block;background:var(--verse);color:#fff;font-family:var(--f-sans);font-weight:700;letter-spacing:.06em;padding:0 11px;white-space:nowrap}
+.sticky .k,.mg .k{margin-right:10px}
+.mg .k{font-size:.82em;line-height:1.5}
+.sticky.b{background:#DDE6F4;color:#1E2B49}
+.sticky.b .h{display:table}
+.tag.t-ia{background:var(--verse);border-color:var(--verse);color:#fff}
+.rh .src.do{background:var(--verse);border-color:var(--verse);color:#fff}
+.rh .src.do+.src{margin-left:0}
+.nk-ia{background:#2C3A5A;border-color:#2C3A5A;color:#fff}
+.notes-panel .nti{font-weight:700}
 .qr{background:#fff;border:1.5px solid #CFC5B3;box-shadow:var(--sh)}
 .qr svg{display:block;width:100%;height:auto}
 .qr-t{font-family:var(--f-serif);font-weight:900;font-size:36px;line-height:1.35}
@@ -411,6 +422,9 @@ a.nb{text-decoration:none}
 .legend li{grid-template-columns:116px 1fr;font-size:24px;line-height:1.35}
 .sticky{line-height:1.4;padding:18px 20px 16px}
 .sticky .h{font-size:calc(22px*var(--k));letter-spacing:.08em;margin-bottom:2px}
+.sticky.b .h{font-size:calc(23px*var(--k));margin-bottom:6px}
+.ia{font-size:calc(28px*var(--k));line-height:1.4;padding:8px 18px;gap:16px}
+.ia .k{font-size:calc(24px*var(--k))}
 .cv-top .en{font-size:calc(24px*var(--k))}
 .cv-en{font-size:calc(27px*var(--k))}
 .toc button{font-size:calc(26px*var(--k));line-height:1.36;padding:4px 6px;grid-template-columns:42px auto 1fr auto}
@@ -477,6 +491,9 @@ li .en,.small .en{font-size:1.1em}
   .legend li .tag{justify-self:start}
   .tiny,.kick,.rh,.vs cite,.aq .by,.oq .by{font-size:16px}
   .chi-r .en{font-size:17px}
+  .ia{font-size:16.5px;padding:8px 12px;gap:10px;align-items:flex-start}
+  .rh .src.do+.src{margin-left:0}
+  .mg .k{font-size:16px}
   .figt text{font-size:32px}
 }
 /* 全螢幕（F）：導覽列收起來，整頁放到最大；滑鼠或手指移到最下面就出現 */
@@ -552,6 +569,7 @@ body.fs.barup .bar{transform:none}
           <li><span class="tag t-aq">學者說</span><span>黑色直線框：學者的話或大意</span></li>
           <li><span class="tag t-oq">文獻</span><span>灰框：引用的古代文獻</span></li>
           <li><span class="tag t-mg">我的眉批</span><span>紅色手寫：講者的整理與提醒</span></li>
+          <li><span class="tag t-ia">互動</span><span>藍色標籤：請大家一起回應</span></li>
           <li><span class="tag t-q">回應</span><span>便利貼：自省與回應</span></li>
         </ul>
         <p class="credit">經文引自《新標點和合本》（神版）。© 1988, 1989, 1996 聯合聖經公會。</p>
@@ -583,6 +601,7 @@ body.fs.barup .bar{transform:none}
   <div class="page u0">
     <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">引言</span><span class="src">我們怎麼讀過它</span></header>
     <h2 class="ttl">大家耳熟能詳，卻常常被切成小故事</h2>
+    <p class="ia"><span class="k">舉手</span><span>提到這一章，你最先想到哪一個？</span></p>
     <div class="g3 grow" style="align-items:stretch">
       <div class="nc lg"><span class="no">火</span><h3>主日學的圖片</h3><p>火車火馬，以利亞升天，畫面壯觀。</p><p class="tiny">2:11</p></div>
       <div class="nc lg"><span class="no">靈</span><h3>激勵人心的短講</h3><p>「求加倍的靈！」</p><p class="tiny">2:9</p></div>
@@ -678,7 +697,7 @@ body.fs.barup .bar{transform:none}
 <!-- 10 -->
 <section class="slide" data-title="一 經文：列王紀下 2:1–4">
   <div class="page u1">
-    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">新標點和合本</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
     <div class="vsg read grow"><p class="vs"><sup>1</sup><mark>耶和華要用旋風接以利亞升天的時候</mark>，以利亞與以利沙從吉甲前往。<span class="nw"><sup>2</sup>以</span>利亞對以利沙說：「耶和華差我往伯特利去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark class="nw">我必不離開你</mark>。」於是二人下到伯特利。<span class="nw"><sup>3</sup>住</span>伯特利的先知門徒出來見以利沙，對他說：「耶和華今日要接你的師傅離開你，你知道不知道？」他說：「我知道，你們不要作聲。」<span class="nw"><sup>4</sup>以</span>利亞對以利沙說：「耶和華差遣我往耶利哥去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark class="nw">我必不離開你</mark>。」於是二人到了耶利哥。<cite>列王紀下 <span class="nw">2:1–4</span></cite></p></div>
   </div>
 </section>
@@ -686,7 +705,7 @@ body.fs.barup .bar{transform:none}
 <!-- 11 -->
 <section class="slide" data-title="一 經文：列王紀下 2:5–8">
   <div class="page u1">
-    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src">新標點和合本</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">一｜壓抑的長廊</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
     <div class="vsg read grow"><p class="vs"><span class="nw"><sup>5</sup>住</span>耶利哥的先知門徒就近以利沙，對他說：「耶和華今日要接你的師傅離開你，你知道不知道？」他說：「我知道，你們不要作聲。」<span class="nw"><sup>6</sup>以</span>利亞對以利沙說：「耶和華差遣我往約旦河去，你可以在這裡等候。」以利沙說：「我指著永生的耶和華，又敢在你面前起誓，<mark class="nw">我必不離開你</mark>。」於是二人一同前往。<span class="nw"><sup>7</sup>有</span>先知門徒去了五十人，遠遠地站在他們對面；二人在約旦河邊站住。<span class="nw"><sup>8</sup>以</span>利亞將自己的外衣捲起來，用以打水，水就左右分開，二人走乾地而過。<cite>列王紀下 <span class="nw">2:5–8</span></cite></p></div>
   </div>
 </section>
@@ -776,7 +795,7 @@ body.fs.barup .bar{transform:none}
       <div class="stack" style="--g:18px">
         <p class="vs">我指著<mark>永生的耶和華</mark>，又敢在你面前起誓，我必不離開你。<cite>列王紀下 2:2、4、6</cite></p>
         <p class="mg">他用的是舊約裡最莊重的起誓。<br>一次就夠重了，他說了三次。</p>
-        <div class="sticky" style="font-size:calc(27px*var(--k))">弟兄姊妹，作者為什麼不厭其煩，重複三次？</div>
+        <div class="sticky b" style="font-size:calc(27px*var(--k))"><span class="h">問大家</span>作者為什麼不厭其煩，<br>重複三次？</div>
       </div>
     </div>
   </div>
@@ -869,9 +888,10 @@ body.fs.barup .bar{transform:none}
 
 <!-- 20 -->
 <section class="slide" data-title="二 經文：列王紀下 2:9–13">
-  <div class="page u1">
+  <div class="page">
     <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">二｜長子權與國防</span><span class="src">新標點和合本</span></header>
     <div class="vsg read grow"><p class="vs"><span class="nw"><sup>9</sup>過</span>去之後，以利亞對以利沙說：「我未曾被接去離開你，你要我為你做甚麼，只管求我。」以利沙說：「<mark>願感動你的靈加倍地感動我</mark>。」<span class="nw"><sup>10</sup>以</span>利亞說：「你所求的難得。雖然如此，我被接去離開你的時候，<mark>你若看見我，就必得著</mark>；不然，必得不著了。」<span class="nw"><sup>11</sup>他</span>們正走著說話，忽有火車火馬將二人隔開，以利亞就乘旋風升天去了。<span class="nw"><sup>12</sup>以</span>利沙看見，就呼叫說：「我父啊！我父啊！<mark>以色列的戰車馬兵啊！</mark>」以後不再見他了。於是以利沙把自己的衣服撕為兩片。<span class="nw"><sup>13</sup>他</span>拾起以利亞身上掉下來的外衣，回去站在約旦河邊。<cite>列王紀下 <span class="nw">2:9–13</span></cite></p></div>
+    <div class="ia"><span class="k">舉手</span><span>以利沙求「加倍」的靈，是要比誰多？<br><span class="nw"><b>①</b> 比師父以利亞多</span>　　<span class="nw"><b>②</b> 比其他門徒多</span></span></div>
   </div>
 </section>
 
@@ -896,7 +916,7 @@ body.fs.barup .bar{transform:none}
       <div class="stack ctr" style="--g:14px">
         <div class="box"><p class="hb" lang="he" style="font-size:calc(38px*var(--k));text-align:left">פִּי־שְׁנַיִם</p><p class="small"><span class="tr nw">pî-šĕnayim</span>｜字面意思是「兩份」。同一個詞，在律法書裡是長子繼承的份：</p></div>
         <p class="vs">卻要認所惡之妻生的兒子為長子，將產業<mark>多加一分</mark>給他；因這兒子是他力量強壯的時候生的，<mark>長子的名分</mark>本當歸他。<cite>申命記 21:17</cite></p>
-        <p class="mg r">不是比師父多一倍，<br>是比其他兄弟多一份：長子的那一份。</p>
+        <p class="mg r"><span class="k">答案 ②</span>不是比師父多一倍，<br>是比其他兄弟多一份：長子的那一份。</p>
       </div>
     </div>
   </div>
@@ -1130,7 +1150,7 @@ body.fs.barup .bar{transform:none}
     <div class="vsg read r25 grow">
         <p class="vs"><span class="nw"><sup>19</sup>耶</span>利哥城的人對以利沙說：「這城的地勢美好，我主看見了；只是<mark>水惡劣，土產不熟而落</mark>。」<span class="nw"><sup>20</sup>以</span>利沙說：「你們拿一個新瓶來，裝鹽給我」；他們就拿來給他。<span class="nw"><sup>21</sup>他</span>出到水源，將鹽倒在水中，說：「<mark>耶和華如此說</mark>：『我治好了這水，從此必不再使人死，也不再使地土不生產。』」<span class="nw"><sup>22</sup>於</span>是那水治好了，直到今日，正如以利沙所說的。<br><span class="nw"><sup>23</sup>以</span>利沙從那裡上伯特利去，正上去的時候，有些童子從城裡出來，戲笑他說：「<mark>禿頭的上去吧！禿頭的上去吧！</mark>」<span class="nw"><sup>24</sup>他</span>回頭看見，就<mark>奉耶和華的名</mark>咒詛他們。於是有兩個母熊從林中出來，撕裂他們中間四十二個童子。<span class="nw"><sup>25</sup>以</span>利沙從伯特利上迦密山，又從迦密山回到撒馬利亞。<cite>列王紀下 <span class="nw">2:19–25</span></cite></p>
     </div>
-    <p class="mg" style="align-self:center">兩座城，兩種迎接先知的方式。</p>
+    <p class="ia" style="align-self:center"><span class="k">找找看</span><span>兩座城的人，怎樣稱呼以利沙？</span></p>
   </div>
 </section>
 
@@ -1253,7 +1273,7 @@ body.fs.barup .bar{transform:none}
     <div class="cols grow" style="--c:1.25fr 1fr;--g:30px;align-items:center">
       <div class="vsg" style="padding:24px 30px"><p class="vs" style="font-size:calc(31px*var(--k))"><span class="nw"><sup>23</sup>以</span>利沙從那裡上伯特利去，正上去的時候，有些<mark>童子</mark>從城裡出來，戲笑他說：「禿頭的上去吧！禿頭的上去吧！」<span class="nw"><sup>24</sup>他</span>回頭看見，就奉耶和華的名咒詛他們。於是有兩個母熊從林中出來，<mark>撕裂</mark>他們中間四十二個童子。<cite>列王紀下 <span class="nw">2:23–24</span></cite></p></div>
       <div class="stack" style="--g:16px">
-        <div class="sticky p" style="font-size:calc(27px*var(--k))"><span class="h">大家真正想問的</span>被笑一句禿頭，就叫熊來咬小孩？<br>這樣的神，我敢信嗎？</div>
+        <div class="sticky p" style="font-size:calc(27px*var(--k))"><span class="h"><span class="k">舉手</span>你被問過這一題嗎？</span>被笑一句禿頭，就叫熊來咬小孩？<br>這樣的神，我敢信嗎？</div>
         <div class="box"><h3>我們要看四個細節</h3><ul class="lst small" style="gap:6px">
           <li><b>1</b><span>地點是伯特利</span></li>
           <li><b>2</b><span>「童子」是誰</span></li>
@@ -1535,7 +1555,7 @@ body.fs.barup .bar{transform:none}
         <div class="nc"><h3>傳承真理</h3></div>
         <div class="nc"><h3>牧養群羊</h3></div>
         <div class="nc"><h3>對抗時代的潮流</h3></div>
-        <div class="sticky" style="margin-top:14px"><span class="h">這一週，問自己</span>教會裡有哪一件辛苦、沒有人看見的事，神可能在等我接手？</div>
+        <div class="sticky b" style="margin-top:14px"><span class="h">說說看</span>教會裡有哪一件事很辛苦，<br>卻很少人看見？<br>在心裡問：神是不是在等我接手？</div>
       </div>
     </div>
   </div>
@@ -1567,7 +1587,7 @@ body.fs.barup .bar{transform:none}
 <!-- 59 -->
 <section class="slide" data-title="結語：今天的一句話" id="end">
   <div class="page">
-    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">結語</span></header>
+    <header class="rh"><span>列王紀下 <span class="nw">2:1–25</span></span><span class="sec">結語</span><span class="src do">請大家一起讀</span></header>
     <div class="stack grow ctr" style="--g:26px;padding:0 20px">
       <p class="kick">今天的一句話</p>
       <p class="big-q" style="font-size:calc(42px*var(--k))">我們倚賴的領袖會退場，世界的權勢會失控；<br>神的國度與真理，<span class="r">從來沒有空窗</span>。</p>
@@ -1830,7 +1850,7 @@ body.fs.barup .bar{transform:none}
     '.pvn .ntl{padding-left:1.2em}',
     '.pvn .ntp{color:#555463;font-size:.92em}',
     '.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid #17171F;font-size:.7em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.14em;white-space:nowrap;color:#17171F}',
-    '.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}',
+    '.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}.nk-ia{background:#2C3A5A;border-color:#2C3A5A;color:#fff}.pvn .nti{font-weight:700}',
     '@media (max-width:900px){.grid{display:flex;flex-direction:column}.grid>.col:first-child{flex:none}.cur{flex:none;height:34vh}.grid>.col:last-child{flex:1}.nx{display:none}.tmax,.clock{display:none}}'
   ].join('\n');
   function pvHTML(){
