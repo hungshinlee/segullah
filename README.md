@@ -15,6 +15,7 @@ sunday-school/senior-high/              高中部，結構同上
 sunday-school/adult/2-kings/index.html  成人主日學：列王紀下（2026-12-23 加）：每一課一列（日期、主題、經文、資料）。
                                         之後上別卷書，在 adult/ 下另開一個英文資料夾
 sunday-school/adult/2-kings/YYYY-MM-DD/ 每一課一個資料夾（投影片）
+sunday-school/adult/2-kings/books.html  列王紀的參考書目（2026-12-27 加）：每一本的作者和特色，列表頁最後連過去
 sunday-school/slides-guide.html         投影片使用說明（列表頁連過來）
 fellowship/youth/index.html             青年團契（首頁「團契」底下）：我的分享，每一次一列（日期、主題、經文、資料）
 fellowship/youth/YYYY-MM-DD/            每一次分享一個資料夾（投影片、講義）

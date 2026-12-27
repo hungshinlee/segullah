@@ -497,3 +497,18 @@ h2 + .toc-part { margin-top: 0.5rem; }
   text-underline-offset: 0.25em;
 }
 .lock-btn:hover { color: var(--lapis); }
+
+/* ---------- 參考書目（例：成人主日學 列王紀下） ---------- */
+
+.books .group-note { color: var(--muted); margin: -0.5rem 0 1.5rem; }
+.book { padding: 1.5rem 0 0.25rem; border-top: 1px solid var(--line); }
+.book h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.45;
+  margin: 0;
+}
+.books .book-zh { margin: 0.125rem 0 0; }
+.books .book-meta { margin: 0.25rem 0 1rem; color: var(--muted); font-size: 1rem; line-height: 1.7; }
+.book-meta b { color: var(--ink); }
+.books .book p:last-child { margin-bottom: 1.25rem; }
