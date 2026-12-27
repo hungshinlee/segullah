@@ -1,0 +1,1834 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>灰燼中的紀年反轉：從聖殿碎裂到巴比倫王桌的微光｜列王紀下 25:1–30｜成人主日學</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Frank+Ruhl+Libre:wght@500;700&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap">
+<style>
+/* Layout: reading-group notebook pages (1280×720) lying on a dark desk. Wide screens show one page at a time, scaled to fit; phones and portrait tablets stack the pages and scroll. Single printed-paper look by choice. */
+:root{
+  --desk:#2B2724; --paper:#FBF7EE; --card:#FFFDF8; --ink:#2A2521; --mute:#6F665C; --rule:#E3D9C7;
+  --red:#A3432A; --red-l:#E6BBA8; --verse:#2C3A5A; --verse-l:#DCE1EC; --hi:#F2D680; --note:#F7E8A4; --note2:#F6DCCB; --fog:#EFE8DA;
+  --f-sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",sans-serif;
+  --f-serif:"Noto Serif TC","Songti TC","PMingLiU","Noto Serif CJK TC",serif;
+  --f-hand:"LXGW WenKai TC","Kaiti TC","BiauKai","DFKai-SB",serif;
+  --f-lat:"EB Garamond","Noto Serif TC",Georgia,"Times New Roman",serif;
+  --fs-mega:64px; --fs-h:40px; --fs-lead:28px; --fs-body:23px; --fs-small:19px; --fs-tiny:16px; --fs-verse:24px;
+  --sh:0 1px 0 rgba(42,37,33,.06),0 6px 16px -8px rgba(42,37,33,.35);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{background-color:var(--desk);background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 7px);color:var(--ink);font-family:var(--f-sans);font-weight:500;overflow:hidden;-webkit-font-smoothing:antialiased}
+p,h1,h2,h3,ul,ol,blockquote,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+mark{background:linear-gradient(transparent 52%,var(--hi) 52%,var(--hi) 90%,transparent 90%);color:inherit;padding:0 2px}
+
+/* ---------- stage ---------- */
+.viewport{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);bottom:calc(60px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px}
+.deck{position:relative;width:100%;height:100%}
+.slide{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:var(--paper);color:var(--ink);font-size:var(--fs-body);line-height:1.6;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);transform:translate(-50%,-50%) scale(var(--s,.5)) translateX(var(--dx,0px));opacity:0;visibility:hidden;transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s linear .45s}
+.slide.before{--dx:-60px}.slide.after{--dx:60px}
+.slide.on{opacity:1;visibility:visible;transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.slide::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(circle at 40px 120px,var(--desk) 0 9px,rgba(0,0,0,.18) 10px,transparent 11px),
+  radial-gradient(circle at 40px 360px,var(--desk) 0 9px,rgba(0,0,0,.18) 10px,transparent 11px),
+  radial-gradient(circle at 40px 600px,var(--desk) 0 9px,rgba(0,0,0,.18) 10px,transparent 11px),
+  linear-gradient(90deg,transparent 80px,var(--red-l) 80px 81.5px,transparent 81.5px 85px,var(--red-l) 85px 86.5px,transparent 86.5px)}
+.page{position:absolute;inset:0;padding:26px 58px 42px 118px;display:flex;flex-direction:column;gap:16px}
+.pg{position:absolute;right:30px;bottom:12px;font-family:var(--f-lat);font-style:italic;font-size:18px;letter-spacing:.06em;color:var(--mute)}
+.notes{display:none}
+
+/* ---------- running head & titles ---------- */
+.rh{display:flex;align-items:baseline;gap:14px;border-bottom:1.5px solid var(--rule);padding-bottom:7px;font-size:var(--fs-tiny);letter-spacing:.12em;color:var(--mute);white-space:nowrap}
+.rh .sec{color:var(--red);font-weight:700}
+.rh .src{margin-left:auto;letter-spacing:.06em;font-weight:700;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:0 12px;line-height:1.75}
+.ttl{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-h);line-height:1.28;text-wrap:balance}
+.ttl small{display:block;font-family:var(--f-sans);font-weight:700;font-size:var(--fs-small);color:var(--mute);letter-spacing:.04em;margin-top:4px}
+.kick{font-size:var(--fs-tiny);font-weight:700;letter-spacing:.14em;color:var(--red)}
+.grow{flex:1;min-height:0}
+.cols{display:grid;grid-template-columns:var(--c,1fr 1fr);gap:var(--g,28px);min-height:0}
+.stack{display:flex;flex-direction:column;gap:var(--g,14px);min-width:0;min-height:0}
+.ctr{justify-content:center}
+.small{font-size:var(--fs-small);line-height:1.65}
+.tiny{font-size:var(--fs-tiny);line-height:1.6;color:var(--mute)}
+.lead{font-size:var(--fs-lead);line-height:1.5;font-weight:700}
+.en{font-family:var(--f-lat);font-style:italic;font-weight:500;letter-spacing:.01em}
+.red{color:var(--red)}
+.ul{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:6px}
+.wv{text-decoration:underline wavy var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
+.circ{display:inline-block;border:2.5px solid var(--red);border-radius:50% 46% 52% 48%/55% 50% 50% 45%;padding:0 10px;margin:0 2px;transform:rotate(-2deg)}
+.strike{position:relative;color:var(--mute)}
+.strike::after{content:"";position:absolute;left:-4px;right:-4px;top:52%;height:3px;background:var(--red);transform:rotate(-4deg)}
+
+/* ---------- source layers (legend on the TOC page) ---------- */
+.tag{display:inline-block;font-family:var(--f-sans);font-size:14px;font-weight:700;letter-spacing:.1em;line-height:1.6;padding:0 9px;border:1.5px solid currentColor;white-space:nowrap;vertical-align:.18em}
+.tag.t-vs{color:var(--verse)} .tag.t-aq{color:var(--ink)} .tag.t-oq{color:var(--mute)} .tag.t-mg{color:var(--red);font-family:var(--f-hand);font-weight:700;letter-spacing:.06em} .tag.t-q{background:var(--note);color:#5A4A12;border-color:#D9C46A}
+/* 經文：藍黑墨水的明體 */
+.vs{font-family:var(--f-serif);font-weight:600;color:var(--verse);font-size:var(--fs-verse);line-height:1.7;border-left:4px solid var(--verse);padding:2px 0 2px 18px}
+.vs sup{font-family:var(--f-lat);font-weight:600;font-size:.72em;color:var(--red);margin-right:4px;vertical-align:.35em}
+.vs cite{display:block;font-family:var(--f-sans);font-style:normal;font-weight:700;font-size:var(--fs-tiny);color:var(--mute);margin-top:4px;letter-spacing:.06em}
+.vs.sm{font-size:var(--fs-small);line-height:1.65}
+/* 作者說：黑色明體＋粗直線 */
+.aq{position:relative;font-family:var(--f-serif);font-weight:700;font-size:var(--fs-lead);line-height:1.55;border-left:6px solid var(--ink);padding:4px 0 4px 22px}
+.aq .by,.oq .by{display:block;font-family:var(--f-sans);font-weight:700;font-size:var(--fs-tiny);color:var(--mute);letter-spacing:.06em;margin-top:8px}
+.aq .en,.oq .en{display:block;font-size:19px;color:var(--mute);margin-top:6px;line-height:1.4}
+.aq.big{font-size:34px;line-height:1.5}
+/* 書中引用（作者引別人的話）：灰框 */
+.oq{position:relative;background:var(--card);border:1.5px solid #CFC5B3;padding:16px 22px 14px;font-family:var(--f-serif);font-weight:600;font-size:var(--fs-body);line-height:1.6;box-shadow:var(--sh)}
+.oq::before{content:"書中引用";position:absolute;top:-12px;left:16px;background:var(--paper);padding:0 8px;font-family:var(--f-sans);font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--mute)}
+/* 我的眉批：紅色手寫 */
+.mg{font-family:var(--f-hand);font-weight:700;color:var(--red);font-size:var(--fs-small);line-height:1.5;transform:rotate(-1.2deg)}
+.mg.r{transform:rotate(1.4deg)}
+.mg b{font-weight:700;background:linear-gradient(transparent 60%,rgba(242,214,128,.8) 60%)}
+.mg.arrow::before{content:"→ "}
+/* 討論：便利貼 */
+.sticky{position:relative;background:var(--note);padding:22px 22px 18px;box-shadow:0 10px 18px -10px rgba(42,37,33,.55);transform:rotate(-1.2deg);font-family:var(--f-hand);font-weight:700;color:#3F3510;font-size:var(--fs-small);line-height:1.5}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;width:92px;height:24px;margin-left:-46px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.06);transform:rotate(2deg)}
+.sticky.p{background:var(--note2);color:#4D2A1C;transform:rotate(1.4deg)}
+.sticky .h{display:block;font-family:var(--f-sans);font-size:14px;letter-spacing:.14em;color:#8A7420;margin-bottom:4px}
+.sticky.p .h{color:#9B5A40}
+
+/* ---------- people cards ---------- */
+.who{display:grid;grid-template-columns:56px 1fr;gap:4px 14px;align-items:center;background:var(--card);border:1.5px solid var(--rule);padding:12px 16px;box-shadow:var(--sh);min-width:0}
+.who .mono{grid-row:span 2;width:56px;height:56px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--f-serif);font-weight:900;font-size:26px;background:var(--paper)}
+.who .nm2{font-weight:900;font-size:var(--fs-small);line-height:1.35}
+.who .nm2 .en{font-weight:500;font-size:16px;color:var(--mute);margin-left:6px}
+.who .id{font-size:15px;color:var(--mute);line-height:1.4}
+.who .say{grid-column:1/-1;font-size:var(--fs-small);line-height:1.5;border-top:1px dashed var(--rule);padding-top:8px;margin-top:4px}
+.whos{display:grid;grid-template-columns:var(--c,1fr 1fr);gap:16px;align-content:start}
+
+/* ---------- cover ---------- */
+.cv{padding:34px 60px 46px 118px}
+.cv-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;font-weight:900;font-size:var(--fs-small);letter-spacing:.16em}
+.cv-top .en{font-weight:500;letter-spacing:.04em;color:var(--mute);font-size:18px}
+.cv-title{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-mega);line-height:1.22;letter-spacing:.01em}
+.cv-title span{display:block}
+.cv-title .r{color:var(--red)}
+.cv-en{font-family:var(--f-lat);font-style:italic;font-size:24px;color:var(--mute);line-height:1.35}
+.cv-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:var(--fs-small);color:var(--mute);font-weight:700}
+.cv-meta b{color:var(--ink)}
+.cv-art{position:relative;display:flex;align-items:center;justify-content:center}
+.cv-art svg{width:100%;max-width:440px;height:auto}
+
+/* ---------- toc ---------- */
+.toc{display:flex;flex-direction:column;gap:2px}
+.toc button{display:grid;grid-template-columns:52px auto 1fr auto;align-items:baseline;gap:12px;background:none;border:0;padding:5px 6px;text-align:left;cursor:pointer;font-size:var(--fs-small);line-height:1.45}
+.toc button:hover{background:rgba(242,214,128,.35)}
+.toc .n{font-family:var(--f-serif);font-weight:900;color:var(--red);font-size:20px}
+.toc .t{font-weight:900}
+.toc .t small{font-weight:500;color:var(--mute);font-size:15px;margin-left:8px}
+.toc .dots{border-bottom:2px dotted #BDB2A0;transform:translateY(-6px)}
+.toc .p{font-family:var(--f-lat);font-style:italic;color:var(--mute)}
+.toc button.st .t{color:#7A6418}
+.toc button.st .n{color:#7A6418}
+.legend{display:flex;flex-direction:column;gap:14px;background:var(--card);border:1.5px solid var(--rule);padding:16px 20px;box-shadow:var(--sh)}
+.legend h3{font-size:var(--fs-tiny);letter-spacing:.14em;color:var(--mute)}
+.legend li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;font-size:17px;line-height:1.45}
+
+/* ---------- section title pages ---------- */
+.slide.chap .page{flex-direction:row;align-items:center;gap:46px;padding-right:80px}
+.chap-n{flex:none;font-family:var(--f-serif);font-weight:900;font-size:230px;line-height:1;color:var(--red);opacity:.9;width:250px;text-align:center}
+.chap-b{display:flex;flex-direction:column;gap:16px;min-width:0}
+.chap-t{font-family:var(--f-serif);font-weight:900;font-size:58px;line-height:1.2}
+.chap-s{font-size:var(--fs-lead);color:var(--mute);font-weight:700;line-height:1.45}
+.chap-k{display:flex;flex-direction:column;gap:6px;border-top:1.5px solid var(--rule);padding-top:14px;font-size:var(--fs-small)}
+.chap-k li::before{content:"✓";color:var(--red);font-weight:900;margin-right:10px}
+.chap-k .h{font-size:var(--fs-tiny);letter-spacing:.14em;color:var(--mute);font-weight:700}
+
+/* ---------- ditch diagram（兩邊的水溝） ---------- */
+.ditch{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:stretch;gap:0;min-height:0}
+.ditch .d{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:18px 18px 20px;background:repeating-linear-gradient(135deg,rgba(163,67,42,.08) 0 10px,transparent 10px 20px),var(--card);border:2px solid var(--red);min-width:0}
+.ditch .d.l{border-radius:0 0 0 60px;border-right:0}
+.ditch .d.r{border-radius:0 0 60px 0;border-left:0}
+.ditch .road{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;padding:18px 22px;background:var(--paper);border-top:8px double var(--ink);border-bottom:2px solid var(--ink);box-shadow:inset 0 -14px 0 -10px var(--rule);min-width:0;text-align:center;align-items:center}
+.ditch .lab{font-size:var(--fs-tiny);letter-spacing:.14em;font-weight:700;color:var(--red)}
+.ditch .road .lab{color:var(--ink)}
+.ditch h3{font-family:var(--f-serif);font-weight:900;font-size:30px;line-height:1.25}
+.ditch p{font-size:var(--fs-small);line-height:1.5}
+.ditch .road h3{font-size:32px}
+.ditch .d p{color:#5A4038}
+
+/* ---------- reveal（逐條點開） ---------- */
+.rvbox{display:flex;flex-direction:column;gap:12px;min-height:0}
+.rv{position:relative;cursor:pointer;transition:background .2s}
+.rv .rv-c{transition:opacity .25s}
+.rv:not(.shown) .rv-c{opacity:0}
+.rv:not(.shown){background:repeating-linear-gradient(135deg,rgba(42,37,33,.05) 0 8px,transparent 8px 16px),var(--fog)!important;border-style:dashed!important}
+.rv:not(.shown)::after{content:attr(data-h);position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-hand);font-weight:700;color:var(--mute);font-size:var(--fs-small)}
+.rv-ctl{display:flex;gap:12px;align-items:center}
+.btn{font-weight:700;font-size:var(--fs-tiny);letter-spacing:.06em;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:6px 16px;cursor:pointer;border-radius:2px;box-shadow:2px 2px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink)}
+.btn.pri{background:var(--ink);color:var(--paper)}
+
+/* ---------- numbered cards ---------- */
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.nc{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1.5px solid #CFC5B3;padding:14px 16px;box-shadow:var(--sh);min-width:0}
+.nc .no{font-family:var(--f-serif);font-weight:900;font-size:30px;line-height:1;color:var(--red)}
+.nc h3{font-weight:900;font-size:var(--fs-small);line-height:1.35}
+.nc p{font-size:16px;line-height:1.55;color:#4D463F}
+.nc.hot{border-color:var(--red);border-width:2.5px}
+.nc.lg{padding:20px 22px;gap:10px}.nc.lg h3{font-size:28px}.nc.lg p{font-size:20px}.nc.lg .no{font-size:40px}
+.g2.grow,.g3.grow{align-content:center}
+.lst{display:flex;flex-direction:column;gap:10px}
+.lst li{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:baseline;line-height:1.5}
+.lst li>b:first-child{font-family:var(--f-serif);font-weight:900;color:var(--red);font-size:1.1em}
+.dot li{position:relative;padding-left:22px;line-height:1.55}
+.dot li+li{margin-top:6px}
+.dot li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+/* ---------- shift rows（典範轉移） ---------- */
+.shift{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:10px;background:var(--card);border:1.5px solid #CFC5B3;padding:12px 18px;box-shadow:var(--sh)}
+.shift .from{color:var(--mute);font-family:var(--f-serif);font-weight:700;font-size:var(--fs-small);line-height:1.4}
+.shift .to{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-body);line-height:1.4}
+.shift .arw{font-family:var(--f-lat);font-size:34px;color:var(--red);text-align:center;line-height:1}
+.shift small{display:block;font-family:var(--f-lat);font-style:italic;font-weight:500;font-size:17px;color:var(--mute)}
+
+/* ---------- timeline ---------- */
+.tline{position:relative;display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:16px;padding-top:30px}
+.tline::before{content:"";position:absolute;left:0;right:0;top:12px;height:3px;background:var(--ink)}
+.tline .ev{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tline .ev::before{content:"";position:absolute;top:-25px;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tline .ev.bad::before{background:var(--red);border-color:var(--red)}
+.tline .yr{font-family:var(--f-lat);font-weight:600;font-size:36px;line-height:1}
+.tline .ev p{font-size:20px;line-height:1.55}
+
+/* ---------- quadrant（信念 × 同理） ---------- */
+.q4{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:0 0 34px 40px}
+.q4 .ax-y{position:absolute;left:0;top:0;bottom:34px;width:30px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:700;font-size:var(--fs-tiny);letter-spacing:.14em;border-right:3px solid var(--ink)}
+.q4 .ax-x{position:absolute;left:40px;right:0;bottom:0;height:30px;text-align:center;font-weight:700;font-size:var(--fs-tiny);letter-spacing:.14em;border-top:3px solid var(--ink);line-height:30px}
+.q4 .qd{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:10px 14px;background:var(--card);border:1.5px solid #CFC5B3;min-width:0}
+.q4 .qd h3{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-body);line-height:1.3}
+.q4 .qd p{font-size:15px;line-height:1.45;color:var(--mute)}
+.q4 .qd.best{background:var(--note);border:2.5px solid var(--red)}
+
+/* ---------- discussion station ---------- */
+.stn{display:grid;grid-template-columns:1.45fr 1fr;gap:30px;min-height:0}
+.stn .qq{font-family:var(--f-serif);font-weight:900;font-size:30px;line-height:1.5}
+.timer{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--card);border:2px solid var(--ink);padding:14px 16px 16px;box-shadow:3px 3px 0 var(--ink)}
+.timer .tm-h{font-size:var(--fs-tiny);letter-spacing:.14em;font-weight:700;color:var(--mute)}
+.timer .tm-d{font-family:var(--f-lat);font-weight:600;font-size:76px;line-height:1;font-variant-numeric:tabular-nums}
+.timer.low .tm-d{color:var(--red)}
+.timer.done .tm-d{color:var(--red)}
+.timer.done .tm-h::after{content:"　時間到"}
+.timer .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.timer .btn{padding:5px 12px}
+.fu{display:flex;flex-direction:column;gap:12px}
+.fu .rv{background:var(--note2);padding:12px 16px;border:1.5px solid #E2BBA7;font-size:var(--fs-small);line-height:1.5;min-height:58px}
+.fu .rv b{font-family:var(--f-sans);color:#9B5A40;margin-right:8px}
+
+/* ---------- checklist ---------- */
+.chk{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;background:var(--card);border:1.5px solid #CFC5B3;padding:12px 16px;cursor:pointer;text-align:left;font-size:var(--fs-small);line-height:1.5;width:100%}
+.chk .bx{width:30px;height:30px;border:2.5px solid var(--ink);display:grid;place-items:center;font-family:var(--f-hand);font-weight:700;font-size:28px;color:var(--red);line-height:1}
+.chk[aria-pressed="true"] .bx::after{content:"✓"}
+.chk[aria-pressed="true"]{background:#FFF7D6}
+.chk b{display:block;font-weight:900}
+
+/* ---------- misc pieces ---------- */
+.big-q{font-family:var(--f-serif);font-weight:900;font-size:44px;line-height:1.45}
+.big-q .r{color:var(--red)}
+.box{background:var(--card);border:1.5px solid #CFC5B3;padding:16px 20px;box-shadow:var(--sh);min-width:0}
+.box h3{font-weight:900;font-size:var(--fs-small);margin-bottom:6px}
+.box.dash{border-style:dashed;background:transparent;box-shadow:none}
+.chip{display:inline-block;font-size:16px;font-weight:700;border:1.5px solid var(--ink);background:var(--card);padding:1px 10px;margin:3px 4px 3px 0;border-radius:2px;line-height:1.6}
+.sil{display:flex;flex-direction:column;align-items:center;gap:10px}
+.sil svg{width:120px;height:auto}
+.vsg{display:flex;flex-direction:column;justify-content:center;gap:22px;background:var(--card);border:1.5px solid var(--rule);padding:14px 26px;box-shadow:var(--sh);min-height:0}
+.vsg .vs{border-left:0;padding-left:0}
+.prayer{font-family:var(--f-serif);font-weight:600;font-size:var(--fs-body);line-height:1.75;background:var(--card);border:1.5px solid var(--rule);padding:20px 30px;box-shadow:var(--sh)}
+.prayer p+p{margin-top:10px}
+.foot{font-weight:900;font-size:var(--fs-small);text-align:center;border-top:1.5px solid var(--rule);padding-top:10px}
+.foot .r{color:var(--red)}
+.vsx{font-size:30px;font-family:var(--f-lat);font-style:italic;color:var(--red);text-align:center;align-self:center}
+.circle2{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:center}
+.circle2 .cc{aspect-ratio:1;border-radius:50%;border:2.5px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:46px;text-align:center;min-width:0}
+.circle2 .cc + .cc{margin-left:-60px;border-color:var(--red)}
+.circle2 .cc h3{font-family:var(--f-serif);font-weight:900;font-size:28px;line-height:1.25}
+.circle2 .cc p{font-size:17px;line-height:1.5}
+.circle2 .cc .kk{font-size:var(--fs-tiny);letter-spacing:.14em;font-weight:700;color:var(--mute)}
+
+/* ---------- bar + notes ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(60px + env(safe-area-inset-bottom,0px));padding:0 max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:10px;background:#1C1917;color:var(--paper)}
+.prog{position:absolute;left:0;right:0;top:0;height:4px;background:rgba(251,247,238,.15)}
+.prog span{display:block;height:100%;background:var(--hi);transition:width .3s}
+.nb{background:transparent;color:var(--paper);border:2px solid rgba(251,247,238,.35);height:38px;min-width:42px;padding:0 12px;cursor:pointer;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.nb:hover:not(:disabled){border-color:var(--hi);color:var(--hi)}
+.nb:disabled{opacity:.3;cursor:default}
+.nb[aria-pressed="true"]{background:var(--hi);color:var(--ink);border-color:var(--hi)}
+.nb svg{width:16px;height:16px}
+a.nb{text-decoration:none}
+.nb kbd{font-family:var(--f-lat);font-size:15px;opacity:.75}
+.count{font-family:var(--f-lat);font-size:22px;letter-spacing:.04em;min-width:72px;text-align:center;font-variant-numeric:tabular-nums}
+.count b{font-weight:600;color:var(--hi)}
+.bt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;font-size:15px;opacity:.85;padding-left:6px}
+.notes-panel{position:fixed;left:50%;bottom:calc(74px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(880px,calc(100% - 32px));max-height:34vh;overflow:auto;background:var(--paper);color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:14px 20px;font-size:16px;line-height:1.7;z-index:21}
+.notes-panel b{display:block;font-weight:900;margin-bottom:4px}
+.notes-panel .skip{display:inline-block;background:var(--red);color:#fff;font-weight:900;font-size:13px;padding:0 8px;margin-right:8px;letter-spacing:.06em}
+.notes-panel p+p{margin-top:6px}
+.notes-panel .ntm{font-weight:700;color:var(--mute)}
+.notes-panel .ntl{padding-left:1.2em}
+.notes-panel .ntp{color:var(--mute)}
+.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid var(--ink);font-size:.72em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.12em;white-space:nowrap;color:var(--ink)}
+.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}
+.notes .skip{display:none}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+
+@media (prefers-reduced-motion:reduce){
+  .slide,.slide.on,.btn,.rv,.rv .rv-c,.prog span{transition:none!important}
+}
+
+/* ---------- phones & portrait: stacked pages ---------- */
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  :root{--fs-mega:36px;--fs-h:25px;--fs-verse:17.5px;--fs-lead:19px;--fs-body:16.5px;--fs-small:16px;--fs-tiny:14.5px}
+  body{overflow-x:hidden;overflow-y:auto}
+  .viewport{position:static;padding-block:16px 32px}
+  .deck{height:auto;display:flex;flex-direction:column;gap:26px}
+  .slide{position:relative;left:auto;top:auto;width:auto;height:auto;transform:none;opacity:1;visibility:visible;transition:none;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+  .slide::before{background:linear-gradient(90deg,transparent 22px,var(--red-l) 22px 23.5px,transparent 23.5px)}
+  .page,.cv{position:relative;inset:auto;padding:20px 16px 44px 36px;gap:14px}
+  .bar,.notes-panel{display:none!important}
+  .cols,.g4,.g3,.g2,.whos,.stn,.ditch,.circle2,.legend li{grid-template-columns:1fr}
+  .tline{grid-template-columns:1fr;padding-top:0;padding-left:28px}
+  .tline::before{left:7px;right:auto;top:0;bottom:0;width:3px;height:auto}
+  .tline .ev::before{top:4px;left:-28px}
+  .rh{flex-wrap:wrap;white-space:normal;gap:4px 10px}
+  .rh .src{margin-left:0}
+  .slide.chap .page{flex-direction:column;align-items:flex-start;gap:8px}
+  .chap-n{font-size:90px;width:auto;text-align:left}
+  .chap-t{font-size:30px}
+  .ditch .d.l,.ditch .d.r{border-radius:0;border:2px solid var(--red)}
+  .ditch h3,.ditch .road h3{font-size:22px}
+  .circle2 .cc{aspect-ratio:auto;border-radius:24px;padding:18px}
+  .circle2 .cc + .cc{margin-left:0;margin-top:12px}
+  .circle2 .cc h3{font-size:20px}
+  .q4{padding:0;grid-template-columns:1fr;grid-template-rows:none}
+  .q4 .ax-y,.q4 .ax-x{display:none}
+  .big-q{font-size:24px}
+  .aq.big{font-size:21px}
+  .stn .qq{font-size:20px}
+  .timer .tm-d{font-size:48px}
+  .toc button{grid-template-columns:40px 1fr auto;font-size:16px}
+  .toc .dots{display:none}
+  .shift{grid-template-columns:1fr;gap:4px}
+  .shift .arw{transform:rotate(90deg);text-align:left;width:30px}
+  .cv-art svg{max-width:260px}
+  .rv:not(.shown) .rv-c{opacity:1}
+  .rv:not(.shown){background:var(--card)!important;border-style:solid!important}
+  .rv:not(.shown)::after{display:none}
+  .rv-ctl{display:none}
+  .fu .rv:not(.shown){background:var(--note2)!important}
+  .sticky{font-size:16px}
+  .mg{font-size:16px}
+  .hide-m{display:none}
+  .vs sup{font-size:14px}
+}
+
+/* ---------- 提摩太小組 2026-11-15：新增 ---------- */
+.cols.grow{align-content:center}
+.nc p{font-size:19px;line-height:1.55}
+.nc.lg p{font-size:21px}
+.nmlist{display:flex;flex-direction:column;gap:9px}
+.nmlist li{display:grid;grid-template-columns:108px 1fr auto;gap:8px;align-items:baseline;font-size:21px;line-height:1.5;border-bottom:1px dashed var(--rule);padding-bottom:6px}
+.nmlist li:last-child{border-bottom:0}
+.nmlist b{font-weight:900}
+.nmlist .en{font-size:19px;color:var(--ink);white-space:nowrap}
+.nmlist i{font-family:var(--f-lat);font-size:16px;color:var(--mute)}
+.gk{font-family:var(--f-lat);font-style:normal;font-weight:500}
+.oq::before{content:"文獻"}
+.chi{display:flex;flex-direction:column;gap:10px;justify-content:center}
+.chi-r{display:grid;grid-template-columns:44px 1fr 1fr;gap:10px;align-items:center;background:var(--card);border:1.5px solid #CFC5B3;padding:11px 14px;font-size:21px;line-height:1.4;box-shadow:var(--sh)}
+.chi-r .l{font-family:var(--f-serif);font-weight:900;color:var(--red);font-size:22px}
+.chi-r.ax{grid-template-columns:44px 1fr;border:2px solid var(--ink);font-weight:900}
+.chi-r.ax .l{font-family:var(--f-lat);font-size:19px;color:var(--ink)}
+.chi-r .res{background:var(--note);padding:3px 12px;font-weight:900;font-family:var(--f-serif)}
+.chi-r .res.bad{background:var(--note2);color:var(--red)}
+.chi-r u{text-decoration-color:var(--red);text-decoration-thickness:2.5px;text-underline-offset:5px}
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .chi-r,.chi-r.ax{grid-template-columns:1fr;margin-left:0!important;gap:4px}
+  .rvbox .nc.rv{margin-left:0!important;margin-right:0!important}
+  .cols{grid-template-columns:1fr!important}
+}
+/* ---------- 成人主日學 列王紀下 2026-12-27：新增 ---------- */
+.hb{font-family:"Frank Ruhl Libre","Times New Roman",serif;font-weight:500;direction:rtl;unicode-bidi:isolate;letter-spacing:0;line-height:1.5}
+.hb b{font-weight:500}
+.tr{font-family:var(--f-lat);font-weight:500;font-size:1.08em;letter-spacing:.01em}
+.nc p.mg,.nc p.kick,.nc.lg p.kick{color:var(--red)}
+.nc p.kick,.nc.lg p.kick{font-size:var(--fs-tiny)}
+.nc p.tiny,.nc.lg p.tiny{font-size:var(--fs-tiny);color:var(--mute)}
+.chi-r .en{font-size:18px;color:var(--mute);margin:0 4px}
+.cmp{display:flex;flex-direction:column;gap:9px}
+.cmp-r{display:grid;grid-template-columns:104px 1fr 1fr;gap:18px;align-items:center;background:var(--card);border:1.5px solid #CFC5B3;padding:11px 20px;font-size:21px;line-height:1.45;box-shadow:var(--sh)}
+.cmp-r .k{font-size:var(--fs-tiny);font-weight:700;letter-spacing:.1em;color:var(--red)}
+.cmp-r small{font-size:16px;color:var(--mute);white-space:nowrap}
+.cmp-r.hd{background:none;border:0;border-bottom:2px solid var(--ink);box-shadow:none;padding:0 20px 6px;font-family:var(--f-serif);font-weight:900;font-size:24px}
+.cmp.nt{gap:7px}
+.cmp.nt .cmp-r{padding:7px 20px}
+.cmp.nt .hb{font-size:24px;line-height:1.3}
+.ia{display:flex;align-items:center;gap:14px;background:var(--verse-l);color:var(--verse);font-weight:700;font-size:21px;line-height:1.45;padding:9px 18px}
+.ia .k,.sticky .k,.mg .k,.sticky.b .h{display:inline-block;background:var(--verse);color:#fff;font-family:var(--f-sans);font-weight:700;letter-spacing:.06em;padding:0 11px;white-space:nowrap}
+.sticky .k,.mg .k{margin-right:10px}
+.mg .k{font-size:.82em;line-height:1.5}
+.sticky.b{background:#DDE6F4;color:#1E2B49}
+.sticky.b .h{display:table}
+.tag.t-ia{background:var(--verse);border-color:var(--verse);color:#fff}
+.rh .src.do{background:var(--verse);border-color:var(--verse);color:#fff}
+.rh .src.do+.src{margin-left:0}
+.nk-ia{background:#2C3A5A;border-color:#2C3A5A;color:#fff}
+.notes-panel .nti{font-weight:700}
+.nk-opt{background:#fff;border-style:dashed;border-color:#8A8A8A;color:#5A5A5A}
+.nk-vs{background:#DCE1EC;border-color:#2C3A5A;color:#2C3A5A}
+.notes sup{font-size:.7em;color:#A5402D}
+.qr{background:#fff;border:1.5px solid #CFC5B3;box-shadow:var(--sh)}
+.qr svg{display:block;width:100%;height:auto}
+.qr-t{font-family:var(--f-serif);font-weight:900;font-size:36px;line-height:1.35}
+.qr-d{font-size:var(--fs-body);line-height:1.5}
+.qr-u{font-family:var(--f-lat);font-weight:600;font-size:21px;line-height:1.4}
+.qr-u a{color:var(--red);text-underline-offset:4px}
+.nw{white-space:nowrap}
+/* ---------- 大字版（2026-12-26）：教室 60 吋螢幕用 ----------
+   --k 是整頁內容的倍率：一般頁 1.08；字多的頁 class d1（1）；有空間的頁 class u0（1.14）、u1（1.2）。
+   某一頁要再放大或縮小，改那一頁 <div class="page …"> 的 class 就好。 */
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+:root{--k:1.08;--mute:#574F47}
+.page{--fs-h:41px;--fs-lead:calc(32px*var(--k));--fs-body:calc(28px*var(--k));--fs-small:calc(27px*var(--k));--fs-tiny:calc(24px*var(--k));--fs-verse:calc(30px*var(--k));padding:20px 44px 36px 108px;gap:14px}
+.page.d1{--k:1}
+.page.u0{--k:1.14}
+.page.u1{--k:1.2}
+.rh{font-size:21px;padding-bottom:5px}
+.pg{font-size:23px;bottom:7px}
+.ttl{line-height:1.22}
+.ttl small{font-size:26px;line-height:1.35}
+.kick{letter-spacing:.08em;line-height:1.4}
+.small{line-height:1.5}
+.tiny{line-height:1.45}
+.lead{line-height:1.42}
+.vs{line-height:1.56}
+.vs.sm{line-height:1.5}
+.vs sup{line-height:0}
+.vs cite{margin-top:2px;line-height:1.4}
+.aq{line-height:1.45}
+.aq .en,.oq .en{font-size:calc(25px*var(--k))}
+.oq{line-height:1.5}
+.oq::before{font-size:calc(20px*var(--k));top:-17px}
+.mg{line-height:1.38}
+.tag{font-size:calc(21px*var(--k));letter-spacing:.06em}
+.legend li{grid-template-columns:116px 1fr;font-size:24px;line-height:1.35}
+.sticky{line-height:1.4;padding:18px 20px 16px}
+.sticky .h{font-size:calc(22px*var(--k));letter-spacing:.08em;margin-bottom:2px}
+.sticky.b .h{font-size:calc(23px*var(--k));margin-bottom:6px}
+.ia{font-size:calc(28px*var(--k));line-height:1.4;padding:8px 18px;gap:16px}
+.ia .k{font-size:calc(24px*var(--k))}
+.cv-top .en{font-size:calc(24px*var(--k))}
+.cv-en{font-size:calc(27px*var(--k))}
+.toc button{font-size:calc(26px*var(--k));line-height:1.36;padding:4px 6px;grid-template-columns:42px auto 1fr auto}
+.toc .n{font-size:calc(27px*var(--k))}
+.toc .t small{font-size:calc(23px*var(--k))}
+.chap-k .h{letter-spacing:.08em}
+.btn{font-size:calc(21px*var(--k));padding:5px 16px}
+.nc{padding:12px 16px}
+.nc p{font-size:calc(26px*var(--k));line-height:1.42}
+.nc.lg{padding:16px 20px;gap:8px}
+.nc.lg h3{font-size:calc(32px*var(--k))}
+.nc.lg p{font-size:calc(27px*var(--k));line-height:1.42}
+.box{padding:12px 18px}
+.box h3{margin-bottom:3px}
+.lst li{line-height:1.4}
+.dot li{line-height:1.42}
+.dot li+li{margin-top:4px}
+.shift{padding:10px 16px}
+.shift .from{line-height:1.35}
+.shift small{font-size:calc(24px*var(--k))}
+.tline .ev p{font-size:calc(26px*var(--k));line-height:1.42}
+.chip{font-size:calc(24px*var(--k))}
+.foot{padding-top:8px}
+.chi-r{font-size:calc(27px*var(--k));padding:9px 14px}
+.chi-r .l,.chi-r.ax .l{font-size:calc(27px*var(--k))}
+.chi-r .en{font-size:calc(26px*var(--k))}
+.cmp{gap:7px}
+.cmp-r{grid-template-columns:112px 1fr 1fr;font-size:calc(26px*var(--k));line-height:1.36;padding:8px 16px;gap:16px}
+.cmp-r .k{letter-spacing:.04em}
+.cmp-r small{font-size:calc(24px*var(--k))}
+.cmp-r.hd{font-size:calc(30px*var(--k));padding:0 16px 4px}
+.cmp.nt .cmp-r{padding:5px 16px}
+.cmp.nt .hb{font-size:calc(31px*var(--k))}
+.figt text{font-size:29px}
+.qr-t{font-size:calc(42px*var(--k))}
+.qr-u{font-size:calc(28px*var(--k))}
+li .en,.small .en{font-size:1.1em}
+.cmp.nt .hb{white-space:nowrap}
+.ttl small .hb,.small .hb,.tiny .hb,.nc h3 .hb,.nc p .hb{font-size:1.2em;line-height:1.2}
+.read{justify-content:center}
+.read{padding:14px 34px}
+.read .vs{font-size:calc(31px*var(--k));line-height:1.56}
+.read.r25 .vs{font-size:calc(27.5px*var(--k));line-height:1.52}
+.rv3 .shift{grid-template-columns:1.22fr 40px 1fr}
+.page p,.page li,.sticky{text-wrap:pretty}
+}
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  .qr{max-width:300px;margin:0 auto}
+  .cmp-r,.cmp.nt .cmp-r{grid-template-columns:1fr;gap:3px;padding:10px 14px;font-size:16.5px}
+  .cmp-r small{font-size:14px;white-space:normal}
+  .cmp-r>span:nth-child(2){border-left:3px solid var(--rule);padding-left:10px}
+  .cmp-r>span:nth-child(3){border-left:3px solid var(--red);padding-left:10px;margin-top:3px}
+  .cmp-r.hd{display:flex;gap:22px;padding:0 0 6px;font-size:18px}
+  .cmp-r.hd>span:first-child{display:none}
+  .chi-r{margin:0!important}
+  .chi-r span[style]{text-align:left!important}
+  .chi-r .en{font-size:15px}
+  .cv-title{font-size:32px!important}
+  .shift{grid-template-columns:1fr!important}
+  .vs[style],.lead[style],.big-q[style],.aq[style]{font-size:18px!important}
+  .big-q[style]{font-size:23px!important}
+  :root{--k:.76}
+  .tag,.oq::before,.sticky .h,.toc .t small,.legend li,.chip,.nc p,.shift small,.cmp-r small,.vs sup{font-size:16px}
+  .legend li .tag{justify-self:start}
+  .tiny,.kick,.rh,.vs cite,.aq .by,.oq .by{font-size:16px}
+  .chi-r .en{font-size:17px}
+  .ia{font-size:16.5px;padding:8px 12px;gap:10px;align-items:flex-start}
+  .rh .src.do+.src{margin-left:0}
+  .mg .k{font-size:16px}
+  .figt text{font-size:32px}
+}
+/* 全螢幕（F）：導覽列收起來，整頁放到最大；滑鼠或手指移到最下面就出現 */
+.bar{transition:transform .2s}
+body.fs .viewport{bottom:0;padding:0}
+body.fs .bar{transform:translateY(100%)}
+body.fs.barup .bar{transform:none}
+/* ---------- 列王紀下 2027-01-24：新增 ---------- */
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+.read.r1 .vs{font-size:calc(35px*var(--k));line-height:1.6}
+.read.r2 .vs{font-size:calc(32px*var(--k));line-height:1.56}
+.read.r3 .vs{font-size:calc(33px*var(--k));line-height:1.6}
+.cmp-r.c3{grid-template-columns:150px 1fr 1fr}
+.cmp-r.c3b{grid-template-columns:150px 1fr 1.08fr}
+.cmp-r.c3 .k,.cmp-r.c3b .k{font-size:calc(26px*var(--k))}
+.cmp-r.c3,.cmp-r.c3b{font-size:calc(28px*var(--k))}
+.cmp-r.c3q{grid-template-columns:190px 1fr 1fr}
+.cmp-r.c3w{grid-template-columns:1fr 50px 1.5fr}
+.cmp-r.c3w .k{text-align:center}
+.cmp-r.c3e{grid-template-columns:120px 1fr 1fr}
+.cmp-r.c3q,.cmp-r.c3w,.cmp-r.c3e{font-size:calc(28px*var(--k))}
+.cmp-r.c3q .k,.cmp-r.c3w .k,.cmp-r.c3e .k{font-size:calc(26px*var(--k))}
+.read.r4 .vs{font-size:calc(27px*var(--k));line-height:1.5}
+
+.legend li{grid-template-columns:124px 1fr}
+.page.u2{--k:1.28}
+.page.u3{--k:1.36}
+.fam .nc{padding:8px 16px;gap:2px}
+.fam .nc h3{font-size:calc(31px*var(--k))}
+}
+.nums .nc{text-align:center;align-items:center}
+.nums .num{font-family:var(--f-serif);font-weight:900;font-size:calc(92px*var(--k));line-height:1.1;color:var(--red)}
+.nums .nc p:last-child{font-size:calc(34px*var(--k));font-weight:700}
+.tomb{align-self:center;justify-self:center;width:min(100%,420px);border:3px solid var(--ink);border-radius:200px 200px 0 0;background:#DDD5C6;padding:44px 24px 24px;text-align:center;font-family:var(--f-serif);font-weight:900;font-size:calc(34px*var(--k));line-height:1.4}
+.tomb .q{font-size:calc(64px*var(--k));line-height:1.1;color:var(--red)}
+.tomb .s{font-size:calc(26px*var(--k));font-weight:700;font-family:var(--f-sans,inherit)}
+.ten ol{margin:0;padding-left:1.7em;display:grid;gap:calc(12px*var(--k));font-size:calc(32px*var(--k));font-weight:700;line-height:1.4;list-style:decimal}
+.ten li::marker{color:var(--red)}
+.eq{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 18px;font-family:var(--f-serif);font-weight:900;font-size:calc(40px*var(--k))}
+.eq span{border:3px solid var(--ink);background:#FFFDF6;padding:4px 18px}
+.eq i{font-style:normal;color:var(--red)}
+.eq .r{border-color:var(--red);color:var(--red)}
+.lk{align-self:center;text-align:center;font-weight:700;color:var(--red);font-size:calc(26px*var(--k));line-height:1.25}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:14px 20px;align-items:center}
+.bars .bl{font-size:calc(30px*var(--k))}
+.bt{display:flex;align-items:center;gap:14px}
+.bb{display:block;height:44px;background:var(--ink)}
+.bb.r{background:var(--red)}
+.bx{font-size:calc(27px*var(--k));white-space:nowrap}
+.scene svg,.cols>svg,.cols>div>svg,.nc>svg{display:block;width:100%;height:auto}
+.scene{border:2px solid var(--ink)}
+.nc.two{padding:0 0 14px;overflow:hidden}
+.nc.two>p{padding:0 20px}
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+.cv-title .r{font-size:25px!important}
+.fam{grid-template-columns:1fr!important}
+.lk{padding:2px 0}.lk br{display:none}
+.bars{grid-template-columns:1fr;gap:4px}
+.bb{height:22px}
+.nc>svg{max-width:260px}.nc.two>svg{max-width:none}
+}
+.credit{font-size:var(--fs-tiny);color:var(--mute);line-height:1.5;border-top:1px dashed var(--rule);padding-top:10px}
+</style>
+</head>
+<body>
+<!-- shared drawings -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="fig" viewBox="0 0 40 100"><circle cx="20" cy="12" r="9"/><path d="M9 26 Q20 20 31 26 L34 58 L28 58 L27 98 L21 98 L20 64 L19 98 L13 98 L12 58 L6 58 Z"/></symbol>
+  </defs>
+</svg>
+
+<main class="viewport" id="viewport">
+<div class="deck" id="deck">
+
+<!-- 1 -->
+<section class="slide" data-title="封面">
+  <div class="page cv">
+    <div class="cv-top"><span>成人主日學 ⦁ 列王紀下</span><span class="en">2027 / 01 / 24</span></div>
+    <div class="cols grow" style="--c:1.4fr 1fr">
+      <div class="stack ctr" style="--g:18px">
+        <p class="kick">列王紀下 <span class="nw">25:1–30</span></p>
+        <h1 class="cv-title" style="font-size:70px"><span>灰燼中的</span><span>紀年反轉</span><span class="r" style="font-size:40px;margin-top:14px">從聖殿碎裂</span><span class="r" style="font-size:40px">到巴比倫王桌的微光</span></h1>
+        <p class="cv-en">2 Kings <span class="nw">25:1–30</span> —<br>A Small Light at the King’s Table</p>
+        <p class="cv-meta"><span><b>什麼都沒有了</b></span><span>神的應許還在</span></p>
+      </div>
+      <div class="cv-art"><svg viewBox="0 0 460 420" role="img" aria-label="左邊是斷掉的柱子，右邊是一張桌子，桌上有一盞小燈和一塊餅">
+<circle cx="336" cy="196" r="104" fill="#F6E6BC"/><circle cx="336" cy="196" r="62" fill="#F3D98E"/>
+<g stroke="#2A2521" stroke-width="3.5" stroke-linejoin="round"><path d="M44 384 V170 L70 186 L88 156 L112 184 L132 164 V384 Z" fill="#CFC5B3"/><path d="M34 384 H142 V356 H34 Z" fill="#B8AD98"/><path d="M150 384 L166 340 L206 334 L222 362 L214 384 Z" fill="#B8AD98"/><path d="M12 384 L18 366 L36 362 L38 384 Z" fill="#CFC5B3"/><path d="M66 206 V352 M88 200 V352 M110 206 V352" fill="none" stroke-width="2.5"/></g>
+<g stroke="#2A2521" stroke-width="3.5" stroke-linejoin="round"><path d="M236 264 H446 V284 H236 Z" fill="#B8895A"/><path d="M254 284 V384 M428 284 V384" stroke-width="12" stroke="#7A4A22"/><path d="M296 264 Q300 236 336 236 Q376 236 388 250 L372 254 Q364 264 336 264 Z" fill="#A3432A"/><path d="M296 240 C276 214 302 206 298 178 C320 196 324 222 308 240 Z" fill="#E0A526"/><path d="M390 264 Q392 244 412 244 Q432 244 434 264 Z" fill="#E9CDA8"/></g>
+<path d="M4 384 H456" stroke="#2A2521" stroke-width="4"/></svg></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="slide" data-title="今天的路線">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">目次</span><span class="src">點一行，直接翻過去</span></header>
+    <div class="cols grow" style="--c:1.2fr 1fr;--g:30px">
+      <div class="toc" style="justify-content:center">
+        <button data-go="3"><span class="n">序</span><span class="t">引言<small>最後一章</small></span><span class="dots"></span><span class="p">3</span></button>
+        <button data-go="7"><span class="n">一</span><span class="t">一樣一樣，都沒有了<small><span class="nw">25:1–21</span></small></span><span class="dots"></span><span class="p">7</span></button>
+        <button data-go="21"><span class="n">二</span><span class="t">留下來的人，逃回埃及<small><span class="nw">25:22–26</span></small></span><span class="dots"></span><span class="p">21</span></button>
+        <button data-go="31"><span class="n">三</span><span class="t">王桌旁的微光<small><span class="nw">25:27–30</span></small></span><span class="dots"></span><span class="p">31</span></button>
+        <button class="st" data-go="45"><span class="n">福</span><span class="t">祂使我們抬起頭來</span><span class="dots"></span><span class="p">45</span></button>
+        <button data-go="54"><span class="n">結</span><span class="t">今天的一句話</span><span class="dots"></span><span class="p">54</span></button>
+        <button data-go="55"><span class="n">附</span><span class="t">和合本與原文<small>對照</small></span><span class="dots"></span><span class="p">55</span></button>
+        <button data-go="56"><span class="n">附</span><span class="t">經文與文獻<small>回去再讀</small></span><span class="dots"></span><span class="p">56</span></button>
+      </div>
+      <div class="legend" style="align-self:center">
+        <h3>這份筆記怎麼讀</h3>
+        <ul class="stack" style="--g:12px">
+          <li><span class="tag t-vs">經文</span><span>藍黑色明體：新標點和合本</span></li>
+          <li><span class="tag t-aq">學者說</span><span>黑色直線框：學者的話或大意</span></li>
+          <li><span class="tag t-mg">我的眉批</span><span>紅色手寫：講者的整理與提醒</span></li>
+          <li><span class="tag t-ia">互動</span><span>藍色標籤：請大家一起回應</span></li>
+          <li><span class="tag t-q">回應</span><span>便利貼：自省與回應</span></li>
+        </ul>
+        <p class="credit">經文引自《新標點和合本》（神版）。© 1988, 1989, 1996 聯合聖經公會。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="slide" data-title="引言：你會拿什麼" id="open">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">引言</span><span class="src">問大家</span></header>
+    <div class="stack grow ctr" style="--g:34px;align-items:center">
+      <p class="big-q" style="font-size:calc(54px*var(--k));text-align:center;line-height:1.5">家裡失火，人都平安。<br>只能拿<span class="r">一樣東西</span>，<br>你會拿什麼？</p>
+      <p class="ia"><span class="k">問大家</span><span>一句話就好。</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 -->
+<section class="slide" data-title="引言：從第一節到最後一章">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">引言</span><span class="src">快四百年</span></header>
+    <h2 class="ttl">列王紀，走到了最後一章</h2>
+    <div class="cols grow" style="--c:1fr 110px 1fr;--g:12px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">第一章，第一節</p><p class="vs" style="font-size:calc(34px*var(--k))">大衛王年紀老邁，雖用被遮蓋，仍不覺暖。<cite>列王紀上 1:1</cite></p></div>
+      <p class="lk">快<br>四百年</p>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">最後一章</p><h3>城破了，殿燒了，<br>王被抓走了</h3></div>
+    </div>
+    <p class="foot">開頭在耶路撒冷的<span class="r">王宮</span>，結尾在<span class="r">巴比倫</span>。</p>
+  </div>
+</section>
+
+<!-- 5 -->
+<section class="slide" data-title="引言：兩層原因">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">引言</span><span class="src"><span class="nw">24:20–25:1</span></span></header>
+    <h2 class="ttl">城為什麼會破？有兩層原因</h2>
+    <div class="cols grow" style="--c:1fr 1.25fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">看得見的</p><h3>西底家背叛巴比倫王</h3><p>他看錯了局勢，<br>大軍就來了。</p></div>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">看不見的</p><p class="vs" style="font-size:calc(33px*var(--k))">因此<mark>耶和華的怒氣</mark>在耶路撒冷和猶大發作，以致將人民從自己面前趕出。<cite>列王紀下 24:20</cite></p></div>
+    </div>
+    <p class="foot">巴比倫的軍隊來了，<span class="r">神沒有離開寶座</span>。</p>
+  </div>
+</section>
+
+<!-- 6 -->
+<section class="slide" data-title="引言：作者很安靜">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">引言</span><span class="src">25 章的寫法</span></header>
+    <h2 class="ttl">這一章，作者很安靜</h2>
+    <div class="g3 nums grow ctr" style="align-items:stretch">
+      <div class="nc"><p class="num">30</p><p>節經文</p></div>
+      <div class="nc"><p class="num">4</p><p>次提到<br>「耶和華」</p></div>
+      <div class="nc"><p class="num">1</p><p>次有人開口說話</p></div>
+    </div>
+    <p class="foot">像在靈堂前，<span class="r">該說的都說過了</span>。</p>
+  </div>
+</section>
+
+<!-- 7 -->
+<section class="slide chap" data-title="一 扉頁：一樣一樣，都沒有了" id="s1">
+  <div class="page u1">
+    <p class="chap-n">壹</p>
+    <div class="chap-b">
+      <p class="kick">列王紀下 <span class="nw">25:1–21</span> ⦁ 第一段</p>
+      <h2 class="chap-t">一樣一樣，<br>都沒有了</h2>
+      <p class="chap-s">神為什麼讓聖殿燒掉？</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>王，沒有了</li><li>日曆，換人了</li><li>聖殿，拆了</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 8 -->
+<section class="slide" data-title="一 經文：列王紀下 25:1–3">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read r1 grow"><p class="vs"><span class="nw"><sup>1</sup>西</span>底家背叛巴比倫王。他作王<mark>第九年</mark>十月初十日，巴比倫王尼布甲尼撒率領全軍來攻擊耶路撒冷，對城安營，四圍築壘攻城。<span class="nw"><sup>2</sup>於</span>是城被圍困，直到西底家王<mark>十一年</mark>。<span class="nw"><sup>3</sup>四</span>月初九日，城裡有<mark>大饑荒</mark>，甚至百姓都沒有糧食。<cite>列王紀下 <span class="nw">25:1–3</span></cite></p></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section class="slide" data-title="一 耶利哥的平原">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src"><span class="nw">書 5:10</span> ⦁ <span class="nw">王下 25:5</span></span></header>
+    <h2 class="ttl">在耶利哥的平原，王被抓住了</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">剛進應許之地</p><h3>耶利哥的平原</h3><p>守逾越節，<br>打了第一場勝仗。</p></div>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">最後一個王</p><h3>耶利哥的平原</h3><p>軍隊都跑光了，<br>只剩他一個人。</p></div>
+    </div>
+    <p class="foot">從哪裡開始，就在哪裡<span class="r">結束</span>。</p>
+  </div>
+</section>
+
+<!-- 10 -->
+<section class="slide" data-title="一 審判他">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src"><span class="nw">25:6–7</span></span></header>
+    <h2 class="ttl">王站在巴比倫王面前，受審判</h2>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:30px;align-items:center">
+      <div class="vsg read r3"><p class="vs"><span class="nw"><sup>6</sup>迦</span>勒底人就拿住王，帶他到在利比拉的巴比倫王那裡<mark>審判他</mark>。<span class="nw"><sup>7</sup>在</span>西底家眼前殺了他的眾子，並且剜了西底家的眼睛，用銅鍊鎖著他，帶到巴比倫去。<cite>列王紀下 <span class="nw">25:6–7</span></cite></p></div>
+      <div class="stack" style="--g:18px">
+        <div class="nc hot"><p class="kick">先記住這兩個字</p><h3>「<b class="red">審判</b>」</h3><p>到了這一章的最後，<br>會聽見另一種話。</p></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k))">他最後看見的，<br>是他自己的孩子。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section class="slide" data-title="一 他本來可以不必這樣">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src"><span class="nw">耶 38:17–20</span></span></header>
+    <h2 class="ttl">他本來可以不必這樣</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:18px">
+        <p class="vs" style="font-size:calc(35px*var(--k))">你若出去歸降巴比倫王的首領，你的命就必存活，<mark>這城也不致被火焚燒</mark><cite>耶利米<span class="nw">書 38:17</span></cite></p>
+        <p class="lead">西底家回答：「<b class="red">我怕</b>……」</p>
+      </div>
+      <div class="stack" style="--g:18px">
+        <div class="nc"><h3>他聽得懂</h3></div>
+        <div class="nc hot"><h3>他怕別人怎麼說</h3></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k))">神的話聽見了，<br>沒有照著做，<br>和沒有聽見一樣。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 -->
+<section class="slide" data-title="一 經文：列王紀下 25:8–10">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read r1 grow"><p class="vs"><sup>8</sup><mark>巴比倫王尼布甲尼撒十九年</mark>五月初七日，巴比倫王的臣僕、護衛長尼布撒拉旦來到耶路撒冷，<sup>9</sup><mark>用火焚燒耶和華的殿</mark>和王宮，又焚燒耶路撒冷的房屋，就是各大戶家的房屋。<span class="nw"><sup>10</sup>跟</span>從護衛長迦勒底的全軍就拆毀耶路撒冷四圍的城牆。<cite>列王紀下 <span class="nw">25:8–10</span></cite></p></div>
+    <p class="ia"><span class="k">找找看</span><span>第 1 節和第 8 節，年份怎麼算？是誰的第幾年？</span></p>
+  </div>
+</section>
+
+<!-- 13 -->
+<section class="slide" data-title="一 日曆換人了">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src">1 節對照 8 節</span></header>
+    <h2 class="ttl">日曆，換人了</h2>
+    <div class="cols grow" style="--c:300px 1fr;--g:36px;align-items:center">
+      <div><svg viewBox="0 0 340 300" role="img" aria-label="一本舊日曆，封面的字被劃掉，換成新的"><g stroke="#2A2521" stroke-width="4" stroke-linejoin="round"><path d="M30 46 H190 V230 H30 Z" fill="#E6DDCB" transform="rotate(-7 110 140)"/><path d="M142 74 H316 V276 H142 Z" fill="#FFFDF6"/><path d="M142 74 H316 V118 H142 Z" fill="#A3432A"/><path d="M178 60 V88 M280 60 V88" stroke-width="8" stroke-linecap="round"/></g><path d="M36 128 L176 176 M44 184 L170 116" stroke="#A3432A" stroke-width="7" stroke-linecap="round" opacity=".75"/><g font-family="Noto Serif TC,Songti TC,serif" font-weight="900" text-anchor="middle"><text x="229" y="106" font-size="25" fill="#fff">巴比倫王</text><text x="229" y="194" font-size="60" fill="#2A2521">十九</text><text x="229" y="250" font-size="40" fill="#2A2521">年</text></g></svg></div>
+      <div class="stack" style="--g:16px">
+        <div class="nc lg"><p class="kick">第 1 節</p><h3><b>西底家</b>作王第九年</h3></div>
+        <div class="nc lg hot"><p class="kick">第 8 節</p><h3><b class="red">巴比倫王</b>尼布甲尼撒十九年</h3></div>
+        <p class="mg r" style="font-size:calc(34px*var(--k));align-self:flex-start">連時間，都不是自己的了。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 -->
+<section class="slide" data-title="一 經文：列王紀下 25:13、16–17">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read r2 grow"><p class="vs"><span class="nw"><span class="nw"><sup>13</sup>耶</span></span>和華殿的銅柱，並耶和華殿的盆座和銅海，迦勒底人都<mark>打碎了</mark>，將那銅運到巴比倫去了，……<span class="nw"><span class="nw"><sup>16</sup>所</span></span>羅門為耶和華殿所造的兩根銅柱、一個銅海，和幾個盆座，這一切的銅，<mark>多得無法可稱</mark>。<span class="nw"><span class="nw"><sup>17</sup>這</span></span>一根柱子高十八肘，柱上有銅頂，高三肘；銅頂的周圍有網子和石榴，都是銅的。那一根柱子，照此一樣，也有網子。<cite>列王紀下 25:13、16–17</cite></p></div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section class="slide" data-title="一 為什麼數得這麼仔細">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src"><span class="nw">王上 7 章</span>對照</span></header>
+    <h2 class="ttl">都打碎了，為什麼還要一樣一樣數？</h2>
+    <div class="cmp grow ctr">
+      <div class="cmp-r hd c3e"><span></span><span>所羅門造的時候 <small><span class="nw">王上 7 章</span></small></span><span class="red">巴比倫拆的時候</span></div>
+      <div class="cmp-r c3e"><span class="k">兩根柱</span><span>雅斤、波阿斯，高十八肘</span><span>打碎了</span></div>
+      <div class="cmp-r c3e"><span class="k">石榴</span><span>兩行，共有二百</span><span>都是銅的，運走了</span></div>
+      <div class="cmp-r c3e"><span class="k">銅</span><span>多到沒有過秤</span><span>多得無法可稱</span></div>
+    </div>
+    <p class="foot">像整理過世家人的衣服，<span class="r">一件一件，摸過一遍</span>。</p>
+  </div>
+</section>
+
+<!-- 16 -->
+<section class="slide" data-title="一 找一個名字">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src">找找看</span></header>
+    <div class="stack grow ctr" style="--g:34px;align-items:center">
+      <p class="big-q" style="font-size:calc(56px*var(--k));text-align:center;line-height:1.5">第 17 節到第 30 節，<br>找得到「<span class="r">耶和華</span>」嗎？</p>
+      <p class="ia"><span class="k">找找看</span><span>請看自己的聖經。</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 17 -->
+<section class="slide" data-title="一 找不到耶和華的名字">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src"><span class="nw">25:17–30</span></span></header>
+    <h2 class="ttl">從第 17 節到最後，找不到這個名字</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">9、13、16 節</p><h3>「耶和華的殿」</h3><p>四次，都和聖殿連在一起。</p></div>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">17 到 30 節</p><h3>一次都沒有</h3><p>殿沒有了，名字也不見了。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 18 -->
+<section class="slide" data-title="一 沒有點燈的教堂">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src">一個小故事</span></header>
+    <h2 class="ttl">沒有點燈的時候，它只是一件擺設</h2>
+    <div class="cols grow" style="--c:320px 1fr;--g:38px;align-items:center">
+      <div><svg viewBox="0 0 360 330" role="img" aria-label="一座教堂模型，窗子裡透出燈光"><circle cx="180" cy="196" r="140" fill="#F6E6BC" opacity=".8"/><g stroke="#2A2521" stroke-width="4" stroke-linejoin="round"><path d="M84 296 V164 L180 100 L276 164 V296 Z" fill="#8C8378"/><path d="M148 122 V66 L180 18 L212 66 V122 L180 100 Z" fill="#6F675E"/><path d="M60 296 H300 V312 H60 Z" fill="#B8895A"/></g><g stroke="#2A2521" stroke-width="3.5" fill="#F3C64B"><path d="M106 270 V214 Q122 188 138 214 V270 Z"/><path d="M222 270 V214 Q238 188 254 214 V270 Z"/><path d="M158 296 V228 Q180 192 202 228 V296 Z"/><circle cx="180" cy="152" r="18"/><path d="M170 88 V70 Q180 56 190 70 V84 L180 90 Z"/></g><path d="M122 200 V270 M238 200 V270 M180 210 V296 M162 152 H198 M180 134 V170" stroke="#2A2521" stroke-width="2.5"/></svg></div>
+      <div class="stack" style="--g:18px">
+        <div class="box dash" style="padding:16px 22px"><p class="lead">雕刻店裡，有一座精緻的教堂模型，<br>積滿灰塵，沒有人多看一眼。</p><p class="lead" style="margin-top:10px">有一天，店員在裡面<b class="red">點了一盞燈</b>。<br>每一個經過的人，都停下來看。</p></div>
+        <p class="mg r" style="font-size:calc(34px*var(--k));align-self:flex-start">讓教堂漂亮的，<br>不是雕工，是裡面的光。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 19 -->
+<section class="slide" data-title="一 護身符">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src"><span class="nw">耶 7:4</span></span></header>
+    <h2 class="ttl">他們把聖殿，當成了護身符</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="vsg"><p class="vs" style="font-size:calc(37px*var(--k))">你們<mark>不要倚靠虛謊的話</mark>，說：『這些是耶和華的殿，是耶和華的殿，是耶和華的殿！』<cite>耶利米<span class="nw">書 7:4</span></cite></p></div>
+      <div class="stack" style="--g:16px">
+        <div class="nc"><p class="kick">他們以為</p><h3>殿還在，我們就平安</h3></div>
+        <div class="nc hot"><p class="kick">神要的</p><h3>改正行動作為</h3><p>不欺壓孤兒寡婦，<br>不隨從別神（<span class="nw">耶 7:5–6</span>）</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 20 -->
+<section class="slide" data-title="一 我們的銅柱">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">一｜一樣一樣，都沒有了</span><span class="src">照鏡子</span></header>
+    <h2 class="ttl">我們的「銅柱」是什麼？</h2>
+    <div class="cols grow" style="--c:1.1fr 1fr;--g:32px;align-items:center">
+      <div class="stack" style="--g:12px">
+        <div class="nc"><h3>「我們教會歷史很久。」</h3></div>
+        <div class="nc"><h3>「我們的信仰很純正。」</h3></div>
+        <div class="nc"><h3>「我懂很多聖經。」</h3></div>
+        <p class="lead">都很好，可是都不是<b class="red">神自己</b>。</p>
+      </div>
+      <div class="stack" style="--g:20px">
+        <p class="vs" style="font-size:calc(36px*var(--k))">在這裡有一人<mark>比殿更大</mark>。<cite>馬太福音 12:6</cite></p>
+        <div class="sticky"><span class="h">在心裡回答</span>有什麼東西，我覺得<br>「只要它還在，我就沒事」？</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 21 -->
+<section class="slide chap" data-title="二 扉頁：留下來的人，逃回埃及" id="s2">
+  <div class="page u1">
+    <p class="chap-n">貳</p>
+    <div class="chap-b">
+      <p class="kick">列王紀下 <span class="nw">25:22–26</span> ⦁ 第二段</p>
+      <h2 class="chap-t">留下來的人，<br>逃回埃及</h2>
+      <p class="chap-s">留在家鄉的人，會不會是希望？</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>一位好省長</li><li>一頓飯，一場暗殺</li><li>走回頭路</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 22 -->
+<section class="slide" data-title="二 兩群人">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src">舉手看看</span></header>
+    <h2 class="ttl">本來可以在第 21 節結束</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">22–26 節</p><h3>留在家鄉的人</h3><p>地還在，有田可以種，<br>還有一位省長。</p></div>
+      <div class="nc lg" style="justify-content:center"><p class="kick">27–30 節</p><h3>被擄到巴比倫的人</h3><p>什麼都沒有，<br>王還關在監牢裡。</p></div>
+    </div>
+    <p class="ia"><span class="k">舉手看看</span><span>你覺得，希望會在哪一群人身上？</span></p>
+  </div>
+</section>
+
+<!-- 23 -->
+<section class="slide" data-title="二 最窮的人">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src"><span class="nw">25:11–12</span></span></header>
+    <h2 class="ttl">最窮的人，得了葡萄園</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="vsg"><p class="vs" style="font-size:calc(37px*var(--k))">將民中毫無所有的窮人留在猶大地，當時給他們<mark>葡萄園和田地</mark>。<cite>耶利米<span class="nw">書 39:10</span></cite></p></div>
+      <div class="stack" style="--g:16px">
+        <div class="nc"><p class="kick">大戶人家</p><h3>房子燒了，人被擄走</h3></div>
+        <div class="nc hot"><p class="kick">最窮的人</p><h3>有了自己的田</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 24 -->
+<section class="slide" data-title="二 基大利說話了">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src"><span class="nw">25:22–24</span></span></header>
+    <h2 class="ttl">全章唯一一次，有人開口說話</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="vsg"><p class="vs" style="font-size:calc(37px*var(--k))"><span class="nw"><sup>24</sup>你</span>們<mark>不必懼怕</mark>迦勒底臣僕，<mark>只管住在這地</mark>服事巴比倫王，就可以得福。<cite>列王紀下 25:24</cite></p></div>
+      <div class="stack" style="--g:16px">
+        <div class="nc hot"><p class="kick">說話的人</p><h3>省長基大利</h3><p>他的祖父，就是<b class="red">沙番</b>。</p></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k))">讀律法書給約西亞聽的，<br>就是他的祖父。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 25 -->
+<section class="slide" data-title="二 神也這樣說">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src"><span class="nw">耶 29:5–7</span></span></header>
+    <h2 class="ttl">在不想住的地方，好好住下來</h2>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:20px">
+        <p class="vs" style="font-size:calc(36px*var(--k))">你們要<mark>蓋造房屋</mark>，住在其中；<mark>栽種田園</mark>，吃其中所產的<cite>耶利米<span class="nw">書 29:5</span></cite></p>
+        <p class="vs" style="font-size:calc(36px*var(--k))">那城得平安，你們也隨著得平安。<cite>耶利米<span class="nw">書 29:7</span></cite></p>
+      </div>
+      <p class="mg r" style="font-size:calc(35px*var(--k))">不是認輸，<br>是相信神在這裡<br>也作王。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 26 -->
+<section class="slide" data-title="二 經文：列王紀下 25:25–26">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read r1 grow"><p class="vs"><span class="nw"><sup>25</sup>七</span>月間，<mark>宗室</mark>以利沙瑪的孫子、尼探雅的兒子以實瑪利帶著十個人來，<mark>殺了基大利</mark>和同他在米斯巴的猶大人與迦勒底人。<span class="nw"><sup>26</sup>於</span>是眾民，無論大小，連眾軍長；因為懼怕迦勒底人，都起身<mark>往埃及去了</mark>。<cite>列王紀下 <span class="nw">25:25–26</span></cite></p></div>
+  </div>
+</section>
+
+<!-- 27 -->
+<section class="slide" data-title="二 殺他的是自己人">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src"><span class="nw">耶 41:1–2</span></span></header>
+    <h2 class="ttl">殺他的，不是巴比倫人，是自己人</h2>
+    <div class="cols grow" style="--c:1.2fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:18px">
+        <div class="vsg"><p class="vs" style="font-size:calc(38px*var(--k))">他們在米斯巴<mark>一同吃飯</mark>。<cite>耶利米<span class="nw">書 41:1</span></cite></p></div>
+        <p class="lead">飯吃到一半，以實瑪利<br>站起來，用刀殺了他。</p>
+      </div>
+      <div class="stack" style="--g:16px">
+        <div class="nc hot"><p class="kick">「宗室」</p><h3>以實瑪利是王家的人</h3></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k))">他放不下王家的身分，<br>結果，把最後一點平安<br>也殺掉了。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 28 -->
+<section class="slide" data-title="二 剪開的繭">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src">一個小故事</span></header>
+    <h2 class="ttl">「我只是想幫牠……」</h2>
+    <div class="cols grow" style="--c:310px 1fr;--g:38px;align-items:center">
+      <div><svg viewBox="0 0 330 300" role="img" aria-label="樹枝上掛著一個繭，旁邊一把小剪刀"><path d="M14 46 C90 26 210 60 318 34" fill="none" stroke="#7A4A22" stroke-width="12" stroke-linecap="round"/><path d="M232 46 Q262 72 292 66 Q276 36 244 38 Z" fill="#7FA05F" stroke="#2A2521" stroke-width="3"/><g stroke="#2A2521" stroke-width="3.5" stroke-linejoin="round"><path d="M118 48 V74" /><path d="M118 72 C158 82 168 142 156 188 C148 220 132 238 118 246 C104 238 88 220 80 188 C68 142 78 82 118 72 Z" fill="#D9C39A"/><path d="M84 120 Q118 138 154 120 M78 154 Q118 174 160 154 M84 190 Q118 208 152 190" fill="none" stroke-width="2.5"/><path d="M112 226 Q104 250 88 254 M124 226 Q132 252 150 254" fill="none"/></g><g stroke="#2A2521" stroke-width="3.5" stroke-linejoin="round"><path d="M186 152 L262 206 L252 218 L182 162 Z" fill="#D8DDE2"/><path d="M184 214 L262 176 L268 190 L190 224 Z" fill="#D8DDE2"/><circle cx="284" cy="164" r="20" fill="none" stroke="#A3432A" stroke-width="9"/><circle cx="280" cy="226" r="20" fill="none" stroke="#A3432A" stroke-width="9"/><circle cx="238" cy="196" r="4" fill="#2A2521"/></g></svg></div>
+      <div class="stack" style="--g:18px">
+        <div class="box dash" style="padding:16px 22px"><p class="lead">小男孩看見蝴蝶在繭裡掙扎，<br>就把繭<b class="red">剪開</b>。</p><p class="lead" style="margin-top:10px">牠很輕鬆就出來了，<br>可是翅膀又小又皺，飛不起來。</p></div>
+        <p class="mg r" style="font-size:calc(34px*var(--k));align-self:flex-start">有些窄路，<br>是神給我們長翅膀用的。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 29 -->
+<section class="slide" data-title="二 走回頭路">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src">25:26</span></header>
+    <h2 class="ttl">繞了一大圈，回到起點</h2>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:26px;align-items:center">
+      <div><svg viewBox="0 0 620 380" role="img" aria-label="簡圖：從吾珥到應許之地，從埃及到應許之地；現在一批人回巴比倫，一批人回埃及"><g stroke="#2A2521" stroke-width="3.5"><ellipse cx="310" cy="82" rx="118" ry="50" fill="#E0A526"/><ellipse cx="98" cy="300" rx="90" ry="50" fill="#E6D3AC"/><ellipse cx="512" cy="300" rx="100" ry="50" fill="#E6D3AC"/></g><g font-family="Noto Sans TC,PingFang TC,sans-serif" font-weight="900" text-anchor="middle" fill="#2A2521" font-size="30"><text x="310" y="93">應許之地</text><text x="98" y="311">埃及</text><text x="512" y="311">巴比倫</text></g><g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M80 238 L196 116 M168 122 L196 116 L192 144" stroke="#2C3A5A"/><path d="M532 238 L420 116 M424 144 L420 116 L448 122" stroke="#2C3A5A"/><g stroke="#A3432A" stroke-dasharray="16 13"><path d="M240 142 L136 250"/><path d="M380 142 L474 250"/></g><path d="M140 222 L136 250 L164 244 M446 246 L474 250 L470 222" stroke="#A3432A"/></g><g font-family="Noto Sans TC,PingFang TC,sans-serif" font-weight="700" font-size="25"><g fill="#2C3A5A"><text x="84" y="162" text-anchor="middle">摩西帶</text><text x="84" y="192" text-anchor="middle">出來</text><text x="534" y="162" text-anchor="middle">亞伯拉罕</text><text x="534" y="192" text-anchor="middle">走出來</text></g><g fill="#A3432A" text-anchor="middle"><text x="240" y="236">自己逃回去</text><text x="368" y="236">被抓回去</text></g></g></svg></div>
+      <div class="stack" style="--g:16px">
+        <div class="nc"><h3>被擄的，回到<b>巴比倫</b></h3><p>亞伯拉罕，從那一帶的<br>「迦勒底的吾珥」出來。</p></div>
+        <div class="nc hot"><h3>留下的，逃回<b class="red">埃及</b></h3><p>神用大能的手，<br>從那裡領他們出來。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 30 -->
+<section class="slide" data-title="二 兩種反應">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">二｜留下來的人，逃回埃及</span><span class="src">照鏡子</span></header>
+    <h2 class="ttl">日子很難的時候，我們會怎麼做？</h2>
+    <div class="stack grow ctr" style="--g:16px">
+      <div class="cols" style="--c:1fr 1fr;--g:24px;align-items:stretch">
+        <div class="nc lg"><p class="kick">像以實瑪利</p><h3>憑血氣，硬拼</h3><p>「我怎麼可以受這種委屈！」</p></div>
+        <div class="nc lg"><p class="kick">像眾民</p><h3>因為怕，往回跑</h3><p>「還是從前的老路比較安全。」</p></div>
+      </div>
+      <div class="nc lg hot"><p class="kick">像基大利說的</p><h3>不必懼怕，<b class="red">住下來</b>，和神過日子</h3></div>
+    </div>
+    <p class="ia"><span class="k">在心裡想</span><span>我比較像哪一種？我的「埃及」是什麼？</span></p>
+  </div>
+</section>
+
+<!-- 31 -->
+<section class="slide chap" data-title="三 扉頁：王桌旁的微光" id="s3">
+  <div class="page u1">
+    <p class="chap-n">參</p>
+    <div class="chap-b">
+      <p class="kick">列王紀下 <span class="nw">25:27–30</span> ⦁ 第三段</p>
+      <h2 class="chap-t">王桌旁的<br>微光</h2>
+      <p class="chap-s">最黑的地方，還有光嗎？</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>日曆，換回來了</li><li>兩句不一樣的話</li><li>日日賜他一分</li></ul>
+    </div>
+  </div>
+</section>
+
+<!-- 32 -->
+<section class="slide" data-title="三 二十五年">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">26 節和 27 節中間</span></header>
+    <div class="stack grow ctr" style="--g:26px;align-items:center">
+      <p class="lead" style="text-align:center">第 26 節和第 27 節中間</p>
+      <p class="big-q" style="font-size:calc(96px*var(--k));text-align:center;line-height:1.2"><span class="r">二十五年</span></p>
+      <p class="big-q" style="font-size:calc(42px*var(--k));text-align:center;line-height:1.5">列王紀一個字都沒有寫。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 33 -->
+<section class="slide" data-title="三 經文：列王紀下 25:27–30">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src do">黃色的字，大家一起讀</span><span class="src">新標點和合本</span></header>
+    <div class="vsg read r2 grow"><p class="vs"><span class="nw"><sup>27</sup>猶</span>大王約雅斤被擄後三十七年，巴比倫王以未‧米羅達元年十二月二十七日，使猶大王約雅斤<mark>抬頭</mark>，提他出監；<span class="nw"><sup>28</sup>又</span><mark>對他說恩言</mark>，使他的位高過與他一同在巴比倫眾王的位，<span class="nw"><sup>29</sup>給</span>他<mark>脫了囚服</mark>。他終身常在巴比倫王面前吃飯。<span class="nw"><sup>30</sup>王</span>賜他所需用的食物，<mark>日日賜他一分</mark>，終身都是這樣。<cite>列王紀下 <span class="nw">25:27–30</span></cite></p></div>
+  </div>
+</section>
+
+<!-- 34 -->
+<section class="slide" data-title="三 日曆換回來了">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">1、8、27 節</span></header>
+    <h2 class="ttl">日曆，換回來了</h2>
+    <div class="stack grow ctr" style="--g:16px">
+      <div class="cols" style="--c:1fr 1fr 1fr;--g:18px;align-items:stretch">
+        <div class="nc lg"><p class="kick">第 1 節</p><h3>西底家<br>第九年</h3><p>猶大王的年</p></div>
+        <div class="nc lg"><p class="kick">第 8 節</p><h3>尼布甲尼撒<br>十九年</h3><p>巴比倫王的年</p></div>
+        <div class="nc lg hot"><p class="kick">第 27 節</p><h3><b class="red">猶大王</b>約雅斤<br>被擄後三十七年</h3><p>又是猶大王的年</p></div>
+      </div>
+      <p class="mg r" style="font-size:calc(36px*var(--k));text-align:center">關了三十七年，神的書上，<br>他還是「猶大王」。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 35 -->
+<section class="slide" data-title="三 兩句話">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">6 節對照 28 節</span></header>
+    <h2 class="ttl">兩個王，兩句不一樣的話</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">第 6 節　西底家</p><h3>對他說<b>審判</b></h3><p>和合本「審判他」</p><p>鎖上銅鍊</p></div>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">第 28 節　約雅斤</p><h3>對他說<b class="red">恩言</b></h3><p>脫了囚服</p></div>
+    </div>
+    <p class="foot">耶利米<span class="nw">書 29:10</span>：神說，要向你們成就<span class="r">「我的恩言」</span>。</p>
+  </div>
+</section>
+
+<!-- 36 -->
+<section class="slide" data-title="三 所羅門的禱告">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src"><span class="nw">王上 8:46–50</span></span></header>
+    <h2 class="ttl">快四百年前，有人這樣禱告過</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="vsg"><p class="vs" style="font-size:calc(38px*var(--k))">赦免他們的一切過犯，使他們在擄他們的人面前<mark>蒙憐恤</mark>。<cite>列王紀上 8:50</cite></p></div>
+      <div class="stack" style="--g:16px">
+        <div class="nc"><p class="kick">禱告的地方</p><h3>聖殿，獻殿那一天</h3></div>
+        <div class="nc hot"><p class="kick">應允的地方</p><h3>巴比倫，聖殿已經沒有了</h3></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k))">禱告的人不在了，<br>神還記得他的禱告。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 37 -->
+<section class="slide" data-title="三 抬起頭來">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src"><span class="nw">創 40–41 章</span></span></header>
+    <h2 class="ttl">「抬頭」、出監、換衣服：想到誰？</h2>
+    <div class="cmp grow ctr">
+      <div class="cmp-r hd c3e"><span></span><span>約瑟的故事</span><span class="red">約雅斤</span></div>
+      <div class="cmp-r c3e"><span class="k">抬頭</span><span>法老「抬起」酒政的頭 <small><span class="nw">創 40:13</span> 原文</small></span><span>「使……約雅斤抬頭」</span></div>
+      <div class="cmp-r c3e"><span class="k">出監</span><span>約瑟被帶出監牢 <small>41:14</small></span><span>「提他出監」</span></div>
+      <div class="cmp-r c3e"><span class="k">換衣服</span><span>約瑟剃頭、刮臉、換衣裳</span><span>「脫了囚服」</span></div>
+    </div>
+    <p class="foot">約瑟之後，有了<span class="r">出埃及</span>。約雅斤之後呢？</p>
+  </div>
+</section>
+
+<!-- 38 -->
+<section class="slide" data-title="三 同一種監牢">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">17:4 對照 25:27</span></header>
+    <h2 class="ttl">同樣是監牢，一個沒有再出來</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:34px;align-items:center">
+      <div class="tomb" style="width:min(100%,400px)"><p>何細亞王</p><p class="q">？</p><p class="s">囚在監裡（17:4）<br>然後，就沒有了</p></div>
+      <div class="stack" style="--g:18px">
+        <div class="nc lg hot"><p class="kick">約雅斤王（25:27）</p><h3>關了三十七年，<b class="red">出來了</b></h3></div>
+        <p class="mg r" style="font-size:calc(35px*var(--k))">差別不在牢房，<br>差別在神給大衛的應許。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 39 -->
+<section class="slide" data-title="三 他憑什麼">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">問大家</span></header>
+    <h2 class="ttl">約雅斤憑什麼出來？</h2>
+    <p class="ia"><span class="k">問大家</span><span>他作王只有三個月，聖經說他「行耶和華眼中看為惡的事」。</span></p>
+    <div class="cols grow" style="--c:1.25fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:18px">
+        <p class="vs" style="font-size:calc(34px*var(--k))">使我僕人大衛在我所選擇立我名的耶路撒冷城裡，在我面前<mark>長有燈光</mark>。<cite>列王紀上 11:36</cite></p>
+        <p class="vs" style="font-size:calc(34px*var(--k))">我必……使大衛後裔受患難，<mark>但不至於永遠</mark>。<cite>列王紀上 11:39</cite></p>
+      </div>
+      <p class="mg r" style="font-size:calc(36px*var(--k))">不是因為他好，<br>是因為神說過。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 40 -->
+<section class="slide" data-title="三 很小的光">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">老實說</span></header>
+    <h2 class="ttl">老實說，這個光很小</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:26px;align-items:stretch">
+      <div class="nc lg"><p class="kick">還沒有</p><h3>沒有回耶路撒冷</h3><h3>聖殿沒有重建</h3><h3>巴比倫還很強</h3></div>
+      <div class="nc lg hot"><p class="kick">已經有</p><h3>人還活著</h3><h3>脫了囚服</h3><h3>天天有飯吃</h3></div>
+    </div>
+    <p class="foot">不是太陽出來了，是有人在黑暗裡，<span class="r">點了一盞小燈</span>。</p>
+  </div>
+</section>
+
+<!-- 41 -->
+<section class="slide" data-title="三 破茶壺裡的草莓">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">一個小故事</span></header>
+    <h2 class="ttl">破茶壺裡的草莓</h2>
+    <div class="cols grow" style="--c:310px 1fr;--g:38px;align-items:center">
+      <div><svg viewBox="0 0 350 310" role="img" aria-label="窗台上一個破茶壺，裡面長著一株草莓"><path d="M10 268 H340 V290 H10 Z" fill="#B8895A" stroke="#2A2521" stroke-width="3.5"/><g stroke="#2A2521" stroke-width="3.5" stroke-linejoin="round"><path d="M96 158 H240 C268 188 268 236 236 268 H100 C68 236 68 188 96 158 Z" fill="#9DB4C6"/><path d="M76 206 C40 200 34 166 14 154 L30 140 C56 150 60 176 82 184 Z" fill="#9DB4C6"/><path d="M254 180 C306 168 310 240 246 240" fill="none" stroke-width="13"/><path d="M254 180 C306 168 310 240 246 240" fill="none" stroke="#9DB4C6" stroke-width="6"/><path d="M200 158 L188 182 L206 196 L194 226" fill="none" stroke="#2C3A5A"/><path d="M212 158 L226 176 L240 158 Z" fill="#FBF6EC"/></g><g fill="none" stroke="#6E8B5B" stroke-width="6" stroke-linecap="round"><path d="M166 160 C164 120 150 92 128 76 M168 160 C172 120 186 92 210 78 M166 160 C140 140 108 140 92 172 M170 160 C168 110 168 80 168 58"/></g><g fill="#7FA05F" stroke="#2A2521" stroke-width="3" stroke-linejoin="round"><path d="M128 78 C94 84 78 60 88 38 C112 36 132 50 128 78 Z"/><path d="M210 80 C206 50 228 34 252 40 C258 64 242 84 210 80 Z"/><path d="M168 60 C142 46 142 18 168 6 C194 18 194 46 168 60 Z"/></g><path d="M74 176 Q92 162 110 178 Q108 204 92 214 Q76 204 74 176 Z" fill="#C4432A" stroke="#2A2521" stroke-width="3"/><path d="M78 176 L92 184 L106 176 L92 168 Z" fill="#6E8B5B" stroke="#2A2521" stroke-width="2.5"/><g fill="#F3DFA6"><circle cx="86" cy="192" r="2"/><circle cx="97" cy="194" r="2"/><circle cx="92" cy="203" r="2"/></g></svg></div>
+      <div class="stack" style="--g:18px">
+        <div class="box dash" style="padding:16px 22px"><p class="lead">「你很快就有草莓可以吃了！」</p><p class="lead" style="margin-top:10px">老太太笑著說：「我不是在等草莓。<br>看見它<b class="red">還活著</b>，<br>我就知道，神在這裡。」</p></div>
+        <p class="mg r" style="font-size:calc(34px*var(--k));align-self:flex-start">約雅斤還活著，<br>就知道神沒有走。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 42 -->
+<section class="slide" data-title="三 考古學家找到的">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">巴比倫的泥板</span></header>
+    <h2 class="ttl">考古學家，找到了他的「配給單」</h2>
+    <div class="cols grow" style="--c:300px 1fr;--g:38px;align-items:center">
+      <div><svg viewBox="0 0 330 290" role="img" aria-label="一塊刻著楔形文字的泥板"><path d="M44 32 Q164 10 288 34 Q312 146 286 258 Q164 280 42 256 Q18 146 44 32 Z" fill="#C99C66" stroke="#2A2521" stroke-width="4"/><path d="M262 34 L240 78 L268 104 L296 88" fill="none" stroke="#7A4A22" stroke-width="3.5"/><g fill="#5F3A1B"><path d="M72 66 l11 4 l-11 4 l3 -4 Z M87 63 v16 l4 -7 l-4 -9 Z"/><path d="M103 66 l11 4 l-11 4 l3 -4 Z M118 63 v16 l4 -7 l-4 -9 Z"/><path d="M134 66 l11 4 l-11 4 l3 -4 Z M149 63 v16 l4 -7 l-4 -9 Z"/><path d="M165 66 l11 4 l-11 4 l3 -4 Z M180 63 v16 l4 -7 l-4 -9 Z"/><path d="M196 66 l11 4 l-11 4 l3 -4 Z M211 63 v16 l4 -7 l-4 -9 Z"/><path d="M66 96 l11 4 l-11 4 l3 -4 Z M81 93 v16 l4 -7 l-4 -9 Z"/><path d="M97 96 l11 4 l-11 4 l3 -4 Z M112 93 v16 l4 -7 l-4 -9 Z"/><path d="M128 96 l11 4 l-11 4 l3 -4 Z M143 93 v16 l4 -7 l-4 -9 Z"/><path d="M159 96 l11 4 l-11 4 l3 -4 Z M174 93 v16 l4 -7 l-4 -9 Z"/><path d="M190 96 l11 4 l-11 4 l3 -4 Z M205 93 v16 l4 -7 l-4 -9 Z"/><path d="M72 126 l11 4 l-11 4 l3 -4 Z M87 123 v16 l4 -7 l-4 -9 Z"/><path d="M103 126 l11 4 l-11 4 l3 -4 Z M118 123 v16 l4 -7 l-4 -9 Z"/><path d="M134 126 l11 4 l-11 4 l3 -4 Z M149 123 v16 l4 -7 l-4 -9 Z"/><path d="M165 126 l11 4 l-11 4 l3 -4 Z M180 123 v16 l4 -7 l-4 -9 Z"/><path d="M196 126 l11 4 l-11 4 l3 -4 Z M211 123 v16 l4 -7 l-4 -9 Z"/><path d="M227 126 l11 4 l-11 4 l3 -4 Z M242 123 v16 l4 -7 l-4 -9 Z"/><path d="M66 156 l11 4 l-11 4 l3 -4 Z M81 153 v16 l4 -7 l-4 -9 Z"/><path d="M97 156 l11 4 l-11 4 l3 -4 Z M112 153 v16 l4 -7 l-4 -9 Z"/><path d="M128 156 l11 4 l-11 4 l3 -4 Z M143 153 v16 l4 -7 l-4 -9 Z"/><path d="M159 156 l11 4 l-11 4 l3 -4 Z M174 153 v16 l4 -7 l-4 -9 Z"/><path d="M190 156 l11 4 l-11 4 l3 -4 Z M205 153 v16 l4 -7 l-4 -9 Z"/><path d="M221 156 l11 4 l-11 4 l3 -4 Z M236 153 v16 l4 -7 l-4 -9 Z"/><path d="M72 186 l11 4 l-11 4 l3 -4 Z M87 183 v16 l4 -7 l-4 -9 Z"/><path d="M103 186 l11 4 l-11 4 l3 -4 Z M118 183 v16 l4 -7 l-4 -9 Z"/><path d="M134 186 l11 4 l-11 4 l3 -4 Z M149 183 v16 l4 -7 l-4 -9 Z"/><path d="M165 186 l11 4 l-11 4 l3 -4 Z M180 183 v16 l4 -7 l-4 -9 Z"/><path d="M196 186 l11 4 l-11 4 l3 -4 Z M211 183 v16 l4 -7 l-4 -9 Z"/><path d="M227 186 l11 4 l-11 4 l3 -4 Z M242 183 v16 l4 -7 l-4 -9 Z"/><path d="M66 216 l11 4 l-11 4 l3 -4 Z M81 213 v16 l4 -7 l-4 -9 Z"/><path d="M97 216 l11 4 l-11 4 l3 -4 Z M112 213 v16 l4 -7 l-4 -9 Z"/><path d="M128 216 l11 4 l-11 4 l3 -4 Z M143 213 v16 l4 -7 l-4 -9 Z"/><path d="M159 216 l11 4 l-11 4 l3 -4 Z M174 213 v16 l4 -7 l-4 -9 Z"/><path d="M190 216 l11 4 l-11 4 l3 -4 Z M205 213 v16 l4 -7 l-4 -9 Z"/><path d="M221 216 l11 4 l-11 4 l3 -4 Z M236 213 v16 l4 -7 l-4 -9 Z"/></g></svg></div>
+      <div class="stack" style="--g:18px">
+        <div class="box"><p class="lead">巴比倫王宮挖出來的泥板，<br>記著每個人該領多少<b>油</b>。</p></div>
+        <div class="box" style="border-color:var(--red);border-width:2.5px;background:var(--note)"><p class="lead">上面有約雅斤的名字，<br>寫的是<b class="red">「猶大地的王」</b>，<br>還有他的五個兒子。</p></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k));align-self:flex-start">巴比倫的帳本，也這樣叫他。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 43 -->
+<section class="slide" data-title="三 日日賜他一分">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">25:30</span></header>
+    <h2 class="ttl">日日賜他一分</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:20px">
+        <p class="vs" style="font-size:calc(36px*var(--k))">我們不致消滅，是出於耶和華諸般的慈愛；是因他的憐憫不致斷絕。<mark>每早晨，這都是新的</mark><cite>耶利米哀歌 <span class="nw">3:22–23</span></cite></p>
+        <p class="lead">寫的人，坐在<br>燒掉的耶路撒冷裡。</p>
+      </div>
+      <div class="stack" style="--g:16px">
+        <div class="nc hot"><h3>不是一次給一輩子</h3><p>一天，給一天的。</p></div>
+        <p class="mg r" style="font-size:calc(34px*var(--k))">明天的那一分，<br>明天會來。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 44 -->
+<section class="slide" data-title="三 住在水底的蜘蛛">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">三｜王桌旁的微光</span><span class="src">一個比喻</span></header>
+    <h2 class="ttl">住在水底，靠上面的空氣</h2>
+    <div class="cols grow" style="--c:300px 1fr;--g:38px;align-items:center">
+      <div><svg viewBox="0 0 330 310" role="img" aria-label="水底的蜘蛛，住在一個空氣泡裡"><rect x="6" y="6" width="318" height="298" rx="10" fill="#BFD6DF"/><path d="M6 52 Q46 38 86 52 T166 52 T246 52 T324 52 V16 Q324 6 314 6 H16 Q6 6 6 16 Z" fill="#FBF6EC"/><path d="M6 52 Q46 38 86 52 T166 52 T246 52 T324 52" fill="none" stroke="#2C3A5A" stroke-width="4"/><g fill="none" stroke="#6E8B5B" stroke-width="8" stroke-linecap="round"><path d="M56 304 C40 250 78 214 54 150 M282 304 C304 254 262 206 286 134 M92 304 C104 272 84 250 98 222"/></g><path d="M6 280 Q90 262 170 282 T324 276 V294 Q324 304 314 304 H16 Q6 304 6 294 Z" fill="#8C7A5E"/><path d="M76 178 L108 148 M280 170 L226 146 M168 112 V74" stroke="#8C8378" stroke-width="2.5"/><path d="M168 112 C216 112 236 150 230 188 C224 224 200 236 168 236 C136 236 112 224 106 188 C100 150 120 112 168 112 Z" fill="#F8FBFC" stroke="#2C3A5A" stroke-width="4"/><g stroke="#2A2521" stroke-width="4" stroke-linecap="round" fill="none"><path d="M152 172 L128 154 L118 166 M150 180 L122 180 L114 194 M152 190 L128 204 L126 218 M184 172 L208 154 L218 166 M186 180 L214 180 L222 194 M184 190 L208 204 L210 218"/></g><ellipse cx="168" cy="190" rx="19" ry="23" fill="#7A4A22" stroke="#2A2521" stroke-width="3.5"/><circle cx="168" cy="162" r="12" fill="#7A4A22" stroke="#2A2521" stroke-width="3.5"/><g fill="#F8FBFC" stroke="#2C3A5A" stroke-width="2.5"><circle cx="252" cy="96" r="7"/><circle cx="268" cy="76" r="5"/><circle cx="240" cy="120" r="5"/></g></svg></div>
+      <div class="stack" style="--g:18px">
+        <div class="box dash" style="padding:16px 22px"><p class="lead">有一種蜘蛛，一輩子住在水底。<br>牠織一個網，裝滿空氣，住在裡面。</p><p class="lead" style="margin-top:10px">牠<b class="red">每天</b>要上水面一趟，<br>帶新的空氣下來。</p></div>
+        <p class="mg r" style="font-size:calc(34px*var(--k));align-self:flex-start">住在巴比倫，<br>靠天上來的那一口氣。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 45 -->
+<section class="slide" data-title="福音 五百多年後" id="nt">
+  <div class="page u2">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src"><span class="nw">太 1:11–16</span></span></header>
+    <h2 class="ttl">五百多年後，那個名字又出現了</h2>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:18px">
+        <p class="vs" style="font-size:calc(36px*var(--k))">遷到巴比倫之後，<mark>耶哥尼雅</mark>生撒拉鐵<cite>馬太福音 1:12</cite></p>
+        <p class="vs" style="font-size:calc(36px*var(--k))">那稱為基督的<mark>耶穌</mark>是從馬利亞生的。<cite>馬太福音 1:16</cite></p>
+      </div>
+      <div class="stack" style="--g:16px">
+        <div class="nc hot"><p class="kick">「耶哥尼雅」</p><h3>就是約雅斤</h3></div>
+        <p class="mg r" style="font-size:calc(33px*var(--k))">一天一分的飯，<br>養活了大衛的家，<br>一直到耶穌來。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 46 -->
+<section class="slide" data-title="福音 更好的殿">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">聖殿</span></header>
+    <h2 class="ttl">殿拆毀了，祂再建立起來</h2>
+    <div class="cols grow" style="--c:1fr 1.15fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">列王紀下 25 章</p><h3>聖殿燒了，<br>銅柱打碎了</h3><p>因為百姓的罪</p></div>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">耶穌</p><p class="vs" style="font-size:calc(35px*var(--k))">你們拆毀這殿，我三日內要<mark>再建立起來</mark>。<cite>約翰福音 2:19</cite></p><p>「以他的身體為殿」（<span class="nw">約 2:21</span>）</p></div>
+    </div>
+    <p class="foot">現在要遇見神，不用找一棟房子，<span class="r">來找耶穌</span>。</p>
+  </div>
+</section>
+
+<!-- 47 -->
+<section class="slide" data-title="福音 審判和恩言">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">十字架</span></header>
+    <h2 class="ttl">審判歸給祂，恩言歸給我們</h2>
+    <div class="stack grow ctr" style="--g:22px">
+      <div class="vsg"><p class="vs" style="font-size:calc(38px*var(--k))">因基督也曾一次為罪受苦，就是<mark>義的代替不義的</mark>，為要引我們到神面前。<cite>彼得前<span class="nw">書 3:18</span></cite></p></div>
+      <div class="cols" style="--c:1fr 1fr;--g:24px;align-items:stretch">
+        <div class="nc"><p class="kick">該對我說的</p><h3>審判，祂聽了</h3></div>
+        <div class="nc hot"><p class="kick">祂對我說的</p><h3>恩言，<b class="red">我聽見了</b></h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 48 -->
+<section class="slide" data-title="福音 監牢開了">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">復活</span></header>
+    <h2 class="ttl">最深的監牢，關不住祂</h2>
+    <div class="cols grow" style="--c:1fr 1.2fr;--g:26px;align-items:stretch">
+      <div class="nc lg" style="justify-content:center"><p class="kick">約雅斤</p><h3>三十七年，<br>等別人來開門</h3></div>
+      <div class="nc lg hot" style="justify-content:center"><p class="kick">耶穌</p><p class="vs" style="font-size:calc(36px*var(--k))">叫他復活，因為他原<mark>不能被死拘禁</mark>。<cite>使徒行傳 2:24</cite></p><p>第三天，門從裡面開了。</p></div>
+    </div>
+    <p class="foot">祂走出來，把<span class="r">我們也帶出來</span>。</p>
+  </div>
+</section>
+
+<!-- 49 -->
+<section class="slide" data-title="福音 更好的桌子">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">主的桌子</span></header>
+    <h2 class="ttl">王的桌子很好，主的桌子更好</h2>
+    <div class="cols grow" style="--c:310px 1fr;--g:36px;align-items:center">
+      <div><svg viewBox="0 0 360 290" role="img" aria-label="一張鋪好的桌子，有餅和杯，上面有一盞燈"><circle cx="180" cy="104" r="92" fill="#F6E6BC"/><g stroke="#2A2521" stroke-width="3.5" stroke-linejoin="round"><path d="M20 176 H340 L324 206 H36 Z" fill="#FBF6EC"/><path d="M36 206 H324 V226 Q306 240 288 226 Q270 240 252 226 Q234 240 216 226 Q198 240 180 226 Q162 240 144 226 Q126 240 108 226 Q90 240 72 226 Q54 240 36 226 Z" fill="#FBF6EC"/><path d="M60 236 V280 M300 236 V280" stroke-width="11" stroke="#7A4A22"/><path d="M72 176 Q74 140 118 140 Q162 140 164 176 Z" fill="#D79A4C"/><path d="M96 148 L106 164 M118 142 V162 M140 148 L130 164" fill="none"/><path d="M224 104 H284 Q284 142 254 146 Q224 142 224 104 Z" fill="#A3432A"/><path d="M254 146 V170 M234 176 Q236 168 254 168 Q272 168 274 176 Z" fill="#A3432A"/><path d="M180 100 C160 76 184 66 180 36 C202 56 208 80 190 100 Z" fill="#E0A526"/><path d="M164 100 H206 V112 H164 Z M176 112 H194 V176 H176 Z" fill="#CFC5B3"/></g></svg></div>
+      <div class="stack" style="--g:18px">
+        <p class="vs" style="font-size:calc(35px*var(--k))">我就是<mark>生命的糧</mark>。到我這裡來的，必定不餓；信我的，永遠不渴。<cite>約翰福音 6:35</cite></p>
+        <p class="vs" style="font-size:calc(35px*var(--k))">他以拯救為衣給我穿上，<mark>以公義為袍</mark>給我披上<cite>以賽亞<span class="nw">書 61:10</span></cite></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 50 -->
+<section class="slide" data-title="福音 不敢領的人">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">一個小故事</span></header>
+    <h2 class="ttl">戶頭裡有一百萬，他不相信</h2>
+    <div class="cols grow" style="--c:1.25fr 1fr;--g:34px;align-items:center">
+      <div class="stack" style="--g:14px">
+        <div class="box"><p class="lead">有人替一位窮人開了戶頭，<br>存進一百萬，把存摺交給他。</p></div>
+        <div class="box"><p class="lead">他搖搖頭：「我才不信。<br>我去領，一定會惹上麻煩。」</p></div>
+        <div class="box" style="border-color:var(--red);border-width:2.5px;background:var(--note)"><p class="lead"><b class="red">他一直到過世，<br>一毛錢都沒有去領。</b></p></div>
+      </div>
+      <p class="mg r" style="font-size:calc(36px*var(--k))">監牢的門開了，<br>不要還坐在裡面。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 51 -->
+<section class="slide" data-title="福音 抬起頭來">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src"><span class="nw">詩 3:3</span></span></header>
+    <h2 class="ttl">祂是使我們抬起頭來的神</h2>
+    <div class="stack grow ctr" style="--g:20px">
+      <div class="vsg"><p class="vs" style="font-size:calc(38px*var(--k))">但你─耶和華是我四圍的盾牌，是我的榮耀，又是<mark>叫我抬起頭來</mark>的。<cite>詩篇 3:3</cite></p></div>
+      <div class="g3">
+        <div class="nc"><p class="kick">城牆正在倒</p><h3>不要抓著<br>碎掉的銅柱</h3></div>
+        <div class="nc"><p class="kick">二十五年沒有聲音</p><h3>神的手<br>沒有停</h3></div>
+        <div class="nc"><p class="kick">想逃回埃及</p><h3>住下來，<br>和祂過日子</h3></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 52 -->
+<section class="slide" data-title="福音 說說看">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">說說看</span></header>
+    <h2 class="ttl">神怎樣，一天一分，帶你走過來？</h2>
+    <div class="cols grow" style="--c:1fr 1.1fr;--g:34px;align-items:center">
+      <div class="stack" style="--g:16px">
+        <div class="nc"><h3>一節經文</h3></div>
+        <div class="nc"><h3>一通電話</h3></div>
+        <div class="nc"><h3>一碗熱湯</h3></div>
+      </div>
+      <div class="sticky b"><span class="h">說說看</span>在你最難的那段日子，<br>神用什麼，<br>讓你又過了一天？</div>
+    </div>
+  </div>
+</section>
+
+<!-- 53 -->
+<section class="slide" data-title="福音 燈沒有熄">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">福音｜祂使我們抬起頭來</span><span class="src">這幾個禮拜</span></header>
+    <h2 class="ttl">這幾個禮拜，燈一直沒有熄</h2>
+    <div class="stack grow ctr" style="--g:36px">
+      <div class="tline" style="--n:5">
+        <div class="ev"><p class="yr">2 章</p><p>以利亞走了，<br>神沒有走</p></div>
+        <div class="ev"><p class="yr">11 章</p><p>藏在聖殿裡<br>的孩子</p></div>
+        <div class="ev"><p class="yr">17 章</p><p>北國亡了，<br>先知還在喊</p></div>
+        <div class="ev"><p class="yr">22 章</p><p>找到了<br>律法書</p></div>
+        <div class="ev bad"><p class="yr">25 章</p><p>巴比倫的<br>一張桌子</p></div>
+      </div>
+      <p class="big-q" style="font-size:calc(42px*var(--k));text-align:center">人，一個一個過去了。<br>神的應許，<span class="r">一直都在</span>。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 54 -->
+<section class="slide" data-title="今天的一句話" id="end">
+  <div class="page u3">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">結語</span><span class="src do">一起讀</span></header>
+    <div class="stack grow ctr" style="--g:30px;align-items:center">
+      <p class="big-q" style="font-size:calc(56px*var(--k));text-align:center;line-height:1.5">什麼都沒有了，<br>神的<span class="r">應許</span>還在。<br>耶穌使我們<span class="r">抬起頭來</span>。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 55 -->
+<section class="slide" data-title="附錄：和合本與原文" id="ap1">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">附錄</span><span class="src">對照</span></header>
+    <h2 class="ttl">今天提到的：和合本與原文</h2>
+    <div class="cmp grow ctr nt">
+      <div class="cmp-r hd"><span></span><span>和合本</span><span class="red">希伯來原文</span></div>
+      <div class="cmp-r"><span class="k">25:6</span><span>審判他</span><span>「對他說審判」　<span class="hb" lang="he">מִשְׁפָּט</span></span></div>
+      <div class="cmp-r"><span class="k">25:28</span><span>對他說恩言</span><span>「對他說好話」　<span class="hb" lang="he">טֹבוֹת</span></span></div>
+      <div class="cmp-r"><span class="k">25:27</span><span>抬頭</span><span>「抬起他的頭」　<span class="hb" lang="he">נָשָׂא רֹאשׁ</span></span></div>
+      <div class="cmp-r"><span class="k" style="letter-spacing:0"><span class="nw">創 40:13</span></span><span>提你出監</span><span>「抬起你的頭」　<span class="hb" lang="he">נָשָׂא רֹאשׁ</span></span></div>
+      <div class="cmp-r"><span class="k">17:4</span><span>囚在監裡</span><span>和 25:27「監」同一個詞　<span class="hb" lang="he">כֶּלֶא</span></span></div>
+      <div class="cmp-r"><span class="k">25:30</span><span>日日賜他一分</span><span>「一天的，在那一天」　<span class="hb" lang="he">דְּבַר־יוֹם בְּיוֹמוֹ</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 56 -->
+<section class="slide" data-title="附錄：經文與文獻" id="ap2">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 <span class="nw">25:1–30</span></span><span class="sec">附錄</span><span class="src">回去再讀</span></header>
+    <h2 class="ttl">回去再讀</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:30px;align-items:stretch">
+      <div class="box"><h3>經文</h3><ul class="dot small">
+        <li><span class="nw">耶 37–43 章</span>　城破前後的事</li>
+        <li>耶利米哀歌 1–3 章</li>
+        <li><span class="nw">耶 29:1–14</span>　寫給被擄的人的信</li>
+        <li><span class="nw">但 1 章</span>　在巴比倫的年輕人</li>
+        <li><span class="nw">拉 1 章</span>　回家了</li>
+        <li><span class="nw">太 1:1–17</span>　耶穌的家譜</li>
+      </ul></div>
+      <div class="box"><h3>延伸</h3><ul class="dot small">
+        <li>約雅斤的配給泥板（Jehoiachin’s Rations Tablets），現存柏林</li>
+        <li>列王紀的參考書，在課程網站的「參考書目」。</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 57 -->
+<section class="slide" data-title="課程網站 QR Code">
+  <div class="page u1">
+    <header class="rh"><span>列王紀下 25:1–30</span><span class="sec">課程網站</span><span class="src">用手機掃描</span></header>
+    <h2 class="ttl">課程網站</h2>
+    <div class="cols grow" style="--c:528px 1fr;--g:44px;align-items:center">
+      <div class="qr"><svg viewBox="0 0 45 45" role="img" aria-label="課程網站的 QR Code" shape-rendering="crispEdges"><rect width="45" height="45" fill="#fff"/><path d="M4 4h7v1h-7zM13 4h2v1h-2zM20 4h1v1h-1zM22 4h1v1h-1zM24 4h2v1h-2zM28 4h2v1h-2zM34 4h7v1h-7zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h4v1h-4zM20 5h1v1h-1zM23 5h1v1h-1zM25 5h2v1h-2zM28 5h4v1h-4zM34 5h1v1h-1zM40 5h1v1h-1zM4 6h1v1h-1zM6 6h3v1h-3zM10 6h1v1h-1zM12 6h8v1h-8zM23 6h4v1h-4zM28 6h1v1h-1zM31 6h2v1h-2zM34 6h1v1h-1zM36 6h3v1h-3zM40 6h1v1h-1zM4 7h1v1h-1zM6 7h3v1h-3zM10 7h1v1h-1zM12 7h3v1h-3zM16 7h4v1h-4zM21 7h1v1h-1zM23 7h2v1h-2zM26 7h1v1h-1zM29 7h3v1h-3zM34 7h1v1h-1zM36 7h3v1h-3zM40 7h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM10 8h1v1h-1zM12 8h1v1h-1zM15 8h6v1h-6zM22 8h3v1h-3zM27 8h1v1h-1zM29 8h1v1h-1zM32 8h1v1h-1zM34 8h1v1h-1zM36 8h3v1h-3zM40 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h4v1h-4zM19 9h2v1h-2zM22 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM28 9h5v1h-5zM34 9h1v1h-1zM40 9h1v1h-1zM4 10h7v1h-7zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM34 10h7v1h-7zM12 11h2v1h-2zM16 11h1v1h-1zM20 11h1v1h-1zM23 11h2v1h-2zM28 11h1v1h-1zM30 11h2v1h-2zM4 12h1v1h-1zM6 12h5v1h-5zM15 12h2v1h-2zM19 12h1v1h-1zM22 12h1v1h-1zM24 12h6v1h-6zM32 12h1v1h-1zM34 12h5v1h-5zM4 13h5v1h-5zM11 13h3v1h-3zM15 13h1v1h-1zM17 13h1v1h-1zM19 13h3v1h-3zM25 13h1v1h-1zM28 13h3v1h-3zM32 13h1v1h-1zM35 13h1v1h-1zM37 13h3v1h-3zM5 14h2v1h-2zM10 14h1v1h-1zM17 14h2v1h-2zM24 14h1v1h-1zM30 14h2v1h-2zM35 14h2v1h-2zM39 14h2v1h-2zM4 15h2v1h-2zM7 15h2v1h-2zM11 15h1v1h-1zM14 15h2v1h-2zM17 15h2v1h-2zM20 15h1v1h-1zM22 15h1v1h-1zM25 15h1v1h-1zM27 15h2v1h-2zM31 15h2v1h-2zM34 15h4v1h-4zM40 15h1v1h-1zM4 16h2v1h-2zM9 16h2v1h-2zM13 16h1v1h-1zM16 16h1v1h-1zM18 16h1v1h-1zM21 16h1v1h-1zM28 16h3v1h-3zM33 16h2v1h-2zM36 16h5v1h-5zM5 17h2v1h-2zM8 17h1v1h-1zM14 17h1v1h-1zM20 17h6v1h-6zM27 17h1v1h-1zM32 17h2v1h-2zM35 17h1v1h-1zM39 17h1v1h-1zM4 18h2v1h-2zM8 18h1v1h-1zM10 18h6v1h-6zM17 18h5v1h-5zM24 18h2v1h-2zM28 18h2v1h-2zM31 18h1v1h-1zM33 18h1v1h-1zM35 18h3v1h-3zM39 18h2v1h-2zM4 19h2v1h-2zM7 19h1v1h-1zM11 19h3v1h-3zM15 19h1v1h-1zM18 19h5v1h-5zM24 19h3v1h-3zM31 19h1v1h-1zM34 19h3v1h-3zM39 19h2v1h-2zM10 20h2v1h-2zM13 20h4v1h-4zM19 20h2v1h-2zM25 20h1v1h-1zM29 20h1v1h-1zM34 20h1v1h-1zM36 20h1v1h-1zM38 20h1v1h-1zM40 20h1v1h-1zM8 21h2v1h-2zM12 21h2v1h-2zM19 21h1v1h-1zM21 21h2v1h-2zM24 21h1v1h-1zM26 21h2v1h-2zM32 21h1v1h-1zM35 21h1v1h-1zM38 21h2v1h-2zM5 22h3v1h-3zM9 22h3v1h-3zM13 22h2v1h-2zM17 22h4v1h-4zM23 22h1v1h-1zM26 22h1v1h-1zM30 22h7v1h-7zM39 22h2v1h-2zM5 23h1v1h-1zM7 23h3v1h-3zM14 23h2v1h-2zM17 23h1v1h-1zM19 23h1v1h-1zM22 23h4v1h-4zM27 23h1v1h-1zM30 23h7v1h-7zM40 23h1v1h-1zM6 24h3v1h-3zM10 24h1v1h-1zM13 24h1v1h-1zM16 24h6v1h-6zM23 24h1v1h-1zM26 24h1v1h-1zM29 24h3v1h-3zM33 24h2v1h-2zM36 24h1v1h-1zM38 24h1v1h-1zM4 25h1v1h-1zM6 25h2v1h-2zM13 25h1v1h-1zM17 25h2v1h-2zM20 25h1v1h-1zM22 25h3v1h-3zM27 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM37 25h1v1h-1zM5 26h2v1h-2zM9 26h5v1h-5zM17 26h4v1h-4zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM30 26h4v1h-4zM35 26h3v1h-3zM39 26h2v1h-2zM5 27h2v1h-2zM11 27h4v1h-4zM17 27h1v1h-1zM23 27h1v1h-1zM28 27h1v1h-1zM30 27h1v1h-1zM33 27h1v1h-1zM35 27h2v1h-2zM40 27h1v1h-1zM4 28h1v1h-1zM7 28h1v1h-1zM9 28h3v1h-3zM13 28h3v1h-3zM19 28h1v1h-1zM22 28h1v1h-1zM24 28h11v1h-11zM36 28h1v1h-1zM38 28h3v1h-3zM4 29h6v1h-6zM13 29h2v1h-2zM17 29h1v1h-1zM19 29h2v1h-2zM27 29h1v1h-1zM32 29h1v1h-1zM35 29h1v1h-1zM37 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM8 30h3v1h-3zM15 30h2v1h-2zM22 30h1v1h-1zM24 30h2v1h-2zM28 30h1v1h-1zM30 30h2v1h-2zM33 30h1v1h-1zM38 30h3v1h-3zM4 31h1v1h-1zM7 31h2v1h-2zM12 31h3v1h-3zM17 31h2v1h-2zM20 31h1v1h-1zM25 31h3v1h-3zM30 31h3v1h-3zM36 31h1v1h-1zM4 32h1v1h-1zM7 32h2v1h-2zM10 32h2v1h-2zM14 32h2v1h-2zM17 32h1v1h-1zM20 32h2v1h-2zM24 32h1v1h-1zM26 32h4v1h-4zM31 32h8v1h-8zM40 32h1v1h-1zM12 33h1v1h-1zM14 33h1v1h-1zM16 33h3v1h-3zM20 33h6v1h-6zM27 33h1v1h-1zM29 33h1v1h-1zM32 33h1v1h-1zM36 33h2v1h-2zM4 34h7v1h-7zM13 34h2v1h-2zM19 34h3v1h-3zM24 34h2v1h-2zM29 34h1v1h-1zM32 34h1v1h-1zM34 34h1v1h-1zM36 34h1v1h-1zM38 34h3v1h-3zM4 35h1v1h-1zM10 35h1v1h-1zM12 35h4v1h-4zM20 35h8v1h-8zM30 35h1v1h-1zM32 35h1v1h-1zM36 35h2v1h-2zM4 36h1v1h-1zM6 36h3v1h-3zM10 36h1v1h-1zM12 36h1v1h-1zM14 36h2v1h-2zM20 36h1v1h-1zM23 36h1v1h-1zM25 36h1v1h-1zM28 36h9v1h-9zM38 36h2v1h-2zM4 37h1v1h-1zM6 37h3v1h-3zM10 37h1v1h-1zM12 37h1v1h-1zM14 37h1v1h-1zM16 37h1v1h-1zM19 37h1v1h-1zM21 37h2v1h-2zM24 37h1v1h-1zM26 37h2v1h-2zM29 37h1v1h-1zM32 37h3v1h-3zM36 37h2v1h-2zM40 37h1v1h-1zM4 38h1v1h-1zM6 38h3v1h-3zM10 38h1v1h-1zM12 38h3v1h-3zM16 38h2v1h-2zM19 38h2v1h-2zM22 38h2v1h-2zM26 38h1v1h-1zM29 38h2v1h-2zM38 38h3v1h-3zM4 39h1v1h-1zM10 39h1v1h-1zM14 39h3v1h-3zM18 39h2v1h-2zM22 39h5v1h-5zM28 39h1v1h-1zM31 39h2v1h-2zM34 39h1v1h-1zM36 39h1v1h-1zM40 39h1v1h-1zM4 40h7v1h-7zM12 40h2v1h-2zM18 40h2v1h-2zM21 40h3v1h-3zM27 40h4v1h-4zM33 40h2v1h-2zM36 40h5v1h-5z" fill="#000"/></svg></div>
+      <div class="stack" style="--g:20px">
+        <p class="qr-t">成人主日學<br>列王紀下</p>
+        <p class="qr-d">用手機相機掃描，<br>看每一課的投影片，<br>還有列王紀的參考書目。</p>
+        <p class="qr-u"><a href="https://hungshinlee.github.io/segullah/sunday-school/adult/2-kings" target="_blank" rel="noopener"><span class="nw">hungshinlee.github.io/</span><wbr><span class="nw">segullah/</span><wbr><span class="nw">sunday-school/</span><wbr><span class="nw">adult/</span><wbr><span class="nw">2-kings</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+</main>
+
+<nav class="bar" aria-label="簡報導覽">
+  <div class="prog"><span id="progFill"></span></div>
+  <button class="nb" id="prevBtn" aria-label="上一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2 L4 8 L11 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="count"><b id="curN">1</b> / <span id="totN">57</span></span>
+  <button class="nb" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2 L12 8 L5 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="bt" id="barTitle"></span>
+  <button class="nb" id="notesBtn" aria-pressed="false" hidden>講者備註 <kbd>N</kbd></button>
+  <button class="nb" id="pvBtn" aria-pressed="false" hidden>講者視窗 <kbd>P</kbd></button>
+  <button class="nb" id="fsBtn">全螢幕 <kbd>F</kbd></button>
+  <a class="nb" id="helpLink" hidden href="https://hungshinlee.github.io/segullah/sunday-school/slides-guide.html" target="_blank" rel="noopener" title="投影片使用說明（另開分頁）">說明</a>
+</nav>
+<div class="notes-panel" id="notesPanel" hidden></div>
+
+<script>
+(function(){
+  /* ---------- deck ---------- */
+  var $=function(id){return document.getElementById(id);};
+  var deck=$('deck'), slides=[].slice.call(deck.querySelectorAll('.slide')), N=slides.length;
+  var mq=window.matchMedia('(max-width: 760px), (orientation: portrait) and (max-width: 1100px)');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur=0, S=1;
+  slides.forEach(function(s,k){s.setAttribute('aria-label','第 '+(k+1)+' 頁：'+(s.dataset.title||''));var p=document.createElement('span');p.className='pg';p.setAttribute('aria-hidden','true');p.textContent='P.'+String(k+1).padStart(2,'0');s.appendChild(p);});
+  $('totN').textContent=N;
+
+  function fit(){
+    if(mq.matches){S=1;deck.style.removeProperty('--s');return;}
+    var r=deck.getBoundingClientRect();
+    S=Math.max(.1,Math.min(r.width/1280,r.height/720));
+    deck.style.setProperty('--s',S.toFixed(4));
+  }
+  function render(){
+    var stack=mq.matches;
+    slides.forEach(function(s,k){
+      s.classList.toggle('on',k===cur);s.classList.toggle('before',k<cur);s.classList.toggle('after',k>cur);
+      var hide=!stack&&k!==cur;s.inert=hide;
+      if(hide)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');
+    });
+    $('curN').textContent=cur+1;
+    $('barTitle').textContent=(slides[cur].dataset.title||'')+(slides[cur].dataset.skip?'　· 時間不夠可略過':'');
+    $('progFill').style.width=((cur+1)/N*100)+'%';
+    $('prevBtn').disabled=cur===0;$('nextBtn').disabled=cur===N-1;
+    var nt=slides[cur].querySelector('.notes');
+    $('notesPanel').innerHTML='<b>P.'+(cur+1)+'　'+(slides[cur].dataset.title||'')+'</b>'+(nt?nt.innerHTML:'');
+  }
+  function go(n){
+    cur=Math.max(0,Math.min(N-1,n));render();
+    try{history.replaceState(null,'','#p'+(cur+1));}catch(e){}
+  }
+  function jump(n){
+    if(mq.matches){slides[n].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}else go(n);
+  }
+  function toggleNotes(){var p=$('notesPanel');p.hidden=!p.hidden;$('notesBtn').setAttribute('aria-pressed',String(!p.hidden));}
+  function toggleFs(){
+    try{
+      if(document.fullscreenElement){var x=document.exitFullscreen();if(x&&x.catch)x.catch(function(){});}
+      else if(document.documentElement.requestFullscreen){var y=document.documentElement.requestFullscreen();if(y&&y.catch)y.catch(function(){});}
+    }catch(e){}
+  }
+  if(!document.fullscreenEnabled)$('fsBtn').hidden=true;
+
+  /* 全螢幕時收起導覽列（2026-12-26）：滑鼠或手指到畫面最下面時出現，離開後收起 */
+  var barT=0;
+  function fsMode(){document.body.classList.toggle('fs',!!document.fullscreenElement);document.body.classList.remove('barup');fit();}
+  function barPeek(e){
+    var c=document.body.classList;if(!c.contains('fs'))return;
+    if(e.clientY>window.innerHeight-90){clearTimeout(barT);barT=0;c.add('barup');}
+    else if(c.contains('barup')&&!barT)barT=setTimeout(function(){barT=0;c.remove('barup');},900);
+  }
+  document.addEventListener('fullscreenchange',fsMode);
+  document.addEventListener('keydown',function(e){if(e.key==='Tab'&&document.body.classList.contains('fs'))setTimeout(function(){document.body.classList.toggle('barup',!!(document.activeElement&&document.activeElement.closest('.bar')));},0);});
+  document.addEventListener('pointermove',barPeek);document.addEventListener('pointerdown',barPeek);
+  $('prevBtn').addEventListener('click',function(){go(cur-1);});
+  $('nextBtn').addEventListener('click',function(){go(cur+1);});
+  $('notesBtn').addEventListener('click',toggleNotes);
+  $('fsBtn').addEventListener('click',toggleFs);
+  document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){jump(+b.dataset.go-1);});});
+
+  document.addEventListener('keydown',function(e){
+    if(mq.matches||e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;
+    var onBtn=t&&t.closest&&t.closest('button');
+    switch(e.key){
+      case 'ArrowRight':case 'PageDown':go(cur+1);e.preventDefault();break;
+      case 'ArrowLeft':case 'PageUp':go(cur-1);e.preventDefault();break;
+      case ' ':if(onBtn)return;go(e.shiftKey?cur-1:cur+1);e.preventDefault();break;
+      case 'Home':go(0);e.preventDefault();break;
+      case 'End':go(N-1);e.preventDefault();break;
+      case 'f':case 'F':toggleFs();break;
+    }
+  });
+  var tx=null,ty=null;
+  deck.addEventListener('touchstart',function(e){if(mq.matches)return;var t=e.touches[0];tx=t.clientX;ty=t.clientY;},{passive:true});
+  deck.addEventListener('touchend',function(e){
+    if(mq.matches||tx===null)return;var t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;tx=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)go(cur+(dx<0?1:-1));
+  },{passive:true});
+  window.addEventListener('resize',fit);
+  var onMode=function(){fit();render();};
+  if(mq.addEventListener)mq.addEventListener('change',onMode);else if(mq.addListener)mq.addListener(onMode);
+
+  /* ---------- reveal：逐條點開（通用：.rvbox 裡的 .rv；.rv-next 下一個、.rv-all 全部打開／收起） ---------- */
+  document.querySelectorAll('.rvbox').forEach(function(box){
+    var items=[].slice.call(box.querySelectorAll('.rv')), nx=box.querySelector('.rv-next'), all=box.querySelector('.rv-all');
+    var lab=nx?nx.textContent:'';
+    function show(it,on){it.classList.toggle('shown',on);it.setAttribute('aria-expanded',String(on));}
+    function left(){return items.filter(function(i){return !i.classList.contains('shown');});}
+    function upd(){var l=left().length;if(nx)nx.textContent=l?lab:'都打開了';if(all)all.textContent=l?'全部打開':'全部收起';}
+    items.forEach(function(it){
+      it.setAttribute('role','button');it.tabIndex=0;show(it,false);
+      it.addEventListener('click',function(){show(it,!it.classList.contains('shown'));upd();});
+      it.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();it.click();}});
+    });
+    if(nx)nx.addEventListener('click',function(){var l=left();if(l.length)show(l[0],true);upd();});
+    if(all)all.addEventListener('click',function(){var open=left().length>0;items.forEach(function(i){show(i,open);});upd();});
+    upd();
+  });
+
+  /* ---------- timer：討論站倒數（通用：.timer[data-min]；.tm-go 開始／暫停、.tm-reset 重來、[data-add] 加減分鐘） ---------- */
+  document.querySelectorAll('.timer').forEach(function(t){
+    var orig=(+t.dataset.min||10)*60, base=orig, rest=base, iv=0, last=0, d=t.querySelector('.tm-d'), goB=t.querySelector('.tm-go'), shown='';
+    function fmt(s){s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+    function show(){
+      var txt=fmt(rest);if(txt!==shown){d.textContent=txt;shown=txt;}
+      var lab=iv?'暫停':(rest>0&&rest<base?'繼續':'開始');if(goB.textContent!==lab)goB.textContent=lab;
+      t.classList.toggle('done',rest<=0);t.classList.toggle('low',rest>0&&rest<=60);
+    }
+    function stop(){if(iv){clearInterval(iv);iv=0;}}
+    function tick(){var n=Date.now();rest-=(n-last)/1000;last=n;if(rest<=0){rest=0;stop();}show();}
+    goB.addEventListener('click',function(){if(iv){tick();stop();}else{if(rest<=0)rest=base;last=Date.now();iv=setInterval(tick,250);}show();});
+    t.querySelector('.tm-reset').addEventListener('click',function(){stop();base=orig;rest=base;show();});
+    t.querySelectorAll('[data-add]').forEach(function(b){b.addEventListener('click',function(){
+      if(iv)tick();
+      var add=(+b.dataset.add)*60;rest=Math.max(0,rest+add);
+      if(add>0&&rest>base)base=rest;
+      show();
+    });});
+    show();
+  });
+
+  /* ---------- checklist：點一下打勾（通用：.chk） ---------- */
+  document.querySelectorAll('.chk').forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',String(c.getAttribute('aria-pressed')!=='true'));});});
+
+  /* ---------- presenter window ---------- */
+  /* 講者視窗（2026-10-25 加）：按 P 或導覽列的「講者視窗」，另開一個視窗放在筆電螢幕上（投影機設成延伸桌面）。
+     視窗裡有：投影中的這一頁（可以直接點按鈕、在格子裡打字，會傳到投影畫面）、下一頁預覽、講者備註、計時。
+     在任一個視窗翻頁，另一個會跟著翻。計時在第一次翻頁時自動開始。
+     這一段從 2026-10-18 主日學那一課的 deck.html 原樣複製，只改了 TALK_MIN。 */
+  var TALK_MIN=60; /* 聚會長度（分鐘）：剩 5 分鐘時計時變黃，超過變紅 */
+  var pv=null, pvCurDoc=null, pvNxDoc=null, pvShown=-1, pvMO=null, pvDue=0, pvIv=0;
+  var pvAcc=0, pvFrom=0, pvIdle=true, pvFs=20;
+  try{var pvFs0=+localStorage.getItem('deck-presenter-fs');if(pvFs0>=14&&pvFs0<=34)pvFs=pvFs0;}catch(e){}
+  var PV_CSS=[
+    '*,*::before,*::after{box-sizing:border-box}',
+    'html,body{height:100%;margin:0}',
+    'body{background:#17171F;color:#FFFDF6;font:16px/1.5 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}',
+    '[hidden]{display:none!important}',
+    'button{font:inherit;font-size:14px;font-weight:700;color:#FFFDF6;background:transparent;border:2px solid rgba(255,253,246,.35);height:34px;min-width:38px;padding:0 12px;cursor:pointer;flex:none}',
+    'button:hover:not(:disabled){border-color:#FFE047;color:#FFE047}',
+    'button:disabled{opacity:.3;cursor:default}',
+    'button:focus-visible{outline:3px solid #FFE047;outline-offset:2px}',
+    '#pvRoot{height:100%;display:flex;flex-direction:column}',
+    '.top{flex:none;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:2px solid rgba(255,253,246,.14);white-space:nowrap;min-width:0}',
+    '.pno{flex:none;font-size:22px;font-weight:900;font-variant-numeric:tabular-nums;min-width:4.4em;text-align:center}',
+    '.pno b{color:#FFE047}',
+    '.ttl{font-weight:700;font-size:17px;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto;padding-left:4px}',
+    '.skip{flex:none;background:#E5383B;color:#fff;font-weight:900;font-size:13px;padding:1px 8px;letter-spacing:.06em}',
+    '.sp{flex:1 1 0;min-width:8px}',
+    '.tm{flex:none;font:700 26px/1 ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}',
+    '.tm.warn{color:#FFE047}.tm.over{color:#FF6B6E}',
+    '.tmax{flex:none;color:rgba(255,253,246,.6);font-size:14px}',
+    '.clock{flex:none;color:rgba(255,253,246,.7);font-variant-numeric:tabular-nums;padding-left:12px;border-left:1px solid rgba(255,253,246,.25)}',
+    '.grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;padding:12px 16px 16px}',
+    '.col{display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0}',
+    '.lab{flex:none;display:flex;align-items:center;gap:8px;min-height:28px;font-size:13px;font-weight:700;letter-spacing:.06em;color:rgba(255,253,246,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+    '.lab button{height:28px;font-size:13px;padding:0 8px}',
+    '.box{position:relative;overflow:hidden;min-height:0}',
+    '.box iframe{position:absolute;left:0;top:0;width:1280px;height:720px;border:0;transform-origin:0 0;background:#FFFDF6}',
+    '.cur{flex:1}',
+    '.nxrow{flex:none;display:flex;gap:14px;align-items:stretch;margin-top:6px}',
+    '.nx{flex:none;width:48%;aspect-ratio:16/9;cursor:pointer;opacity:.9}',
+    '.nx:hover{opacity:1}',
+    '.nx iframe{pointer-events:none}',
+    '.end{position:absolute;inset:0;display:grid;place-items:center;border:2px dashed rgba(255,253,246,.3);background:#17171F;color:rgba(255,253,246,.6);font-weight:700}',
+    '.nxinfo{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}',
+    '.nxt{font-weight:700;font-size:16px;line-height:1.45;color:rgba(255,253,246,.9)}',
+    '.navbig{margin-top:auto;display:flex;gap:10px}',
+    '.navbig button{flex:1;height:48px;font-size:16px}',
+    '.pvn{flex:1;min-height:0;overflow:auto;background:#FFFDF6;color:#17171F;padding:14px 18px;line-height:1.75;border-left:6px solid #FFE047}',
+    '.pvn .skip{display:inline-block;margin-right:8px;font-size:.7em;vertical-align:.12em}',
+    '.pvn .none{color:#555463}',
+    '.pvn p{margin:0}.pvn p+p{margin-top:.5em}',
+    '.pvn .ntm{font-weight:700;color:#555463}',
+    '.pvn .ntl{padding-left:1.2em}',
+    '.pvn .ntp{color:#555463;font-size:.92em}',
+    '.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid #17171F;font-size:.7em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.14em;white-space:nowrap;color:#17171F}',
+    '.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}.nk-ia{background:#2C3A5A;border-color:#2C3A5A;color:#fff}.pvn .nti{font-weight:700}.nk-opt{background:#fff;border-style:dashed;border-color:#8A8A8A;color:#5A5A5A}.nk-vs{background:#DCE1EC;border-color:#2C3A5A;color:#2C3A5A}.pvn sup{font-size:.7em;color:#A5402D}',
+    '@media (max-width:900px){.grid{display:flex;flex-direction:column}.grid>.col:first-child{flex:none}.cur{flex:none;height:34vh}.grid>.col:last-child{flex:1}.nx{display:none}.tmax,.clock{display:none}}'
+  ].join('\n');
+  function pvHTML(){
+    var t=document.title.replace(/[<>&]/g,'');
+    return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>講者視窗｜'+t+'</title><style>'+PV_CSS+'</style></head><body><div id="pvRoot">'+
+      '<header class="top">'+
+        '<span class="pno"><b id="pvN">1</b> / '+N+'</span>'+
+        '<span class="ttl" id="pvTitle"></span><span class="skip" id="pvSkip" hidden>時間不夠可略過</span>'+
+        '<span class="sp"></span>'+
+        '<span class="tm" id="pvTime">00:00</span><span class="tmax">/ '+TALK_MIN+':00</span>'+
+        '<button id="pvPause">開始</button><button id="pvReset">歸零</button>'+
+        '<span class="clock" id="pvClock"></span>'+
+      '</header>'+
+      '<main class="grid">'+
+        '<section class="col"><div class="lab">投影中 · 這一頁的按鈕可以直接點，格子可以直接打字</div>'+
+          '<div class="box cur"><iframe id="pvCur" title="投影中的這一頁"></iframe></div>'+
+          '<div class="nxrow">'+
+            '<div class="box nx" id="pvNxBox" title="點一下翻到下一頁"><iframe id="pvNx" title="下一頁預覽" tabindex="-1"></iframe><div class="end" id="pvEnd" hidden>已經是最後一頁</div></div>'+
+            '<div class="nxinfo"><div class="lab">下一頁</div><div class="nxt" id="pvNxLab"></div>'+
+              '<div class="navbig"><button id="pvPrev">◀ 上一頁</button><button id="pvNext">下一頁 ▶</button></div></div>'+
+          '</div></section>'+
+        '<section class="col">'+
+          '<div class="lab">講者備註<span class="sp"></span><button id="pvSm" aria-label="備註字縮小">A−</button><button id="pvLg" aria-label="備註字放大">A＋</button></div>'+
+          '<div class="pvn" id="pvNotes"></div></section>'+
+      '</main></div></body></html>';
+  }
+  function pvAlive(){try{return !!(pv&&!pv.closed&&pv.document.getElementById('pvRoot'));}catch(e){return false;}}
+  function pvFrame(ifr){
+    var d=ifr.contentDocument, h='', defs=document.querySelector('svg.defs');
+    document.querySelectorAll('head style, head link[rel="stylesheet"]').forEach(function(n){h+=n.outerHTML;});
+    h+='<style>html,body{background:transparent!important}.deck{position:fixed;inset:0;--s:1}.slide{transition:none!important;box-shadow:none!important}</style>';
+    d.open();d.write('<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">'+h+'</head><body>'+(defs?defs.outerHTML:'')+'<div class="deck"></div></body></html>');d.close();
+    return d;
+  }
+  function pvFix(c,live){c.classList.add('on');c.classList.remove('before','after');c.removeAttribute('aria-hidden');if(live)c.removeAttribute('inert');else c.setAttribute('inert','');}
+  function pvVals(a,b){
+    var x=a.querySelectorAll('input,textarea,select'), y=b.querySelectorAll('input,textarea,select');
+    for(var i=0;i<x.length&&i<y.length;i++){y[i].value=x[i].value;if(x[i].type==='checkbox'||x[i].type==='radio')y[i].checked=x[i].checked;}
+  }
+  function pvPut(d,k,live){
+    var host=d.querySelector('.deck');if(!host)return;
+    host.textContent='';
+    if(k<0||k>=N)return;
+    var c=d.importNode(slides[k],true);pvVals(slides[k],c);pvFix(c,live);host.appendChild(c);
+  }
+  /* 把投影畫面上這一頁的變化（點了選項、蓋章、打字）同步到講者視窗，只改有變的地方，正在打字的格子不動 */
+  function pvPatch(a,b,d){
+    if(a.nodeType!==1){if(b.nodeValue!==a.nodeValue)b.nodeValue=a.nodeValue;return;}
+    var i,n,at=b.attributes;
+    for(i=at.length-1;i>=0;i--){n=at[i].name;if(!a.hasAttribute(n))b.removeAttribute(n);}
+    at=a.attributes;
+    for(i=0;i<at.length;i++){if(b.getAttribute(at[i].name)!==at[i].value)b.setAttribute(at[i].name,at[i].value);}
+    if(/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)){if(d.activeElement!==b&&b.value!==a.value)b.value=a.value;if(b.checked!==a.checked)b.checked=a.checked;}
+    var x=a.childNodes, y=b.childNodes, same=x.length===y.length;
+    for(i=0;same&&i<x.length;i++)if(x[i].nodeName!==y[i].nodeName)same=false;
+    if(same){for(i=0;i<x.length;i++)pvPatch(x[i],y[i],d);return;}
+    var ae=d.activeElement;if(ae&&ae!==d.body&&b.contains(ae))return;
+    var f=d.createDocumentFragment();for(i=0;i<x.length;i++)f.appendChild(d.importNode(x[i],true));
+    b.textContent='';b.appendChild(f);pvVals(a,b);
+  }
+  function pvSync(){
+    if(!pvAlive())return;
+    var d=pv.document, k=cur;
+    if(k!==pvShown){
+      if(pvShown>=0&&pvIdle){pvIdle=false;pvFrom=Date.now();}
+      pvShown=k;
+      pvPut(pvCurDoc,k,true);pvPut(pvNxDoc,k+1,false);
+      var s=slides[k], nt=s.querySelector('.notes'), el=d.getElementById('pvNotes');
+      d.getElementById('pvN').textContent=k+1;
+      d.getElementById('pvTitle').textContent=s.dataset.title||'';
+      d.getElementById('pvSkip').hidden=!s.dataset.skip;
+      d.getElementById('pvPrev').disabled=k===0;d.getElementById('pvNext').disabled=k===N-1;
+      d.getElementById('pvNxLab').textContent=k<N-1?'P.'+(k+2)+'　'+(slides[k+1].dataset.title||''):'（已經是最後一頁）';
+      d.getElementById('pvEnd').hidden=k<N-1;
+      el.innerHTML=nt&&nt.innerHTML.trim()?nt.innerHTML:'<span class="none">這一頁沒有備註。</span>';
+      el.scrollTop=0;
+      pvTick();
+    }else{
+      var root=pvCurDoc.querySelector('.deck > .slide');
+      if(root){pvPatch(slides[k],root,pvCurDoc);pvFix(root,true);}else pvPut(pvCurDoc,k,true);
+    }
+  }
+  function pvFit(){
+    if(!pvAlive())return;
+    var d=pv.document;
+    ['pvCur','pvNx'].forEach(function(id){
+      var f=d.getElementById(id), b=f.parentNode, w=b.clientWidth, h=b.clientHeight;
+      if(!w||!h)return;
+      var k=Math.min(w/1280,h/720);
+      f.style.transform='translate('+((w-1280*k)/2).toFixed(1)+'px,'+((h-720*k)/2).toFixed(1)+'px) scale('+k.toFixed(4)+')';
+    });
+  }
+  /* 在講者視窗裡點這一頁：找到投影畫面上同一個位置的元素，替它按一下 */
+  function pvTwin(t){
+    var root=pvCurDoc&&pvCurDoc.querySelector('.deck > .slide'), p=[], m=slides[cur], i;
+    if(!root||!t)return null;
+    while(t&&t!==root){var u=t.parentElement;if(!u)return null;p.unshift([].indexOf.call(u.children,t));t=u;}
+    if(t!==root)return null;
+    for(i=0;i<p.length&&m;i++)m=m.children[p[i]];
+    return m||null;
+  }
+  function pvClick(e){
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,label'))return;
+    e.preventDefault();
+    var m=pvTwin(t);if(!m)return;
+    if(typeof m.click==='function')m.click();else m.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
+  }
+  function pvFwd(t){
+    var m=pvTwin(t);if(!m||!('value' in m)||m.value===t.value)return;
+    m.value=t.value;m.dispatchEvent(new Event('input',{bubbles:true}));
+  }
+  function pvKey(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;
+    var onBtn=t&&t.closest&&t.closest('button');
+    switch(e.key){
+      case 'ArrowRight':case 'PageDown':go(cur+1);e.preventDefault();break;
+      case 'ArrowLeft':case 'PageUp':go(cur-1);e.preventDefault();break;
+      case ' ':if(onBtn)return;go(e.shiftKey?cur-1:cur+1);e.preventDefault();break;
+      case 'Home':go(0);e.preventDefault();break;
+      case 'End':go(N-1);e.preventDefault();break;
+      case 'f':case 'F':pvFull();break;
+    }
+  }
+  function pvFull(){
+    try{
+      var d=pv.document;
+      if(d.fullscreenElement){var x=d.exitFullscreen();if(x&&x.catch)x.catch(function(){});}
+      else if(d.documentElement.requestFullscreen){var y=d.documentElement.requestFullscreen();if(y&&y.catch)y.catch(function(){});}
+    }catch(e){}
+  }
+  function pvMs(){return pvAcc+(pvFrom?Date.now()-pvFrom:0);}
+  function pvTick(){
+    if(!pvAlive()){if(pv)pvEnd();return;}
+    var d=pv.document, s=Math.floor(pvMs()/1000), m=Math.floor(s/60), el=d.getElementById('pvTime'), c=new Date();
+    el.textContent=String(m).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+    el.className='tm'+(m>=TALK_MIN?' over':m>=TALK_MIN-5?' warn':'');
+    d.getElementById('pvClock').textContent=String(c.getHours()).padStart(2,'0')+':'+String(c.getMinutes()).padStart(2,'0');
+    d.getElementById('pvPause').textContent=pvIdle?'開始':pvFrom?'暫停':'繼續';
+  }
+  function pvToggleTime(){
+    if(pvIdle){pvIdle=false;pvFrom=Date.now();}
+    else if(pvFrom){pvAcc+=Date.now()-pvFrom;pvFrom=0;}
+    else pvFrom=Date.now();
+    pvTick();
+  }
+  function pvResetTime(){pvAcc=0;pvFrom=0;pvIdle=true;pvTick();}
+  function pvSize(dl){
+    pvFs=Math.max(14,Math.min(34,pvFs+dl));
+    try{localStorage.setItem('deck-presenter-fs',String(pvFs));}catch(e){}
+    if(pvAlive())pv.document.getElementById('pvNotes').style.fontSize=pvFs+'px';
+  }
+  function pvSay(msg){
+    var bt=$('barTitle');bt.textContent=msg;
+    setTimeout(function(){if(bt.textContent===msg)render();},6000);
+  }
+  function pvEnd(){
+    if(pvMO){pvMO.disconnect();pvMO=null;}
+    if(pvIv){clearInterval(pvIv);pvIv=0;}
+    if(pvDue){clearTimeout(pvDue);pvDue=0;}
+    pv=null;pvCurDoc=pvNxDoc=null;pvShown=-1;
+    $('pvBtn').setAttribute('aria-pressed','false');
+  }
+  function pvBuild(w){
+    var d=w.document, g=function(id){return d.getElementById(id);};
+    d.open();d.write(pvHTML());d.close();
+    pv=w;pvShown=-1;
+    pvCurDoc=pvFrame(g('pvCur'));pvNxDoc=pvFrame(g('pvNx'));
+    g('pvPrev').addEventListener('click',function(){go(cur-1);});
+    g('pvNext').addEventListener('click',function(){go(cur+1);});
+    g('pvNxBox').addEventListener('click',function(){go(cur+1);});
+    g('pvPause').addEventListener('click',pvToggleTime);
+    g('pvReset').addEventListener('click',pvResetTime);
+    g('pvSm').addEventListener('click',function(){pvSize(-2);});
+    g('pvLg').addEventListener('click',function(){pvSize(2);});
+    d.addEventListener('keydown',pvKey);
+    pvCurDoc.addEventListener('keydown',pvKey);
+    pvCurDoc.addEventListener('click',pvClick,true);
+    pvCurDoc.addEventListener('input',function(e){if(!e.isComposing)pvFwd(e.target);});
+    pvCurDoc.addEventListener('compositionend',function(e){pvFwd(e.target);});
+    pvCurDoc.addEventListener('focusout',function(){setTimeout(pvSync,0);});
+    w.addEventListener('resize',pvFit);
+    pvSize(0);pvSync();pvFit();setTimeout(pvFit,150);
+    pvMO=new MutationObserver(function(){if(!pvDue)pvDue=setTimeout(function(){pvDue=0;pvSync();},40);});
+    pvMO.observe(deck,{subtree:true,childList:true,attributes:true,characterData:true});
+    pvIv=setInterval(pvTick,500);pvTick();
+    $('pvBtn').setAttribute('aria-pressed','true');
+    if(!$('notesPanel').hidden)toggleNotes();
+  }
+  function openPresenter(){
+    if(pvAlive()){try{pv.focus();}catch(e){}return;}
+    if(pv)pvEnd();
+    var w=null;
+    try{w=window.open('','','popup=yes,width=1200,height=760');}catch(e){}
+    if(!w){pvSay('講者視窗被瀏覽器擋住了：請允許這個網頁開彈出式視窗，再按一次 P');return;}
+    try{pvBuild(w);try{w.focus();}catch(e){}}
+    catch(e){try{w.close();}catch(x){}pvEnd();pvSay('這個瀏覽器開不了講者視窗，請改用 Chrome');}
+  }
+  $('pvBtn').addEventListener('click',openPresenter);
+  window.addEventListener('pagehide',function(){try{if(pv&&!pv.closed)pv.close();}catch(e){}});
+  /* ---------- end presenter window ---------- */
+
+  /* ---------- boot ---------- */
+  function fromHash(){var m=(location.hash||'').match(/^#p(\d+)$/);return m?Math.min(N,Math.max(1,+m[1]))-1:0;}
+  function start(d){
+    fit();
+    var n=(d&&typeof d.i==='number')?d.i:fromHash();
+    cur=Math.max(0,Math.min(N-1,n));render();
+    if(mq.matches&&cur>0)slides[cur].scrollIntoView({block:'start'});
+  }
+  try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(function(){return {i:cur};});}catch(e){}
+  var hot=window.claude&&window.claude.hot;
+  if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data?hot.data:{});
+})();
+</script>
+
+</body>
+</html>
