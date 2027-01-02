@@ -1,0 +1,1965 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px/1.4 system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>榮耀充滿大地（《上帝的歸家》第 2 章）｜板新青契</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap">
+<style>
+/* Layout: reading-group notebook pages (1280×720) lying on a dark desk. Wide screens show one page at a time, scaled to fit; phones and portrait tablets stack the pages and scroll. Single printed-paper look by choice. */
+:root{
+  --desk:#2B2724; --paper:#FBF7EE; --card:#FFFDF8; --ink:#2A2521; --mute:#6F665C; --rule:#E3D9C7;
+  --red:#A3432A; --red-l:#E6BBA8; --verse:#2C3A5A; --verse-l:#DCE1EC; --hi:#F2D680; --note:#F7E8A4; --note2:#F6DCCB; --fog:#EFE8DA;
+  --f-sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei","Heiti TC",sans-serif;
+  --f-serif:"Noto Serif TC","Songti TC","PMingLiU","Noto Serif CJK TC",serif;
+  --f-hand:"LXGW WenKai TC","Kaiti TC","BiauKai","DFKai-SB",serif;
+  --f-lat:"EB Garamond","Noto Serif TC",Georgia,"Times New Roman",serif;
+  --fs-mega:64px; --fs-h:40px; --fs-lead:28px; --fs-body:23px; --fs-small:19px; --fs-tiny:16px; --fs-verse:24px;
+  --sh:0 1px 0 rgba(42,37,33,.06),0 6px 16px -8px rgba(42,37,33,.35);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{height:100%}
+body{background-color:var(--desk);background-image:repeating-linear-gradient(115deg,rgba(255,255,255,.025) 0 2px,transparent 2px 7px);color:var(--ink);font-family:var(--f-sans);font-weight:500;overflow:hidden;-webkit-font-smoothing:antialiased}
+p,h1,h2,h3,ul,ol,blockquote,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+mark{background:linear-gradient(transparent 52%,var(--hi) 52%,var(--hi) 90%,transparent 90%);color:inherit;padding:0 2px}
+
+/* ---------- stage ---------- */
+.viewport{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);bottom:calc(60px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:14px}
+.deck{position:relative;width:100%;height:100%}
+.slide{position:absolute;left:50%;top:50%;width:1280px;height:720px;background:var(--paper);color:var(--ink);font-size:var(--fs-body);line-height:1.6;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5);transform:translate(-50%,-50%) scale(var(--s,.5)) translateX(var(--dx,0px));opacity:0;visibility:hidden;transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s linear .45s}
+.slide.before{--dx:-60px}.slide.after{--dx:60px}
+.slide.on{opacity:1;visibility:visible;transition:opacity .3s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s}
+.slide::before{content:"";position:absolute;inset:0;pointer-events:none;background:
+  radial-gradient(circle at 40px 120px,var(--desk) 0 9px,rgba(0,0,0,.18) 10px,transparent 11px),
+  radial-gradient(circle at 40px 360px,var(--desk) 0 9px,rgba(0,0,0,.18) 10px,transparent 11px),
+  radial-gradient(circle at 40px 600px,var(--desk) 0 9px,rgba(0,0,0,.18) 10px,transparent 11px),
+  linear-gradient(90deg,transparent 80px,var(--red-l) 80px 81.5px,transparent 81.5px 85px,var(--red-l) 85px 86.5px,transparent 86.5px)}
+.page{position:absolute;inset:0;padding:26px 58px 42px 118px;display:flex;flex-direction:column;gap:16px}
+.pg{position:absolute;right:30px;bottom:12px;font-family:var(--f-lat);font-style:italic;font-size:18px;letter-spacing:.06em;color:var(--mute)}
+.notes{display:none}
+
+/* ---------- running head & titles ---------- */
+.rh{display:flex;align-items:baseline;gap:14px;border-bottom:1.5px solid var(--rule);padding-bottom:7px;font-size:var(--fs-tiny);letter-spacing:.12em;color:var(--mute);white-space:nowrap}
+.rh .sec{color:var(--red);font-weight:700}
+.rh .src{margin-left:auto;letter-spacing:.06em;font-weight:700;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:0 12px;line-height:1.75}
+.ttl{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-h);line-height:1.28;text-wrap:balance}
+.ttl small{display:block;font-family:var(--f-sans);font-weight:700;font-size:var(--fs-small);color:var(--mute);letter-spacing:.04em;margin-top:4px}
+.kick{font-size:var(--fs-tiny);font-weight:700;letter-spacing:.14em;color:var(--red)}
+.grow{flex:1;min-height:0}
+.cols{display:grid;grid-template-columns:var(--c,1fr 1fr);gap:var(--g,28px);min-height:0}
+.stack{display:flex;flex-direction:column;gap:var(--g,14px);min-width:0;min-height:0}
+.ctr{justify-content:center}
+.small{font-size:var(--fs-small);line-height:1.65}
+.tiny{font-size:var(--fs-tiny);line-height:1.6;color:var(--mute)}
+.lead{font-size:var(--fs-lead);line-height:1.5;font-weight:700}
+.en{font-family:var(--f-lat);font-style:italic;font-weight:500;letter-spacing:.01em}
+.red{color:var(--red)}
+.ul{text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:3px;text-underline-offset:6px}
+.wv{text-decoration:underline wavy var(--red);text-decoration-thickness:2px;text-underline-offset:7px}
+.circ{display:inline-block;border:2.5px solid var(--red);border-radius:50% 46% 52% 48%/55% 50% 50% 45%;padding:0 10px;margin:0 2px;transform:rotate(-2deg)}
+.strike{position:relative;color:var(--mute)}
+.strike::after{content:"";position:absolute;left:-4px;right:-4px;top:52%;height:3px;background:var(--red);transform:rotate(-4deg)}
+
+/* ---------- source layers (legend on the TOC page) ---------- */
+.tag{display:inline-block;font-family:var(--f-sans);font-size:14px;font-weight:700;letter-spacing:.1em;line-height:1.6;padding:0 9px;border:1.5px solid currentColor;white-space:nowrap;vertical-align:.18em}
+.tag.t-vs{color:var(--verse)} .tag.t-aq{color:var(--ink)} .tag.t-oq{color:var(--mute)} .tag.t-mg{color:var(--red);font-family:var(--f-hand);font-weight:700;letter-spacing:.06em} .tag.t-q{background:var(--note);color:#5A4A12;border-color:#D9C46A}
+/* 經文：藍黑墨水的明體 */
+.vs{font-family:var(--f-serif);font-weight:600;color:var(--verse);font-size:var(--fs-verse);line-height:1.7;border-left:4px solid var(--verse);padding:2px 0 2px 18px}
+.vs sup{font-family:var(--f-lat);font-weight:600;font-size:.72em;color:var(--red);margin-right:4px;vertical-align:.35em}
+.vs cite{display:block;font-family:var(--f-sans);font-style:normal;font-weight:700;font-size:var(--fs-tiny);color:var(--mute);margin-top:4px;letter-spacing:.06em}
+.vs.sm{font-size:var(--fs-small);line-height:1.65}
+/* 作者說：黑色明體＋粗直線 */
+.aq{position:relative;font-family:var(--f-serif);font-weight:700;font-size:var(--fs-lead);line-height:1.55;border-left:6px solid var(--ink);padding:4px 0 4px 22px}
+.aq .by,.oq .by{display:block;font-family:var(--f-sans);font-weight:700;font-size:var(--fs-tiny);color:var(--mute);letter-spacing:.06em;margin-top:8px}
+.aq .en,.oq .en{display:block;font-size:19px;color:var(--mute);margin-top:6px;line-height:1.4}
+.aq.big{font-size:34px;line-height:1.5}
+/* 書中引用（作者引別人的話）：灰框 */
+.oq{position:relative;background:var(--card);border:1.5px solid #CFC5B3;padding:16px 22px 14px;font-family:var(--f-serif);font-weight:600;font-size:var(--fs-body);line-height:1.6;box-shadow:var(--sh)}
+.oq::before{content:"書中引用";position:absolute;top:-12px;left:16px;background:var(--paper);padding:0 8px;font-family:var(--f-sans);font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--mute)}
+/* 我的眉批：紅色手寫 */
+.mg{font-family:var(--f-hand);font-weight:700;color:var(--red);font-size:var(--fs-small);line-height:1.5;transform:rotate(-1.2deg)}
+.mg.r{transform:rotate(1.4deg)}
+.mg b{font-weight:700;background:linear-gradient(transparent 60%,rgba(242,214,128,.8) 60%)}
+.mg.arrow::before{content:"→ "}
+/* 討論：便利貼 */
+.sticky{position:relative;background:var(--note);padding:22px 22px 18px;box-shadow:0 10px 18px -10px rgba(42,37,33,.55);transform:rotate(-1.2deg);font-family:var(--f-hand);font-weight:700;color:#3F3510;font-size:var(--fs-small);line-height:1.5}
+.sticky::before{content:"";position:absolute;top:-12px;left:50%;width:92px;height:24px;margin-left:-46px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.06);transform:rotate(2deg)}
+.sticky.p{background:var(--note2);color:#4D2A1C;transform:rotate(1.4deg)}
+.sticky .h{display:block;font-family:var(--f-sans);font-size:14px;letter-spacing:.14em;color:#8A7420;margin-bottom:4px}
+.sticky.p .h{color:#9B5A40}
+
+/* ---------- people cards ---------- */
+.who{display:grid;grid-template-columns:56px 1fr;gap:4px 14px;align-items:center;background:var(--card);border:1.5px solid var(--rule);padding:12px 16px;box-shadow:var(--sh);min-width:0}
+.who .mono{grid-row:span 2;width:56px;height:56px;border-radius:50%;border:2px solid var(--ink);display:grid;place-items:center;font-family:var(--f-serif);font-weight:900;font-size:26px;background:var(--paper)}
+.who .nm2{font-weight:900;font-size:var(--fs-small);line-height:1.35}
+.who .nm2 .en{font-weight:500;font-size:16px;color:var(--mute);margin-left:6px}
+.who .id{font-size:15px;color:var(--mute);line-height:1.4}
+.who .say{grid-column:1/-1;font-size:var(--fs-small);line-height:1.5;border-top:1px dashed var(--rule);padding-top:8px;margin-top:4px}
+.whos{display:grid;grid-template-columns:var(--c,1fr 1fr);gap:16px;align-content:start}
+
+/* ---------- cover ---------- */
+.cv{padding:34px 60px 46px 118px}
+.cv-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:8px;font-weight:900;font-size:var(--fs-small);letter-spacing:.16em}
+.cv-top .en{font-weight:500;letter-spacing:.04em;color:var(--mute);font-size:18px}
+.cv-title{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-mega);line-height:1.22;letter-spacing:.01em}
+.cv-title span{display:block}
+.cv-title .r{color:var(--red)}
+.cv-en{font-family:var(--f-lat);font-style:italic;font-size:24px;color:var(--mute);line-height:1.35}
+.cv-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:var(--fs-small);color:var(--mute);font-weight:700}
+.cv-meta b{color:var(--ink)}
+.cv-art{position:relative;display:flex;align-items:center;justify-content:center}
+.cv-art svg{width:100%;max-width:440px;height:auto}
+
+/* ---------- toc ---------- */
+.toc{display:flex;flex-direction:column;gap:2px}
+.toc button{display:grid;grid-template-columns:52px auto 1fr auto;align-items:baseline;gap:12px;background:none;border:0;padding:5px 6px;text-align:left;cursor:pointer;font-size:var(--fs-small);line-height:1.45}
+.toc button:hover{background:rgba(242,214,128,.35)}
+.toc .n{font-family:var(--f-serif);font-weight:900;color:var(--red);font-size:20px}
+.toc .t{font-weight:900}
+.toc .t small{font-weight:500;color:var(--mute);font-size:15px;margin-left:8px}
+.toc .dots{border-bottom:2px dotted #BDB2A0;transform:translateY(-6px)}
+.toc .p{font-family:var(--f-lat);font-style:italic;color:var(--mute)}
+.toc button.st .t{color:#7A6418}
+.toc button.st .n{color:#7A6418}
+.legend{display:flex;flex-direction:column;gap:14px;background:var(--card);border:1.5px solid var(--rule);padding:16px 20px;box-shadow:var(--sh)}
+.legend h3{font-size:var(--fs-tiny);letter-spacing:.14em;color:var(--mute)}
+.legend li{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;font-size:17px;line-height:1.45}
+
+/* ---------- section title pages ---------- */
+.slide.chap .page{flex-direction:row;align-items:center;gap:46px;padding-right:80px}
+.chap-n{flex:none;font-family:var(--f-serif);font-weight:900;font-size:230px;line-height:1;color:var(--red);opacity:.9;width:250px;text-align:center}
+.chap-b{display:flex;flex-direction:column;gap:16px;min-width:0}
+.chap-t{font-family:var(--f-serif);font-weight:900;font-size:58px;line-height:1.2}
+.chap-s{font-size:var(--fs-lead);color:var(--mute);font-weight:700;line-height:1.45}
+.chap-k{display:flex;flex-direction:column;gap:6px;border-top:1.5px solid var(--rule);padding-top:14px;font-size:var(--fs-small)}
+.chap-k li::before{content:"✓";color:var(--red);font-weight:900;margin-right:10px}
+.chap-k .h{font-size:var(--fs-tiny);letter-spacing:.14em;color:var(--mute);font-weight:700}
+
+/* ---------- ditch diagram（兩邊的水溝） ---------- */
+.ditch{display:grid;grid-template-columns:1fr 1.25fr 1fr;align-items:stretch;gap:0;min-height:0}
+.ditch .d{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:18px 18px 20px;background:repeating-linear-gradient(135deg,rgba(163,67,42,.08) 0 10px,transparent 10px 20px),var(--card);border:2px solid var(--red);min-width:0}
+.ditch .d.l{border-radius:0 0 0 60px;border-right:0}
+.ditch .d.r{border-radius:0 0 60px 0;border-left:0}
+.ditch .road{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;padding:18px 22px;background:var(--paper);border-top:8px double var(--ink);border-bottom:2px solid var(--ink);box-shadow:inset 0 -14px 0 -10px var(--rule);min-width:0;text-align:center;align-items:center}
+.ditch .lab{font-size:var(--fs-tiny);letter-spacing:.14em;font-weight:700;color:var(--red)}
+.ditch .road .lab{color:var(--ink)}
+.ditch h3{font-family:var(--f-serif);font-weight:900;font-size:30px;line-height:1.25}
+.ditch p{font-size:var(--fs-small);line-height:1.5}
+.ditch .road h3{font-size:32px}
+.ditch .d p{color:#5A4038}
+
+/* ---------- reveal（逐條點開） ---------- */
+.rvbox{display:flex;flex-direction:column;gap:12px;min-height:0}
+.rv{position:relative;cursor:pointer;transition:background .2s}
+.rv .rv-c{transition:opacity .25s}
+.rv:not(.shown) .rv-c{opacity:0}
+.rv:not(.shown){background:repeating-linear-gradient(135deg,rgba(42,37,33,.05) 0 8px,transparent 8px 16px),var(--fog)!important;border-style:dashed!important}
+.rv:not(.shown)::after{content:attr(data-h);position:absolute;inset:0;display:grid;place-items:center;font-family:var(--f-hand);font-weight:700;color:var(--mute);font-size:var(--fs-small)}
+.rv-ctl{display:flex;gap:12px;align-items:center}
+.btn{font-weight:700;font-size:var(--fs-tiny);letter-spacing:.06em;border:2px solid var(--ink);background:var(--card);color:var(--ink);padding:6px 16px;cursor:pointer;border-radius:2px;box-shadow:2px 2px 0 var(--ink);transition:transform .1s,box-shadow .1s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:0 0 0 var(--ink)}
+.btn.pri{background:var(--ink);color:var(--paper)}
+
+/* ---------- numbered cards ---------- */
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.nc{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1.5px solid #CFC5B3;padding:14px 16px;box-shadow:var(--sh);min-width:0}
+.nc .no{font-family:var(--f-serif);font-weight:900;font-size:30px;line-height:1;color:var(--red)}
+.nc h3{font-weight:900;font-size:var(--fs-small);line-height:1.35}
+.nc p{font-size:16px;line-height:1.55;color:#4D463F}
+.nc.hot{border-color:var(--red);border-width:2.5px}
+.nc.lg{padding:20px 22px;gap:10px}.nc.lg h3{font-size:28px}.nc.lg p{font-size:20px}.nc.lg .no{font-size:40px}
+.g2.grow,.g3.grow{align-content:center}
+.lst{display:flex;flex-direction:column;gap:10px}
+.lst li{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:baseline;line-height:1.5}
+.lst li>b:first-child{font-family:var(--f-serif);font-weight:900;color:var(--red);font-size:1.1em}
+.dot li{position:relative;padding-left:22px;line-height:1.55}
+.dot li+li{margin-top:6px}
+.dot li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--red)}
+
+/* ---------- shift rows（典範轉移） ---------- */
+.shift{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;gap:10px;background:var(--card);border:1.5px solid #CFC5B3;padding:12px 18px;box-shadow:var(--sh)}
+.shift .from{color:var(--mute);font-family:var(--f-serif);font-weight:700;font-size:var(--fs-small);line-height:1.4}
+.shift .to{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-body);line-height:1.4}
+.shift .arw{font-family:var(--f-lat);font-size:34px;color:var(--red);text-align:center;line-height:1}
+.shift small{display:block;font-family:var(--f-lat);font-style:italic;font-weight:500;font-size:17px;color:var(--mute)}
+
+/* ---------- timeline ---------- */
+.tline{position:relative;display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:16px;padding-top:30px}
+.tline::before{content:"";position:absolute;left:0;right:0;top:12px;height:3px;background:var(--ink)}
+.tline .ev{position:relative;display:flex;flex-direction:column;gap:6px;min-width:0}
+.tline .ev::before{content:"";position:absolute;top:-25px;left:0;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.tline .ev.bad::before{background:var(--red);border-color:var(--red)}
+.tline .yr{font-family:var(--f-lat);font-weight:600;font-size:36px;line-height:1}
+.tline .ev p{font-size:20px;line-height:1.55}
+
+/* ---------- quadrant（信念 × 同理） ---------- */
+.q4{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;padding:0 0 34px 40px}
+.q4 .ax-y{position:absolute;left:0;top:0;bottom:34px;width:30px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-weight:700;font-size:var(--fs-tiny);letter-spacing:.14em;border-right:3px solid var(--ink)}
+.q4 .ax-x{position:absolute;left:40px;right:0;bottom:0;height:30px;text-align:center;font-weight:700;font-size:var(--fs-tiny);letter-spacing:.14em;border-top:3px solid var(--ink);line-height:30px}
+.q4 .qd{display:flex;flex-direction:column;justify-content:center;gap:2px;padding:10px 14px;background:var(--card);border:1.5px solid #CFC5B3;min-width:0}
+.q4 .qd h3{font-family:var(--f-serif);font-weight:900;font-size:var(--fs-body);line-height:1.3}
+.q4 .qd p{font-size:15px;line-height:1.45;color:var(--mute)}
+.q4 .qd.best{background:var(--note);border:2.5px solid var(--red)}
+
+/* ---------- discussion station ---------- */
+.stn{display:grid;grid-template-columns:1.45fr 1fr;gap:30px;min-height:0}
+.stn .qq{font-family:var(--f-serif);font-weight:900;font-size:30px;line-height:1.5}
+.timer{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--card);border:2px solid var(--ink);padding:14px 16px 16px;box-shadow:3px 3px 0 var(--ink)}
+.timer .tm-h{font-size:var(--fs-tiny);letter-spacing:.14em;font-weight:700;color:var(--mute)}
+.timer .tm-d{font-family:var(--f-lat);font-weight:600;font-size:76px;line-height:1;font-variant-numeric:tabular-nums}
+.timer.low .tm-d{color:var(--red)}
+.timer.done .tm-d{color:var(--red)}
+.timer.done .tm-h::after{content:"　時間到"}
+.timer .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.timer .btn{padding:5px 12px}
+.fu{display:flex;flex-direction:column;gap:12px}
+.fu .rv{background:var(--note2);padding:12px 16px;border:1.5px solid #E2BBA7;font-size:var(--fs-small);line-height:1.5;min-height:58px}
+.fu .rv b{font-family:var(--f-sans);color:#9B5A40;margin-right:8px}
+
+/* ---------- checklist ---------- */
+.chk{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;background:var(--card);border:1.5px solid #CFC5B3;padding:12px 16px;cursor:pointer;text-align:left;font-size:var(--fs-small);line-height:1.5;width:100%}
+.chk .bx{width:30px;height:30px;border:2.5px solid var(--ink);display:grid;place-items:center;font-family:var(--f-hand);font-weight:700;font-size:28px;color:var(--red);line-height:1}
+.chk[aria-pressed="true"] .bx::after{content:"✓"}
+.chk[aria-pressed="true"]{background:#FFF7D6}
+.chk b{display:block;font-weight:900}
+
+/* ---------- misc pieces ---------- */
+.big-q{font-family:var(--f-serif);font-weight:900;font-size:44px;line-height:1.45}
+.big-q .r{color:var(--red)}
+.box{background:var(--card);border:1.5px solid #CFC5B3;padding:16px 20px;box-shadow:var(--sh);min-width:0}
+.box h3{font-weight:900;font-size:var(--fs-small);margin-bottom:6px}
+.box.dash{border-style:dashed;background:transparent;box-shadow:none}
+.chip{display:inline-block;font-size:16px;font-weight:700;border:1.5px solid var(--ink);background:var(--card);padding:1px 10px;margin:3px 4px 3px 0;border-radius:2px;line-height:1.6}
+.sil{display:flex;flex-direction:column;align-items:center;gap:10px}
+.sil svg{width:120px;height:auto}
+.vsg{display:flex;flex-direction:column;justify-content:center;gap:22px;background:var(--card);border:1.5px solid var(--rule);padding:14px 26px;box-shadow:var(--sh);min-height:0}
+.vsg .vs{border-left:0;padding-left:0}
+.prayer{font-family:var(--f-serif);font-weight:600;font-size:var(--fs-body);line-height:1.75;background:var(--card);border:1.5px solid var(--rule);padding:20px 30px;box-shadow:var(--sh)}
+.prayer p+p{margin-top:10px}
+.foot{font-weight:900;font-size:var(--fs-small);text-align:center;border-top:1.5px solid var(--rule);padding-top:10px}
+.foot .r{color:var(--red)}
+.vsx{font-size:30px;font-family:var(--f-lat);font-style:italic;color:var(--red);text-align:center;align-self:center}
+.circle2{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:center}
+.circle2 .cc{aspect-ratio:1;border-radius:50%;border:2.5px solid var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:46px;text-align:center;min-width:0}
+.circle2 .cc + .cc{margin-left:-60px;border-color:var(--red)}
+.circle2 .cc h3{font-family:var(--f-serif);font-weight:900;font-size:28px;line-height:1.25}
+.circle2 .cc p{font-size:17px;line-height:1.5}
+.circle2 .cc .kk{font-size:var(--fs-tiny);letter-spacing:.14em;font-weight:700;color:var(--mute)}
+
+/* ---------- bar + notes ---------- */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:20;height:calc(60px + env(safe-area-inset-bottom,0px));padding:0 max(16px,env(safe-area-inset-right,0px)) env(safe-area-inset-bottom,0px) max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:10px;background:#1C1917;color:var(--paper)}
+.prog{position:absolute;left:0;right:0;top:0;height:4px;background:rgba(251,247,238,.15)}
+.prog span{display:block;height:100%;background:var(--hi);transition:width .3s}
+.nb{background:transparent;color:var(--paper);border:2px solid rgba(251,247,238,.35);height:38px;min-width:42px;padding:0 12px;cursor:pointer;font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.nb:hover:not(:disabled){border-color:var(--hi);color:var(--hi)}
+.nb:disabled{opacity:.3;cursor:default}
+.nb[aria-pressed="true"]{background:var(--hi);color:var(--ink);border-color:var(--hi)}
+.nb svg{width:16px;height:16px}
+a.nb{text-decoration:none}
+.nb kbd{font-family:var(--f-lat);font-size:15px;opacity:.75}
+.count{font-family:var(--f-lat);font-size:22px;letter-spacing:.04em;min-width:72px;text-align:center;font-variant-numeric:tabular-nums}
+.count b{font-weight:600;color:var(--hi)}
+.bt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:700;font-size:15px;opacity:.85;padding-left:6px}
+.notes-panel{position:fixed;left:50%;bottom:calc(74px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(880px,calc(100% - 32px));max-height:34vh;overflow:auto;background:var(--paper);color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:14px 20px;font-size:16px;line-height:1.7;z-index:21}
+.notes-panel b{display:block;font-weight:900;margin-bottom:4px}
+.notes-panel .skip{display:inline-block;background:var(--red);color:#fff;font-weight:900;font-size:13px;padding:0 8px;margin-right:8px;letter-spacing:.06em}
+.notes-panel p+p{margin-top:6px}
+.notes-panel .ntm{font-weight:700;color:var(--mute)}
+.notes-panel .ntl{padding-left:1.2em}
+.notes-panel .ntp{color:var(--mute)}
+.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid var(--ink);font-size:.72em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.12em;white-space:nowrap;color:var(--ink)}
+.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}
+.notes .skip{display:none}
+.defs{position:absolute;width:0;height:0;overflow:hidden}
+
+@media (prefers-reduced-motion:reduce){
+  .slide,.slide.on,.btn,.rv,.rv .rv-c,.prog span{transition:none!important}
+}
+
+/* ---------- phones & portrait: stacked pages ---------- */
+@media (max-width:760px),(orientation:portrait) and (max-width:1100px){
+  :root{--fs-mega:36px;--fs-h:25px;--fs-verse:17.5px;--fs-lead:19px;--fs-body:16.5px;--fs-small:16px;--fs-tiny:14.5px}
+  body{overflow-x:hidden;overflow-y:auto}
+  .viewport{position:static;padding-block:16px 32px}
+  .deck{height:auto;display:flex;flex-direction:column;gap:26px}
+  .slide{position:relative;left:auto;top:auto;width:auto;height:auto;transform:none;opacity:1;visibility:visible;transition:none;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+  .slide::before{background:linear-gradient(90deg,transparent 22px,var(--red-l) 22px 23.5px,transparent 23.5px)}
+  .page,.cv{position:relative;inset:auto;padding:20px 16px 44px 36px;gap:14px}
+  .bar,.notes-panel{display:none!important}
+  .cols,.g4,.g3,.g2,.whos,.stn,.ditch,.circle2,.legend li{grid-template-columns:1fr}
+  .tline{grid-template-columns:1fr;padding-top:0;padding-left:28px}
+  .tline::before{left:7px;right:auto;top:0;bottom:0;width:3px;height:auto}
+  .tline .ev::before{top:4px;left:-28px}
+  .rh{flex-wrap:wrap;white-space:normal;gap:4px 10px}
+  .rh .src{margin-left:0}
+  .slide.chap .page{flex-direction:column;align-items:flex-start;gap:8px}
+  .chap-n{font-size:90px;width:auto;text-align:left}
+  .chap-t{font-size:30px}
+  .ditch .d.l,.ditch .d.r{border-radius:0;border:2px solid var(--red)}
+  .ditch h3,.ditch .road h3{font-size:22px}
+  .circle2 .cc{aspect-ratio:auto;border-radius:24px;padding:18px}
+  .circle2 .cc + .cc{margin-left:0;margin-top:12px}
+  .circle2 .cc h3{font-size:20px}
+  .q4{padding:0;grid-template-columns:1fr;grid-template-rows:none}
+  .q4 .ax-y,.q4 .ax-x{display:none}
+  .big-q{font-size:24px}
+  .aq.big{font-size:21px}
+  .stn .qq{font-size:20px}
+  .timer .tm-d{font-size:48px}
+  .toc button{grid-template-columns:40px 1fr auto;font-size:16px}
+  .toc .dots{display:none}
+  .shift{grid-template-columns:1fr;gap:4px}
+  .shift .arw{transform:rotate(90deg);text-align:left;width:30px}
+  .cv-art svg{max-width:260px}
+  .rv:not(.shown) .rv-c{opacity:1}
+  .rv:not(.shown){background:var(--card)!important;border-style:solid!important}
+  .rv:not(.shown)::after{display:none}
+  .rv-ctl{display:none}
+  .fu .rv:not(.shown){background:var(--note2)!important}
+  .sticky{font-size:16px}
+  .mg{font-size:16px}
+  .hide-m{display:none}
+  .vs sup{font-size:14px}
+}
+/* 空間夠的頁放大一號字（.page.lg）；手機版不套用 */
+@media (min-width:761px) and (orientation:landscape),(min-width:1101px){
+  .page.lg{--fs-small:22px;--fs-tiny:17px;--fs-verse:27px;--fs-body:25px}
+  .page.lg .nc p{font-size:20px}.page.lg .nc.lg p{font-size:23px}.page.lg .nc h3{font-size:23px}.page.lg .nc.lg h3{font-size:30px}
+  .page.lg .nc .tiny,.page.lg .nc.lg .kick{font-size:17px}.page.lg .chip{font-size:20px}.page.lg .mg{font-size:23px}.page.lg .sticky{font-size:22px}
+  .page.lg .who .id{font-size:17px}.page.lg .tline .ev p{font-size:21px!important}
+  .circle2 .cc{margin-right:-30px}.circle2 .cc+.cc{margin-left:-30px;margin-right:0}
+}
+.credit{font-size:var(--fs-tiny);color:var(--mute);line-height:1.5;border-top:1px dashed var(--rule);padding-top:10px}
+</style>
+</head>
+<body>
+<!-- shared drawings -->
+<svg class="defs" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="fig" viewBox="0 0 40 100"><circle cx="20" cy="12" r="9"/><path d="M9 26 Q20 20 31 26 L34 58 L28 58 L27 98 L21 98 L20 64 L19 98 L13 98 L12 58 L6 58 Z"/></symbol>
+  </defs>
+</svg>
+
+<main class="viewport" id="viewport">
+<div class="deck" id="deck">
+
+<section class="slide" data-title="封面">
+  <div class="page cv">
+    <div class="cv-top"><span>板新青契</span></div>
+    <div class="cols grow" style="--c:1.2fr 1fr">
+      <div class="stack ctr" style="--g:18px">
+        <p class="kick">第 2 章</p>
+        <h1 class="cv-title"><span>榮耀充滿大地</span><span class="r" style="font-size:50px;margin-top:6px">已經充滿，還要充滿</span></h1>
+        <p class="cv-meta"><span><b>《上帝的歸家：被遺忘的未來復興應許》</b></span><span>賴特（N. T. Wright）著</span></p>
+        <p class="cv-en" style="font-size:20px">God’s Homecoming: The Forgotten Promise of Future Renewal</p>
+        <p class="mg" style="margin-top:10px">這一章回到舊約，只追一個字：「充滿」。</p>
+      </div>
+      <div class="cv-art">
+        <svg viewBox="0 0 440 400" role="img" aria-label="一本攤開的筆記本，右頁下半畫著一層一層的海浪，便利貼上寫著充滿">
+          <path d="M30 118 Q122 92 214 124 L214 342 Q122 312 30 338 Z" fill="#FFFDF8" stroke="#2A2521" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M226 124 Q318 92 410 118 L410 338 Q318 312 226 342 Z" fill="#FFFDF8" stroke="#2A2521" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M214 124 Q220 132 226 124 M214 342 Q220 352 226 342" fill="none" stroke="#2A2521" stroke-width="3"/>
+          <g fill="none" stroke="#B9AE9B" stroke-width="3" stroke-linecap="round"><path d="M56 150 Q120 134 190 152"/><path d="M56 202 Q120 186 190 204"/><path d="M56 228 Q120 212 170 228"/><path d="M56 280 Q120 264 190 282"/></g>
+          <path d="M56 176 Q120 160 190 178" stroke="#F2D680" stroke-width="16" stroke-linecap="round" fill="none"/>
+          <path d="M56 176 Q120 160 190 178" stroke="#B9AE9B" stroke-width="3" stroke-linecap="round" fill="none"/>
+          <path d="M60 252 q12 -10 24 0 t24 0 t24 0" fill="none" stroke="#A3432A" stroke-width="3" stroke-linecap="round"/>
+          <path d="M229 212 q15 -14 30 -3 t30 -5 t30 -4 t30 -1 t30 2 t28 3 L407 334 Q318 308 229 338 Z" fill="#DCE1EC"/>
+          <g fill="none" stroke="#2C3A5A" stroke-width="3" stroke-linecap="round">
+            <path d="M229 212 q15 -14 30 -3 t30 -5 t30 -4 t30 -1 t30 2 t28 3"/>
+            <path d="M244 244 q14 -12 28 -2 t28 -4 t28 -3 t28 0 t28 2"/>
+            <path d="M236 274 q14 -12 28 -3 t28 -4 t28 -3 t28 0 t28 2"/>
+            <path d="M250 302 q14 -12 28 -3 t28 -3 t28 -2 t28 1"/>
+          </g>
+          <g fill="none" stroke="#B9AE9B" stroke-width="3" stroke-linecap="round"><path d="M250 150 Q318 132 386 146"/><path d="M250 176 Q318 158 350 162"/></g>
+          <path d="M210 98 L210 378 L220 366 L230 378 L230 98 Z" fill="#A3432A"/>
+          <g transform="rotate(8 344 74)"><rect x="300" y="32" width="96" height="86" fill="#F7E8A4"/><path d="M318 62 H378 M318 82 H366" stroke="#8A7420" stroke-width="3" stroke-linecap="round"/><text x="322" y="108" font-family="LXGW WenKai TC, Kaiti TC, serif" font-weight="700" font-size="18" fill="#8A7420">充滿？</text></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：接上第 1 章，讓大家知道今天回到舊約、只追一個字。</p>
+    <p><span class="nk nk-say">說</span>「大家午安，我們繼續讀賴特的《上帝的歸家》。今天是第 2 章，章名叫〈榮耀充滿大地〉。」</p>
+    <p><span class="nk nk-say">說</span>「上次第 1 章，作者把整本聖經的故事很快講了一遍。從這一章開始，他回到舊約，一段一段慢慢讀。今天只追一個字：充滿。神的榮耀已經充滿全地，還要充滿全地。」</p>
+    <p><span class="nk nk-say">說</span>「中間一樣會停三次，大家一起討論。想講就講，不想講，在心裡想也很好。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>時間點（全部講完約 89 分鐘，標「時間不夠可略過」的頁都跳過約 83 分鐘，含三個討論站各約 8 分鐘）：第一段從第 8 分鐘開始，討論站 1 約第 17 分鐘，第二段第 26 分鐘，討論站 2 約第 39 分鐘，第三段第 48 分鐘，第四段第 56 分鐘，討論站 3 約第 72 分鐘，「回到生活」約第 83 分鐘。講稿的「說」照著唸會比較快，全部約 75 分鐘，留了大約 15 分鐘給自己的話、例子和現場的回應。時間不夠時，先跳過標記的頁，再把三站各減 2 分鐘。講者視窗的計時設為 90 分鐘。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>投影片上的符號和上次一樣：藍黑色明體是經文；黑色直線框是作者的話（「大意」是轉述）；紅色手寫是分享者自己的眉批；便利貼是討論題。這一章作者引用的幾乎都是經文，所以「書中引用」的灰框沒有用到。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>封面第二行「已經充滿，還要充滿」是分享者加的副標，不是原書的章名。它對應這一章的前兩個小節：〈已經臨在的榮耀〉〈仍將來臨的榮耀〉。今天的四段裡，第一到三段是第一小節，第四段是第二、三小節。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>聚會前：投影機設成延伸桌面，按 P 開講者視窗。討論站不分組，由講者帶全場討論；可以先請一兩位熟悉的弟兄姊妹，冷場時先開口。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="今天的路線" data-skip="1">
+  <div class="page">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">目次</span><span class="src">點一行，直接翻過去</span></header>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:34px">
+      <div class="toc">
+        <button data-go="3"><span class="n">序</span><span class="t">開場<small>舊約為什麼很少談上天堂？</small></span><span class="dots"></span><span class="p">3</span></button>
+        <button data-go="7"><span class="n">一</span><span class="t">祂的榮光已經充滿<small>神離這個世界有多遠</small></span><span class="dots"></span><span class="p">7</span></button>
+        <button class="st" data-go="12"><span class="n">站</span><span class="t">討論站 1<small>哪裡看得見，哪裡看不見</small></span><span class="dots"></span><span class="p">12</span></button>
+        <button data-go="14"><span class="n">二</span><span class="t">神來審判，萬物唱歌<small>從天到地的方向</small></span><span class="dots"></span><span class="p">14</span></button>
+        <button class="st" data-go="21"><span class="n">站</span><span class="t">討論站 2<small>聽到「審判」的時候</small></span><span class="dots"></span><span class="p">21</span></button>
+        <button data-go="23"><span class="n">三</span><span class="t">聖殿：天與地交會的地方<small>神果真住在地上嗎？</small></span><span class="dots"></span><span class="p">23</span></button>
+        <button data-go="28"><span class="n">四</span><span class="t">祂的榮光還要充滿<small>四個意想不到的地方</small></span><span class="dots"></span><span class="p">28</span></button>
+        <button class="st" data-go="37"><span class="n">站</span><span class="t">討論站 3<small>榮耀與公義</small></span><span class="dots"></span><span class="p">37</span></button>
+        <button data-go="40"><span class="n">行</span><span class="t">回到生活<small>三個操練、禱告</small></span><span class="dots"></span><span class="p">40</span></button>
+      </div>
+      <div class="legend" style="align-self:start">
+        <h3>這份筆記怎麼讀</h3>
+        <ul class="stack" style="--g:12px">
+          <li><span class="tag t-vs">經文</span><span>藍黑色明體：新標點和合本</span></li>
+          <li><span class="tag t-aq">作者說</span><span>黑色直線框：賴特的話（「大意」是轉述）</span></li>
+          <li><span class="tag t-mg">我的眉批</span><span>紅色手寫：分享者的整理與提醒</span></li>
+          <li><span class="tag t-q">討論</span><span>便利貼：一起討論的問題</span></li>
+        </ul>
+        <p class="credit">經文引自《新標點和合本》（神版）。© 1988, 1989, 1996 聯合聖經公會。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：讓大家知道今天的路線，以及投影片上幾種字代表什麼。</p>
+    <p><span class="nk nk-say">說</span>「今天一樣有四段，中間停三站討論。右邊是看這份筆記的方法：藍黑色是聖經，黑框是作者說的，紅色手寫是我的眉批，便利貼是討論的問題。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>點左邊任何一行，可以直接跳到那一段。作者的書寫「上帝」，和合本寫「神」，是同一位；投影片上，書的話照書寫，經文照和合本寫。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="開場：上一次讀到哪裡" data-skip="1" id="open">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">開場</span><span class="src">前情</span></header>
+    <h2 class="ttl">上一次讀到哪裡<small>第 1 章〈聖經的故事〉</small></h2>
+    <div class="g3 grow">
+      <div class="nc lg"><span class="no">1</span><h3>方向</h3><p>重點不是我們去神那裡，是神來到我們這裡。</p></div>
+      <div class="nc lg"><span class="no">2</span><h3>「天」</h3><p>不是很遠的地方，是神的範疇，和「地」彼此重疊。</p></div>
+      <div class="nc lg"><span class="no">3</span><h3>主線</h3><p>從創世記到啟示錄：神要與人同住，更新一切。</p></div>
+    </div>
+    <div class="cols" style="--c:1.5fr 1fr;align-items:center">
+      <p class="foot" style="text-align:left">第 1 章先講結論；第 2–7 章重讀整本聖經。<span class="r">今天讀第 2 章。</span></p>
+      <p class="mg r">上次沒來也沒關係，<br>記得第一點就好。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 1 分鐘｜這頁要做到：用三句話接上第 1 章，讓上次沒來的人也跟得上。</p>
+    <p><span class="nk nk-say">說</span>「上次的重點有三個。第一，方向：不是我們去神那裡，是神來到我們這裡。第二，『天』不是很遠的地方，是神的範疇，和地彼此重疊。第三，整本聖經的主線，是神要與人同住，更新一切。」</p>
+    <p><span class="nk nk-say">說</span>「第 1 章先講結論，第 2 到 7 章回頭把聖經重讀一遍。上次沒來也沒關係，記得第一點就好。」</p>
+    <p><span class="nk nk-go">轉場</span>「今天先從一個奇怪的現象開始。」</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="開場：舊約哪裡說上天堂？">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">開場</span></header>
+    <div class="cols grow" style="--c:1.4fr 1fr;--g:40px">
+      <div class="stack ctr" style="--g:22px">
+        <p class="kick">先問你一個問題</p>
+        <p class="big-q">翻遍整本舊約，<br><span class="r">哪裡說人死後會上天堂？</span></p>
+        <p class="lead" style="color:var(--mute)">想到哪一段經文，或哪一個人？</p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <div class="sticky"><span class="h">在心裡選一個</span>A　我想到一段經文<br>B　我想到一個人物<br>C　好像沒有<br>D　從來沒想過這個問題</div>
+        <p class="mg r">不用怕答錯。作者說，讀舊約的基督徒，為這件事困惑很久了。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：讓大家自己發現：舊約幾乎沒有談「死後上天堂」。</p>
+    <p><span class="nk nk-ask">問</span>「先問大家一個問題：翻遍整本舊約，哪裡說人死後會上天堂？你想到哪一段經文，或哪一個人？」停 10 秒。</p>
+    <p><span class="nk nk-say">說</span>「右邊有四個選項，在心裡選一個：想到一段經文、想到一個人物、好像沒有，或者從來沒想過這個問題。」</p>
+    <p><span class="nk nk-ask">問</span>「有沒有人願意說說看，你想到什麼？」請一兩位，聽完先謝謝他，不評對錯。</p>
+    <p><span class="nk nk-say">說</span>「不用怕答錯。作者說，讀舊約的基督徒為這件事困惑很久了：舊約怎麼這麼少談這件事？」</p>
+    <p><span class="nk nk-go">轉場</span>「大家最常想到的，大概是這三個地方。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>常見的回答：以諾（創 5:24「神將他取去」）、以利亞、詩篇 23 篇、詩篇 73 篇。以諾作者在這一章沒有提；有人提到，就說：「經文只說神將他取去，沒有說這是每個人的結局。」這是補充，不是作者的話。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="開場：常被想到的三個地方">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">開場</span><span class="src">三個例外</span></header>
+    <h2 class="ttl">常被想到的三個地方<small>作者說：除了這幾處，就所剩無幾了</small></h2>
+    <div class="g3">
+      <div class="nc" style="gap:8px"><span class="no">出 24</span><h3>摩西上山見神</h3><p style="font-size:19px">「進入雲中上山，在山上四十晝夜。」</p></div>
+      <div class="nc" style="gap:8px"><span class="no">王下 2</span><h3>以利亞升天</h3><p style="font-size:18px">「乘旋風升天去了。」</p></div>
+      <div class="nc" style="gap:8px"><span class="no">詩 73</span><h3>詩人的一句盼望</h3><p style="font-size:18px">「以後必接我到榮耀裡。」</p></div>
+    </div>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:32px;align-items:center">
+      <p class="aq" style="font-size:25px">後來出現了另一種應許：<span class="ul">身體復活</span>。它不是「上天堂」的華麗說法，而是新的身體生命，活在一個被上帝的同在浸透的世界裡。<span class="by">賴特｜大意</span></p>
+      <p class="mg">如果我們尊重聖經的權威，就要認真問：<br>它為什麼幾乎不談這件事？<br><b>那它一直在談什麼？</b></p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：承認有幾處例外，再把問題轉成：舊約一直在談的是什麼？</p>
+    <p><span class="nk nk-say">說</span>「常被想到的有三個地方。摩西上山見神，進入雲中，在山上四十晝夜。以利亞乘旋風升天。還有詩篇 73 篇，詩人說『以後必接我到榮耀裡』。作者說，除了這幾處，就所剩無幾了。」</p>
+    <p><span class="nk nk-say">說</span>「舊約比較後面的地方，出現了另一種應許：身體復活。作者特別提醒，復活不是『上天堂』的華麗說法。復活是新的身體生命，活在一個被神的同在浸透的世界裡。」</p>
+    <p><span class="nk nk-say">說</span>「你想，如果重點是離開這個世界，復活就很多餘：靈魂已經到了好地方，為什麼還要一個身體？可是如果重點是神要更新這個世界，復活就很合理了。」</p>
+    <p><span class="nk nk-say">說</span>「所以如果我們尊重聖經的權威，就要認真問：它為什麼幾乎不談這件事？那它一直在談什麼？」</p>
+    <p><span class="nk nk-go">轉場</span>「它一直在談的，就是今天要讀的。」</p>
+    <p><span class="nk nk-warn">注意</span>在場可能有人剛失去親人。這裡只說「舊約很少談」，不是說「沒有盼望」。有人擔心，就提第 1 章讀過的：離世的信徒與基督同在，末日復活（腓 1:23）。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>三句引文是和合本：出 24:18、王下 2:11、詩 73:24。摩西和以利亞第二段會再講。身體復活的經文作者沒有標，可以參考但 12:2、賽 26:19（補充）。「一般認為較晚期」是作者的說法。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>詩 73:24「以後必接我到榮耀裡」，原文是 וְאַחַר כָּבוֹד תִּקָּחֵנִי，「榮耀」前面沒有介系詞，各譯本處理不同；作者引的是英文 REV 譯本。這一點是補充，有人問再提。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="開場：這一章要回答的問題">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">開場</span></header>
+    <h2 class="ttl">這一章要回答的問題</h2>
+    <div class="cols grow" style="--c:1fr 1.2fr;--g:36px">
+      <div class="stack ctr" style="--g:18px">
+        <p class="aq" style="font-size:26px">聖經一再把我們的目光引到這裡：屬天的實在，早就臨在這個世界之中。<span class="by">賴特｜大意</span></p>
+        <p class="mg">可是同一批先知又說：<br>祂的榮耀「將要」充滿全地。<br>已經充滿了，為什麼還要充滿？</p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <p class="kick">今天的三個問題</p>
+        <ol class="lst lead" style="--g:16px">
+          <li><b>1</b><span>已經充滿<br><span class="small" style="color:var(--mute);font-weight:500">神離這個世界有多遠？　→ 一</span></span></li>
+          <li><b>2</b><span>神要來<br><span class="small" style="color:var(--mute);font-weight:500">審判是壞消息嗎？祂會住在哪裡？　→ 二、三</span></span></li>
+          <li><b>3</b><span>還要充滿<br><span class="small" style="color:var(--mute);font-weight:500">先知看見了什麼樣的將來？　→ 四</span></span></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：把今天的主問題講清楚：已經充滿，為什麼還要充滿？</p>
+    <p><span class="nk nk-say">說</span>「作者說，聖經一再把我們的目光引到一個地方：屬天的實在，早就臨在這個世界之中。不是以後才有，是現在就有。」</p>
+    <p><span class="nk nk-say">說</span>「可是奇怪的是，同一批先知又說，祂的榮耀將要充滿全地。已經充滿了，為什麼還要充滿？這就是今天的主問題。」</p>
+    <p><span class="nk nk-say">說</span>「我們分三個問題來走。第一，已經充滿：神離這個世界有多遠？第二，神要來：審判是壞消息嗎？祂會住在哪裡？第三，還要充滿：先知看見了什麼樣的將來？」</p>
+    <p><span class="nk nk-go">轉場</span>「先看第一個：已經充滿。」</p>
+  </aside>
+</section>
+
+<section class="slide chap" data-title="一 扉頁：祂的榮光已經充滿" data-skip="1" id="s1">
+  <div class="page">
+    <p class="chap-n">壹</p>
+    <div class="chap-b">
+      <p class="kick">《上帝的歸家》第 2 章 ⦁ 第一段</p>
+      <h2 class="chap-t">祂的榮光已經充滿</h2>
+      <p class="chap-s">神離這個世界有多遠？</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>五節「充滿」的經文</li><li>我們心裡那張錯的地圖</li><li>地上也充滿了別的東西</li></ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：預告第一段。</p>
+    <p><span class="nk nk-say">說</span>「第一段：祂的榮光已經充滿。我們看五節經文，再檢查心裡的地圖：神離這個世界有多遠？最後面對一個現實：地上也充滿了別的東西。」</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="一 經文：五節「充滿」">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">一｜祂的榮光已經充滿</span><span class="src">新標點和合本</span></header>
+    <h2 class="ttl">五節經文，同一個字：充滿</h2>
+    <div class="cols grow" style="--c:1.05fr 1.2fr;--g:28px">
+      <div class="stack" style="--g:14px">
+        <div class="vsg grow">
+          <p class="vs" style="font-size:33px;line-height:1.6">聖哉！聖哉！聖哉！萬軍之耶和華；他的榮光<mark>充滿全地</mark>！<cite>以賽亞書 6:3</cite></p>
+        </div>
+        <div class="box" style="padding:10px 18px;display:flex;gap:18px;align-items:center"><p style="font-size:30px;line-height:1.2;font-family:var(--f-lat)" lang="he" dir="rtl">מָלֵא</p><p class="tiny"><span class="en">mālēʾ</span>｜充滿、滿了<br>這五節用的是同一個字根</p></div>
+      </div>
+      <div class="stack ctr" style="--g:13px">
+        <p class="vs sm">他喜愛仁義公平；<mark>遍地滿了</mark>耶和華的慈愛。<cite>詩篇 33:5</cite></p>
+        <p class="vs sm">耶和華啊，你的慈愛<mark>遍滿大地</mark>；<cite>詩篇 119:64 上</cite></p>
+        <p class="vs sm">地和其中<mark>所充滿的</mark>，世界和住在其間的，都屬耶和華。<cite>詩篇 24:1</cite></p>
+        <p class="vs sm">耶和華啊，你所造的何其多！都是你用智慧造成的；<mark>遍地滿了</mark>你的豐富。<cite>詩篇 104:24</cite></p>
+        <p class="mg">不是「有一天」才屬於神。<br>榮光、慈愛、豐富：現在就滿了。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：一起讀五節經文，看見舊約說「地已經被充滿」。</p>
+    <p><span class="nk nk-say">說</span>「這五節經文，我們一起讀。先讀左邊以賽亞書 6:3。」全體一起讀。「右邊四節詩篇，我來讀，大家找找看：地上滿了什麼？」</p>
+    <p><span class="nk nk-ask">問</span>「地上滿了什麼？」讓大家說：榮光、慈愛、豐富，地和其中所充滿的都屬耶和華。</p>
+    <p><span class="nk nk-say">說</span>「這五節經文，原文用的是同一個字根，male，意思是充滿、滿了。詩篇 33 篇和 119 篇說充滿的是『慈愛』，希伯來文 chesed，是神守約的愛。」</p>
+    <p><span class="nk nk-say">說</span>「所以詩人抬頭看天、看海、看大大小小的活物，他看到的不只是風景。他看到的是：這一切背後有一位守約的神，祂的愛已經鋪滿這塊地。」</p>
+    <p><span class="nk nk-say">說</span>「注意時態：不是有一天才屬於神，是現在就滿了。世界不是一個神不在的地方。」</p>
+    <p><span class="nk nk-go">轉場</span>「如果是這樣，為什麼我們常常覺得神很遠？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）。賽 6:3 省略句首「彼此呼喊說：」；詩 24:1 省略詩題；詩 119:64 只引前半節。作者引的正是這五節（詩 104 篇引 24、31 節）。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>字根 מ־ל־א 是分享者查希伯來文聖經（列寧格勒抄本）的整理：詩 33:5、119:64、104:24 是動詞 מָלְאָה；賽 6:3 מְלֹא、詩 24:1 מְלוֹאָהּ 是同字根的名詞（「所充滿的」）。賽 6:3 照字面是「全地所充滿的，是他的榮光」。chesed 是書上寫的；「守約的愛」是一般的字典解釋。詩 104:24「你的豐富」，手邊中譯稿譯「受造物」。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="一 神離這個世界有多遠？">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">一｜祂的榮光已經充滿</span><span class="src">兩張地圖</span></header>
+    <h2 class="ttl">神離這個世界有多遠？</h2>
+    <div class="cols grow" style="--c:1fr 1fr;--g:26px;align-items:stretch">
+      <div class="box"><p class="kick">我們常帶著的地圖</p>
+        <h3 style="font-family:var(--f-serif);font-size:27px;margin:4px 0 8px">神（如果有的話）遠在天邊</h3>
+        <ul class="dot small">
+          <li>住在很高、很遠、和我們隔絕的地方</li>
+          <li>和這個世界沒有真正的互動</li>
+        </ul>
+        <div class="who" style="margin-top:14px;box-shadow:none"><span class="mono">伊</span><p class="nm2">伊比鳩魯<span class="en">Epicurus</span></p><p class="id">希臘哲學家｜主前 341–270</p><p class="say">他主張神明不管人間的事。作者說，這種想法在現代西方文化裡根深蒂固。</p></div>
+      </div>
+      <div class="box" style="border:2.5px solid var(--red)"><p class="kick">聖經的地圖</p>
+        <h3 style="font-family:var(--f-serif);font-size:27px;margin:4px 0 8px">天與地不同，但彼此重疊</h3>
+        <ul class="dot small">
+          <li>「天」是神的範疇，不是「離這裡很遠」</li>
+          <li>天與地造來就是要交織在一起的</li>
+          <li>神在天上作王，所以祂管得到地上的事</li>
+        </ul>
+        <p class="mg" style="margin-top:16px">嘴巴說「神無所不在」，<br>心裡的地圖卻常常是左邊那一張。</p>
+      </div>
+    </div>
+    <p class="aq" style="font-size:var(--fs-body)">說神遠在天邊、和我們隔絕——沒有什麼比這更偏離聖經裡「天」的意思了。<span class="by">賴特｜大意</span></p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：讓大家發現，自己心裡可能帶著一張「神很遠」的地圖。</p>
+    <p><span class="nk nk-say">說</span>「我們心裡常有一張地圖：神，如果有的話，遠在天邊，住在很高很遠、和我們隔絕的地方，和這個世界沒有真正的互動。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，這是伊比鳩魯式的想法。伊比鳩魯是主前三、四世紀的希臘哲學家，他主張神明不管人間的事。這種想法在現代西方文化裡根深蒂固，我們受的教育也帶著它。」</p>
+    <p><span class="nk nk-say">說</span>「有這張地圖的人也可能禱告，但是禱告就像打一通長途電話：平常各過各的，有急事才撥上去，還不確定有沒有人接。」</p>
+    <p><span class="nk nk-say">說</span>「聖經的地圖是右邊。天與地不同，但彼此重疊，造來就是要交織在一起的。『天』是神的範疇，不是離這裡很遠。神在天上作王，意思剛好是：祂管得到地上的事。」</p>
+    <p><span class="nk nk-say">說</span>「所以作者說，說神遠在天邊、和我們隔絕，沒有什麼比這更偏離聖經裡『天』的意思了。」</p>
+    <p><span class="nk nk-ask">問</span>「你平常禱告的時候，用的是哪一張地圖？」在心裡想就好。嘴巴說神無所不在，心裡常常是左邊那一張。</p>
+    <p><span class="nk nk-go">轉場</span>「以賽亞有一段經文，把這兩個範疇的關係講得很漂亮。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「長途電話」是分享者的比喻。這裡很適合放自己的例子：在什麼時候，你發現自己其實把神想得很遠？</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>書上只提「伊比鳩魯主義」一詞。年代與「神明不干涉人事」是補充（史丹佛哲學百科〈Epicurus〉條目；Tim O’Keefe 的百科條目稿，2027-01-02 查詢）。上次講的柏拉圖是「另一個世界才真實」，這次的伊比鳩魯是「另一個世界不管我們」，兩張地圖都把天地分開。這句比較是分享者的整理。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="一 經文：以賽亞書 55:10–11">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">一｜祂的榮光已經充滿</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="vs" style="font-size:30px"><sup>10</sup>雨雪<mark>從天而降</mark>，並不返回，卻滋潤地土，使地上發芽結實，使撒種的有種，使要吃的有糧。<sup>11</sup>我口所出的話也必如此，決不徒然返回，卻要<mark>成就</mark>我所喜悅的，在我發他去成就的事上必然亨通。<cite>以賽亞書 55:10–11</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:15px">
+        <p class="mg">9 節：「天怎樣高過地」。<br>10 節馬上說：天上的，會<b>下來</b>。</p>
+        <div class="box"><h3>「天」在這裡有兩層</h3><p class="small">先是下雨下雪的天空；接著是神說話的地方。神的話從那裡出來，進到地上，把事情做成。<span class="tiny">（賴特｜大意）</span></p></div>
+        <p class="vs sm">當趁耶和華可尋找的時候尋找他，<mark>相近</mark>的時候求告他。<cite>以賽亞書 55:6</cite></p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：從雨雪的畫面看見：「天」是神的話出來、進到地上的地方。</p>
+    <p><span class="nk nk-say">說</span>「以賽亞書 55 章，我們一起讀 10、11 節。」全體一起讀。</p>
+    <p><span class="nk nk-say">說</span>「前面第 9 節很有名：『天怎樣高過地，照樣，我的道路高過你們的道路。』我們常用這句來說神很遠、很難懂。可是第 10 節馬上說：天上的，會下來。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，『天』在這裡有兩層：先是下雨下雪的天空，接著是神說話的地方。神的話從那裡出來，進到地上，把事情做成，像雨水讓種子發芽一樣。」</p>
+    <p><span class="nk nk-say">說</span>「而且雨水下來以後，不是馬上就看得到結果。它滲進土裡，過一陣子才發芽，然後有麵包可以吃。神的話也是這樣做事的：安靜，但是一定會成。」</p>
+    <p><span class="nk nk-say">說</span>「所以前面第 6 節說：趁祂相近的時候求告祂。相近，不是遙遠。」</p>
+    <p><span class="nk nk-go">轉場</span>「講到這裡好像很美。可是我們都知道，地上不是只有這些。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；11 節的小字「發他去成就：或譯所命定」投影片省略。作者說，這正是耶穌教導「國降臨、行在地上如同行在天上」的背景（太 6:10）。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="一 可是，地上也充滿了別的">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">一｜祂的榮光已經充滿</span></header>
+    <h2 class="ttl">可是，地上也充滿了別的</h2>
+    <div class="g2" style="align-items:stretch">
+      <div class="box"><p class="kick">撒拉弗剛唱完「他的榮光充滿全地」</p><p class="vs sm" style="margin-top:8px">「禍哉！我滅亡了！因為我是嘴唇不潔的人，又住在嘴唇不潔的民中……」<cite>以賽亞書 6:5</cite></p></div>
+      <div class="box"><p class="kick">歡慶受造界的詩，唱到最後一節</p><p class="vs sm" style="margin-top:8px">願罪人從世上消滅！願惡人歸於無有！<cite>詩篇 104:35 上</cite></p></div>
+    </div>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:32px;align-items:center">
+      <p class="aq" style="font-size:26px">詩人站在兩者之間：一邊歡慶今天受造界的榮耀，一邊祈求上帝把世界從邪惡裡釋放出來。<span class="by">賴特｜大意</span></p>
+      <p class="mg">聖經沒有假裝世界很好。<br>讚美唱得最大聲的地方，<br>旁邊就有嘆息。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：承認現實：「已經充滿」和「還沒有好」同時是真的。</p>
+    <p><span class="nk nk-say">說</span>「可是，地上也充滿了別的。以賽亞書第 6 章，撒拉弗剛唱完『他的榮光充滿全地』，以賽亞的反應是什麼？『禍哉！我滅亡了！』他看見自己是嘴唇不潔的人，又住在嘴唇不潔的民中。」</p>
+    <p><span class="nk nk-say">說</span>「榮光越亮，他越看得清楚自己和這個世界哪裡不對。這不是悲觀，是因為看過真正的好，才知道現在有多不好。」</p>
+    <p><span class="nk nk-say">說</span>「詩篇 104 篇也一樣。整首詩都在歡慶神造的世界，有海、有獅子、有大樹；唱到最後一節，突然說：願罪人從世上消滅，願惡人歸於無有。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，如果神的心意要完成，這些敗壞就得連根拔除。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，詩人站在兩者之間：一邊歡慶今天的榮耀，一邊求神把世界從邪惡裡釋放出來。聖經沒有假裝世界很好。讚美唱得最大聲的地方，旁邊就有嘆息。」</p>
+    <p><span class="nk nk-go">轉場</span>「我們就在這裡停第一站。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>詩 104:35 聽起來很重。可以說明：詩人不是在咒詛某個人，他盼望的是這麼美的世界不再被罪惡破壞。這句說明是補充。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="討論站 1：哪裡看得見，哪裡看不見" id="d1">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">討論站 1</span><span class="src">大家一起</span></header>
+    <div class="stn grow">
+      <div class="stack" style="--g:18px">
+        <p class="kick">哪裡看得見，哪裡看不見</p>
+        <p class="qq">「他的榮光充滿全地。」<br>這句話，你在哪裡最容易相信？<br>在哪裡最難相信？</p>
+        <div class="fu rvbox">
+          <div class="rv" data-h="追問 1（點開）"><span class="rv-c"><b>追問 1</b>你心裡的地圖比較像哪一張：神在很遠的上面，還是就在這裡？這張地圖是從哪裡來的？</span></div>
+          <div class="rv" data-h="追問 2（點開）"><span class="rv-c"><b>追問 2</b>詩人一邊讚美、一邊求神處理邪惡。你的禱告比較常出現哪一邊？</span></div>
+        </div>
+      </div>
+      <div class="stack" style="--g:18px">
+        <div class="timer" data-min="8"><span class="tm-h">討論時間</span><span class="tm-d">08:00</span><div class="row"><button class="btn pri tm-go">開始</button><button class="btn" data-add="-1">−1 分</button><button class="btn" data-add="1">＋1 分</button><button class="btn tm-reset">重來</button></div></div>
+        <div class="sticky"><span class="h">怎麼參與</span>一個地方、一則新聞都可以。<br>想到就舉手說；<br>不想說，在心裡想也很好。</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 8 分鐘｜這頁要做到：讓大家把「已經充滿」和自己的經驗放在一起，兩邊都說得出來。</p>
+    <p><span class="nk nk-say">說</span>「停第一站。這句話：『他的榮光充滿全地』，你在哪裡最容易相信？在哪裡最難相信？先安靜想 30 秒。」按「開始」計時。</p>
+    <p><span class="nk nk-stop">停</span>安靜 30 秒，再開口。</p>
+    <p><span class="nk nk-ask">問</span>「有沒有人想先說？一個地方、一個時刻、一則新聞都可以。」有人回應時，先用自己的話重述一次，再問「有沒有人想到的不太一樣？」不評對錯。</p>
+    <p><span class="nk nk-say">說</span>冷場的時候，點開追問 1：「你心裡的地圖比較像哪一張：神在很遠的上面，還是就在這裡？從哪裡來的？」或講者先說自己的例子。</p>
+    <p><span class="nk nk-say">說</span>還有時間，再點開追問 2：「詩人一邊讚美、一邊求神處理邪惡。你的禱告比較常出現哪一邊？」</p>
+    <p><span class="nk nk-warn">注意</span>「最難相信」的地方，有人可能會說到生病、失去親人、受傷的經驗。先謝謝他願意說，不要急著用經文回答，也不要說「其實神都在」。可以說：「聖經裡的詩人也這樣問過。」會後再陪他聊。</p>
+    <p><span class="nk nk-stop">停</span>時間到或討論告一段落，就翻下一頁收尾。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>容易相信的，常見的回答是大自然、敬拜、孩子出生；難相信的，是戰爭、醫院、職場。兩邊都有人說，下一頁就很好收。全場討論不點名，可以說「有沒有還沒說過的人想補充？」</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="討論站 1 之後：兩邊的水溝">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">討論站 1</span><span class="src">兩邊的水溝</span></header>
+    <h2 class="ttl">「已經」和「還要」，少一個都不行</h2>
+    <div class="ditch grow">
+      <div class="d l"><p class="lab">左邊的溝：少了「已經」</p><h3>神不在這裡</h3><p>世界歸世界，神在天邊。信仰只剩下等著離開。</p></div>
+      <div class="road"><p class="lab">路</p><h3>已經充滿，還要充滿</h3><p>神現在就在、就作王；<br>祂還要來，把一切導正。</p><p class="mg" style="margin-top:6px">所以我們一邊讚美，一邊求祂來。</p></div>
+      <div class="d r"><p class="lab">右邊的溝：少了「還要」</p><h3>這樣就夠了</h3><p>到處都是神的榮耀，就不用面對罪惡，也不用再盼望什麼。</p></div>
+    </div>
+    <p class="foot">少了「已經」，世界就不重要；少了「還要」，受苦的人就<span class="r">沒有盼望</span>。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：用水溝圖收第一站：兩句話要一起說。</p>
+    <p><span class="nk nk-say">說</span>「謝謝大家。剛才有人說容易相信的地方，也有人說很難相信的地方，這兩邊聖經都說了。」</p>
+    <p><span class="nk nk-say">說</span>「路的兩邊都有水溝。左邊少了『已經』：神不在這裡，世界歸世界，神在天邊，信仰只剩下等著離開。右邊少了『還要』：這樣就夠了，到處都是神的榮耀，就不用面對罪惡，也不用再盼望什麼。」</p>
+    <p><span class="nk nk-say">說</span>「你可以想想，自己比較容易滑到哪一邊。有的人是太習慣失望，就不再期待神做什麼；有的人是日子過得不錯，就忘了還有人在等公義。」</p>
+    <p><span class="nk nk-say">說</span>「中間的路是：已經充滿，還要充滿。神現在就在、就作王；祂還要來，把一切導正。少了已經，世界就不重要；少了還要，受苦的人就沒有盼望。所以我們一邊讚美，一邊求祂來。」</p>
+    <p><span class="nk nk-go">轉場</span>「那祂要怎麼把一切導正？聖經用了一個我們不太喜歡的詞：審判。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>水溝圖是分享者的整理，前兩次分享也用過。</p>
+  </aside>
+</section>
+
+<section class="slide chap" data-title="二 扉頁：神來審判，萬物唱歌" data-skip="1" id="s2">
+  <div class="page">
+    <p class="chap-n">貳</p>
+    <div class="chap-b">
+      <p class="kick">《上帝的歸家》第 2 章 ⦁ 第二段</p>
+      <h2 class="chap-t">神來審判，萬物唱歌</h2>
+      <p class="chap-s">從天到地的方向</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>樹木為什麼歡呼</li><li>「審判」原來是把一切導正</li><li>摩西和以利亞，最後也是往下</li></ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：預告第二段。</p>
+    <p><span class="nk nk-say">說</span>「第二段：神來審判，萬物唱歌。我們會看到樹木為什麼歡呼，『審判』是什麼意思，還有整本舊約的方向：從天到地，連摩西和以利亞最後也是往下。」</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="二 經文：詩篇 96:11–13">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">二｜神來審判，萬物唱歌</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.4fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="vs" style="font-size:30px"><sup>11</sup>願天歡喜，願地快樂！願海和其中所充滿的澎湃！<sup>12</sup>願田和其中所有的都歡樂！那時，林中的樹木都要在耶和華面前<mark>歡呼</mark>。<span style="white-space:nowrap"><sup>13</sup>因為</span><mark>他來了</mark>，他來要<mark>審判全地</mark>。他要按公義審判世界，按他的信實審判萬民。<cite>詩篇 96:11–13</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <p class="kick">誰在唱歌？</p>
+        <p><span class="chip">天</span><span class="chip">地</span><span class="chip">海</span><span class="chip">田</span><span class="chip">林中的樹木</span></p>
+        <p class="mg">它們高興的理由不是「我們要被接走了」，<br>是<b>「他來了」</b>。</p>
+        <p class="aq" style="font-size:22px">審判不是要毀滅美好的受造界；是要把它從想毀滅它的黑暗權勢裡救出來。<span class="by">賴特｜大意</span></p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：看見一個奇怪的畫面：聽到「審判」，萬物在歡呼。</p>
+    <p><span class="nk nk-say">說</span>「我們一起讀詩篇 96 篇 11 到 13 節。」全體一起讀。</p>
+    <p><span class="nk nk-ask">問</span>「這裡面，誰在唱歌？」天、地、海、田，還有林中的樹木。「他們為什麼這麼高興？」因為他來了，他來要審判全地。</p>
+    <p><span class="nk nk-say">說</span>「這很奇怪吧？我們聽到『審判』，通常是緊張。可是樹木在歡呼。它們高興的理由，不是『我們要被接走了』，是『他來了』。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，審判不是要毀滅美好的受造界，是要把它從想毀滅它的黑暗權勢裡救出來。保羅在羅馬書第 8 章說受造之物切望等候，講的就是同一件事。」</p>
+    <p><span class="nk nk-say">說</span>「如果審判是世界末日、全部燒掉，樹木應該最害怕才對。它們會唱歌，是因為終於有人要來照顧它們了。」</p>
+    <p><span class="nk nk-go">轉場</span>「所以我們得重新認識『審判』這個詞。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）。作者引的是 96:10–13，投影片放 11–13 節；第 10 節是「耶和華作王！世界就堅定，不得動搖；他要按公正審判眾民」。作者說羅 8:18–30 後面（書的第 7 章）會再回來談。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>有人問「彼得後書不是說地要燒盡嗎」（彼後 3:10–13）：新天新地是「更新」還是「重造」，教會裡有不同看法；作者主張更新。這一章他沒有處理彼後 3 章，不要替他回答。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="二 「審判」：把歪掉的扶正">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">二｜神來審判，萬物唱歌</span><span class="src">原文</span></header>
+    <div class="cols" style="--c:auto 1fr;--g:26px;align-items:center">
+      <div class="box" style="text-align:center;padding:12px 26px"><p style="font-size:38px;line-height:1.3;font-family:var(--f-lat)" lang="he" dir="rtl">שָׁפַט</p><p class="tiny"><span class="en">shāphaṭ</span>｜審判、治理、伸冤</p></div>
+      <h2 class="ttl">「審判」：把歪掉的扶正<small>不只是「判你有罪」</small></h2>
+    </div>
+    <div class="stack grow ctr" style="--g:14px">
+      <div class="shift"><div class="from">把世界判死刑</div><span class="arw">→</span><div class="to">為世界主持公道，把一切導正</div></div>
+      <div class="shift"><div class="from">世界完了</div><span class="arw">→</span><div class="to">世界終於成為它本來該有的樣子</div></div>
+    </div>
+    <div class="cols" style="--c:1.25fr 1fr;--g:30px;align-items:center">
+      <p class="vs sm">但受造之物仍然指望脫離敗壞的轄制，得享神兒女自由的榮耀。<cite>羅馬書 8:21</cite></p>
+      <p class="mg">「士師」就是這個字：<br>神興起他們，是來<b>救</b>百姓的。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：明白聖經裡的「審判」，目的是把一切導正。</p>
+    <p><span class="nk nk-say">說</span>「希伯來文的審判，shaphat，意思不只是『判你有罪』。它也有治理、伸冤的意思。簡單說，就是把歪掉的扶正。」</p>
+    <p><span class="nk nk-say">說</span>「打個比方。有一間公司，有人長期欺負同事，大家都不敢講。有一天，一位公正的新主管來了，說：『我要把這件事處理清楚。』你覺得大家聽到，是難過還是鬆一口氣？要看你是哪一邊的人。」</p>
+    <p><span class="nk nk-say">說</span>「舊約的『士師』，就是這個字。神興起士師做什麼？來救百姓脫離欺壓他們的人。」</p>
+    <p><span class="nk nk-say">說</span>「所以審判不是把世界判死刑，是為世界主持公道，把一切導正。不是世界完了，是世界終於成為它本來該有的樣子。羅馬書 8:21 說，受造之物指望的是『脫離敗壞的轄制』。」</p>
+    <p><span class="nk nk-go">轉場</span>「不過，這個字也有讓人緊張的一面。」</p>
+    <p><span class="nk nk-warn">注意</span>不要講成「審判只有好消息，沒有定罪」。這個字也包括判罪和刑罰（詩 72:4「壓碎那欺壓人的」）。作者強調的是審判整體的目的。有人問最後審判與不信的人，這一章沒有談，請他去問牧者。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「新主管」是虛構的比喻，不是真人真事，講的時候可以先說「打個比方」。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>shaphat 的字義照希伯來文字典（Brown-Driver-Briggs：judge, govern, vindicate；Bible Hub、Blue Letter Bible，2027-01-02 查詢）。「士師」שֹׁפְטִים 是同字根的分詞，見士 2:16「耶和華興起士師，士師就拯救他們脫離搶奪他們人的手」。原文這一段是補充，不是作者的話；「一切回歸正軌」「世界成為它知道自己該成為的樣子」是作者的意思。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="二 經文：耶利米書 23:23–24">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">二｜神來審判，萬物唱歌</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.25fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="vs" style="font-size:31px"><sup>23</sup>耶和華說：「我豈為近處的神呢？不也為遠處的神嗎？」<sup>24</sup>耶和華說：「人豈能在隱密處藏身，使我看不見他呢？」耶和華說：「我豈不<mark>充滿天地</mark>嗎？<cite>耶利米書 23:23–24</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <p class="kick">同一個「充滿」，兩種聲音</p>
+        <div class="box"><h3>詩篇 33 篇：保證</h3><p class="small">遍地滿了祂的慈愛。</p></div>
+        <div class="box"><h3>耶利米書 23 章：警告</h3><p class="small">地上的惡，祂都知道；沒有地方可以躲。</p></div>
+        <p class="mg">對受苦的人，這是安慰：祂看見了。<br>對欺負人的人，這是警告：祂看見了。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：看見「充滿」的另一面：神知道地上發生的一切。</p>
+    <p><span class="nk nk-say">說</span>「耶利米書 23 章也說『充滿』：『我豈不充滿天地嗎？』可是語氣完全不同。上一句是：人豈能在隱密處藏身，使我看不見他呢？」</p>
+    <p><span class="nk nk-say">說</span>「同一個『充滿』，兩種聲音。詩篇 33 篇是保證：遍地滿了祂的慈愛。耶利米是警告：地上的惡，祂都知道，沒有地方可以躲。」</p>
+    <p><span class="nk nk-say">說</span>「耶利米這段話，是說給當時的假先知聽的。他們用神的名義講好聽的話，以為神不知道。作者說，神完全清楚地上正在發生什麼惡事，尤其是本來應該作祂子民的人做的。」</p>
+    <p><span class="nk nk-say">說</span>「對受苦的人，這是安慰：祂看見了。對欺負人的人，這是警告：也是祂看見了。」</p>
+    <p><span class="nk nk-go">轉場</span>「我們把這些經文放在一起，畫成一張圖。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）。這一節的引號到 25 節以後才結束，所以句尾沒有下引號。耶利米這段話是對當時的假先知說的（耶 23:9 起），作者說的是「尤其是那些本應作為祂子民的人」。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>作者還引了次經《所羅門智訓》（1:6–8）：主的靈充滿世界，知道一切言語，說不義的話的人躲不過。它大約和耶穌同時代，可以看出這個傳統一直延續。沒有放上投影片。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="二 天與地：一張總圖">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">二｜神來審判，萬物唱歌</span><span class="src">一張總圖</span></header>
+    <div class="cols grow" style="--c:1.5fr 1fr;--g:30px">
+      <div class="stack ctr" style="--g:8px">
+        <div class="box" style="border:2.5px solid var(--verse)"><p class="kick" style="color:var(--verse)">天：神的寶座</p>
+          <p class="vs sm" style="margin-top:6px">耶和華在天上立定寶座；他的權柄統管萬有。<cite>詩篇 103:19</cite></p>
+          <p class="vs sm" style="margin-top:8px">耶和華的寶座在天上；他的慧眼察看世人。<cite>詩篇 11:4 下</cite></p>
+        </div>
+        <p style="text-align:center;font-weight:900;color:var(--red);font-size:24px;line-height:1.3">↓　祂說話、統治、察看、前來　↓</p>
+        <div class="box" style="border:2.5px solid var(--ink)"><p class="kick">地：祂的腳凳，也是給人住的地方</p>
+          <p class="vs sm" style="margin-top:6px">天是我的座位；地是我的腳凳。<cite>以賽亞書 66:1</cite></p>
+          <p class="vs sm" style="margin-top:8px">天，是耶和華的天；地，他卻給了世人。<cite>詩篇 115:16</cite></p>
+        </div>
+      </div>
+      <div class="stack ctr" style="--g:18px">
+        <p class="aq" style="font-size:22px">地，是天上發出的智慧審判真正實行的地方——一種帶來醫治的審判。<span class="by">賴特｜大意</span></p>
+        <p class="vs">我住在至高至聖的所在，也與心靈痛悔謙卑的人<mark>同居</mark>……<cite>以賽亞書 57:15</cite></p>
+        <p class="mg">最高的那一位，<br>住在最低的人那裡。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：把天與地的關係收成一張圖：天是寶座，地是腳凳，神住在謙卑的人那裡。</p>
+    <p><span class="nk nk-say">說</span>「天是什麼？是神的寶座。詩篇 103 篇：耶和華在天上立定寶座，他的權柄統管萬有。詩篇 11 篇：他的慧眼察看世人。」</p>
+    <p><span class="nk nk-say">說</span>「地是什麼？以賽亞書 66 章說，地是祂的腳凳；詩篇 115 篇說，地，祂給了世人，是給人住的地方。中間的箭頭往下：祂說話、統治、察看、前來。」</p>
+    <p><span class="nk nk-say">說</span>「這張圖也會提醒我們。傳道書說：『神在天上，你在地下，所以你的言語要寡少。』在祂面前要謙卑。申命記也說，天和天上的天、地和地上所有的，都屬耶和華，祂卻單單喜悅以色列的列祖，揀選了他們。作者說，這個揀選，是為了讓整個世界得到好處。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，地就是天上發出的智慧審判真正實行的地方，而且是一種帶來醫治的審判。」</p>
+    <p><span class="nk nk-say">說</span>「我最喜歡的是以賽亞書 57 章：『我住在至高至聖的所在，也與心靈痛悔謙卑的人同居。』最高的那一位，住在最低的人那裡。」</p>
+    <p><span class="nk nk-go">轉場</span>「你有沒有發現，這張圖的箭頭都往同一個方向？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；詩 103:19 省略小字「原文是國」，賽 66:1 只引「天是我的座位；地是我的腳凳」，賽 57:15 只引中間一句。作者在這裡連續引了十幾處經文，沒有標章節；分享者對上的另外幾處是申 4:39（或書 2:11）、詩 99:1、申 26:15、傳 5:2、申 10:14–15。「我最喜歡的」請照自己的感受改。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="二 方向幾乎總是單向：從天到地">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">二｜神來審判，萬物唱歌</span><span class="src">方向</span></header>
+    <h2 class="ttl">方向幾乎總是單向：從天到地<small>那位住在天上的主，對大地做了什麼？</small></h2>
+    <div class="g4" style="gap:12px">
+      <div class="nc"><h3 style="font-size:23px">↓ 擁有</h3><p>都屬耶和華｜詩 24:1</p></div>
+      <div class="nc"><h3 style="font-size:23px">↓ 統治</h3><p>權柄統管萬有｜詩 103:19</p></div>
+      <div class="nc"><h3 style="font-size:23px">↓ 察看</h3><p>慧眼察看世人｜詩 11:4</p></div>
+      <div class="nc"><h3 style="font-size:23px">↓ 知道</h3><p>無處可以藏身｜耶 23:24</p></div>
+      <div class="nc"><h3 style="font-size:23px">↓ 充滿</h3><p>榮光充滿全地｜賽 6:3</p></div>
+      <div class="nc"><h3 style="font-size:23px">↓ 喜悅</h3><p>喜悅所造的｜詩 104:31</p></div>
+      <div class="nc hot"><h3 style="font-size:23px">↓ 導正</h3><p>要來審判全地｜詩 96:13</p></div>
+      <div class="nc hot"><h3 style="font-size:23px">↓ 呼召</h3><p>歸向耶和華｜賽 55:7</p></div>
+    </div>
+    <div class="cols grow" style="--c:1.5fr 1fr;--g:30px;align-items:center">
+      <p class="aq" style="font-size:24px">這一切，不是為了讓人離開大地、上天堂去；是為了讓滿有智慧人類的大地，照著創造主的心意欣欣向榮。<span class="by">賴特｜大意</span></p>
+      <p class="mg">八件事，都是祂往這裡來。<br>沒有一件是祂在等我們上去。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：看見舊約裡天與地的動態，幾乎都是從天到地。</p>
+    <p><span class="nk nk-say">說</span>「作者說，有一點再怎麼強調都不為過：天與地之間的動態，幾乎總是單向的，從天到地。」</p>
+    <p><span class="nk nk-say">說</span>「那位住在天上的主，對大地做了什麼？祂擁有大地、統治大地、察看大地、知道地上的一切，用慈愛與榮耀充滿大地、喜悅自己所造的。祂應許要導正一切，也呼召地上的人歸向祂。」</p>
+    <p><span class="nk nk-say">說</span>「這一切，不是為了讓人離開大地、上天堂去，是為了讓大地，還有住在上面的人，照著創造主的心意欣欣向榮。八件事，都是祂往這裡來，沒有一件是祂在等我們上去。」</p>
+    <p><span class="nk nk-go">轉場</span>「有人會說：等一下，摩西和以利亞不是上去了嗎？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>八個動詞出自作者的一長句話；每一項配的經文是分享者從前面幾頁對回來的。作者用的是「幾乎總是」，不是「絕對」，講的時候也保留這個分寸。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="二 那麼，摩西和以利亞呢？">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">二｜神來審判，萬物唱歌</span><span class="src">回到開場的問題</span></header>
+    <h2 class="ttl">那麼，摩西和以利亞呢？<small>他們「上去」了，故事卻沒有停在上面</small></h2>
+    <div class="rvbox grow" style="justify-content:center">
+      <div class="g2">
+        <div class="nc lg rv" data-h="點開：摩西"><div class="rv-c stack" style="--g:10px"><h3>摩西</h3><p>↑ 上山，四十晝夜<span class="tiny">（出 24:18）</span></p><p><b class="red">↓ 下山，建造會幕</b></p><p class="vs sm">又當為我造聖所，使我可以住在他們中間。<cite>出埃及記 25:8</cite></p></div></div>
+        <div class="nc lg rv" data-h="點開：以利亞"><div class="rv-c stack" style="--g:10px"><h3>以利亞</h3><p>↑ 乘旋風升天<span class="tiny">（王下 2:11）</span></p><p><b class="red">↓ 還要再來，預告主的日子</b></p><p class="vs sm">我必差遣先知以利亞到你們那裡去。<cite>瑪拉基書 4:5</cite></p></div></div>
+      </div>
+      <div class="rv-ctl"><button class="btn pri rv-next">下一個</button><button class="btn rv-all">全部打開</button></div>
+    </div>
+    <div class="cols" style="--c:1.5fr 1fr;--g:30px;align-items:center">
+      <p class="aq" style="font-size:22px">經文沒有一點暗示，說故事的目標是要大家跟著他們，從地上「畢業」。<span class="by">賴特｜大意</span></p>
+      <p class="mg">上去，是為了下來。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：回答開場的問題：兩個「上去」的例子，最後都指向神來。</p>
+    <p><span class="nk nk-say">說</span>按「下一個」打開第一張：「摩西上山四十晝夜。他上去做什麼？領受會幕的樣式。然後他下山，建造會幕。神說：『又當為我造聖所，使我可以住在他們中間。』上山，是為了讓神住下來。」</p>
+    <p><span class="nk nk-say">說</span>「開場的時候我們把摩西當成『上天堂』的例子。現在你看，方向整個反過來了。」</p>
+    <p><span class="nk nk-say">說</span>再打開第二張：「以利亞乘旋風升天。故事結束了嗎？沒有。瑪拉基說：『我必差遣先知以利亞到你們那裡去。』他還要再來，預告主的日子。耶穌說以利亞已經來了，指的是施洗約翰。」</p>
+    <p><span class="nk nk-say">說</span>「所以作者說，經文沒有一點暗示，說故事的目標是要大家跟著他們，從地上『畢業』。他們上去，是為了下來；故事的目標，是讓創造主完成祂在地上開始的工作。」</p>
+    <p><span class="nk nk-go">轉場</span>「好，第二站。我們來談『審判』。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；瑪 4:5 只引後半句。耶穌的印證見太 11:14、17:11–13（作者只說「獲得耶穌親口印證」，章節是分享者對的）。12 月 27 日成人主日學剛讀過列王紀下第 2 章，有來的人可以接得上。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="討論站 2：聽到「審判」的時候" id="d2">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">討論站 2</span><span class="src">大家一起</span></header>
+    <div class="stn grow">
+      <div class="stack" style="--g:18px">
+        <p class="kick">聽到「審判」的時候</p>
+        <p class="qq">聽到「神要來審判」，你的第一個感覺是害怕、沒感覺，還是期待？如果審判是「把歪掉的扶正」，你最想看見哪一件事被扶正？</p>
+        <div class="fu rvbox">
+          <div class="rv" data-h="追問 1（點開）"><span class="rv-c"><b>追問 1</b>世界上，誰會最盼望審判快點來？為什麼？</span></div>
+          <div class="rv" data-h="追問 2（點開）"><span class="rv-c"><b>追問 2</b>如果我自己也有一部分是「歪掉的」，這還是好消息嗎？</span></div>
+        </div>
+      </div>
+      <div class="stack" style="--g:18px">
+        <div class="timer" data-min="8"><span class="tm-h">討論時間</span><span class="tm-d">08:00</span><div class="row"><button class="btn pri tm-go">開始</button><button class="btn" data-add="-1">−1 分</button><button class="btn" data-add="1">＋1 分</button><button class="btn tm-reset">重來</button></div></div>
+        <div class="sticky p"><span class="h">分享時的提醒</span>談一件事，不點名某個人。<br>自己的傷，不用在這裡說。</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 8 分鐘｜這頁要做到：讓大家用新的眼光說出對「審判」的感覺，以及盼望什麼被導正。</p>
+    <p><span class="nk nk-say">說</span>「第二站。聽到『神要來審判』，你的第一個感覺是害怕、沒感覺，還是期待？如果審判是把歪掉的扶正，你最想看見哪一件事被扶正？先安靜想 30 秒。」按「開始」計時。</p>
+    <p><span class="nk nk-say">說</span>「有兩個提醒：談一件事，不點名某個人；自己的傷，不用在這裡說。」</p>
+    <p><span class="nk nk-stop">停</span>安靜 30 秒，再開口。</p>
+    <p><span class="nk nk-ask">問</span>「先簡單舉手就好：害怕的？沒感覺的？期待的？」不舉也可以。「有沒有人想說說看，你最想看見哪一件事被扶正？」</p>
+    <p><span class="nk nk-say">說</span>冷場的時候，點開追問 1：「世界上，誰會最盼望審判快點來？為什麼？」例如被冤枉的人、被欺壓的人、戰爭裡的平民。</p>
+    <p><span class="nk nk-say">說</span>討論偏向「別人」的時候，再點開追問 2：「如果我自己也有一部分是歪掉的，這還是好消息嗎？」先不急著回答，下一頁會講。</p>
+    <p><span class="nk nk-warn">注意</span>談到社會或政治的事，用「哪一件事」來談，不批評某個政黨或人物，也不要求任何人表態。</p>
+    <p><span class="nk nk-warn">注意</span>這一題可能碰到受欺壓、受虐、被性騷擾的經驗，或有人說出不想活的念頭。不要在全場追問，先謝謝他；會後單獨關心，並照教會的流程告訴牧者。113 保護專線、1925 安心專線，都是 24 小時。</p>
+    <p><span class="nk nk-stop">停</span>時間到或討論告一段落，就翻下一頁收尾。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="討論站 2 之後：同一位審判者，三種聲音">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">討論站 2</span></header>
+    <h2 class="ttl">同一位審判者，三種聲音</h2>
+    <div class="g3 grow">
+      <div class="nc lg"><p class="kick">受欺壓的人聽見</p><h3 style="font-size:27px">「終於有人替我伸冤。」</h3></div>
+      <div class="nc lg"><p class="kick">欺壓人的人聽見</p><h3 style="font-size:27px">「我沒有地方可以躲。」</h3></div>
+      <div class="nc lg hot"><p class="kick">以賽亞聽見（賽 6 章）</p><h3 style="font-size:27px">先是「我滅亡了」，<br>後來是<br>「你的罪惡就赦免了」。</h3></div>
+    </div>
+    <div class="cols" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <p class="vs sm">「看哪，這炭沾了你的嘴，你的罪孽便除掉，你的罪惡就赦免了。」<cite>以賽亞書 6:7</cite></p>
+      <p class="mg">神沒有丟掉他。祂潔淨他，然後差遣他。<br>被扶正，也是一種恩典。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：收第二站：審判對受欺壓的人、欺壓人的人、我們自己，各是什麼消息。</p>
+    <p><span class="nk nk-say">說</span>「同一位審判者，不同的人聽見不同的聲音。受欺壓的人聽見：終於有人替我伸冤。欺壓人的人聽見：我沒有地方可以躲。」</p>
+    <p><span class="nk nk-say">說</span>「剛才有人說害怕，有人說期待，這兩種感覺都有道理。看你站在哪裡，也看你今天帶著什麼進來。」</p>
+    <p><span class="nk nk-say">說</span>「那我們呢？我們常常兩邊都有份。所以我很喜歡以賽亞的故事。他看見神的榮光，先說『我滅亡了』；可是撒拉弗拿紅炭沾他的嘴，說：『你的罪孽便除掉，你的罪惡就赦免了。』」</p>
+    <p><span class="nk nk-say">說</span>「神沒有丟掉他。祂潔淨他，然後差遣他。所以被扶正，也是一種恩典。」</p>
+    <p><span class="nk nk-go">轉場</span>「神要來把一切導正。那祂來了，要住在哪裡？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>這一頁是分享者的整理。作者在這一章引了賽 6 章的頌歌，也提到先知緊接著察覺自己與百姓的罪；紅炭與赦免（6:6–8）是分享者往下補的，不是作者的論證。</p>
+  </aside>
+</section>
+
+<section class="slide chap" data-title="三 扉頁：聖殿，天與地交會的地方" data-skip="1" id="s3">
+  <div class="page">
+    <p class="chap-n">參</p>
+    <div class="chap-b">
+      <p class="kick">《上帝的歸家》第 2 章 ⦁ 第三段</p>
+      <h2 class="chap-t">聖殿：天與地交會的地方</h2>
+      <p class="chap-s">「神果真住在地上嗎？」</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>榮光充滿聖殿的那一天</li><li>所羅門問了一個好問題</li><li>神先來，人才上去朝見</li></ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：預告第三段。</p>
+    <p><span class="nk nk-say">說</span>「第三段：聖殿，天與地交會的地方。我們去看聖殿落成那一天，聽所羅門問一個好問題：神果真住在地上嗎？」</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="三 經文：列王紀上 8:10–11">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">三｜聖殿：天與地交會的地方</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="kick">聖殿落成的那一天</p>
+        <p class="vs" style="font-size:33px"><sup>10</sup>祭司從聖所出來的時候，有雲充滿耶和華的殿；<sup>11</sup>甚至祭司不能站立供職，因為耶和華的榮光<mark>充滿了殿</mark>。<cite>列王紀上 8:10–11</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <p class="mg">又是「充滿」。和會幕那一幕一模一樣<br>（出 40:34–35）：人站不住了，神住進來。</p>
+        <div class="box"><h3>聖殿是什麼？</h3><p class="small">天與地交會的地方；整個受造界的<b>小型運作模型</b>。<span class="tiny">（賴特｜大意）</span></p></div>
+        <p class="mg r">「起初，神創造天地。」<br>聖殿把天和地，放在同一個屋簷下。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：看見聖殿落成的重點：不是建築，是神的榮光住進來。</p>
+    <p><span class="nk nk-say">說</span>「聖殿落成那一天，發生什麼事？我們讀列王紀上 8 章 10、11 節。」讀。「又是『充滿』，和出埃及記最後會幕那一幕一模一樣：人站不住了，神住進來。」</p>
+    <p><span class="nk nk-say">說</span>「想像一下那個場面：蓋了這麼多年，祭司把約櫃抬進至聖所，走出來，正準備開始工作，結果雲充滿了整個殿，沒有人能站在那裡。那一天的主角不是所羅門，不是祭司，是神自己。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，聖殿是天與地交會的地方，是整個受造界的小型運作模型。聖經第一句說『起初，神創造天地』；聖殿就像把天和地放在同一個屋簷下。」</p>
+    <p><span class="nk nk-go">轉場</span>「可是，蓋聖殿的所羅門，自己心裡也有一個問號。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）。王上 8:11 和出 40:34 的「充滿」也是 מָלֵא，和第一段五節經文同字根；兩處的主詞都是「耶和華的榮光」。「同一個屋簷下」是分享者的說法。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="三 經文：列王紀上 8:27">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">三｜聖殿：天與地交會的地方</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.1fr 1.2fr;--g:30px">
+      <div class="vsg">
+        <p class="kick">所羅門的獻殿禱告</p>
+        <p class="vs" style="font-size:33px">「神果真<mark>住在地上</mark>嗎？看哪，天和天上的天尚且不足你居住的，何況我所建的這殿呢？<cite>列王紀上 8:27</cite></p>
+      </div>
+      <div class="rvbox" style="justify-content:center">
+        <p class="kick">作者聽見三次回答</p>
+        <div class="nc rv" data-h="點開：一開始"><div class="rv-c"><h3>1　好像是「不可能」</h3><p style="font-size:20px">連天都裝不下祂，何況一間房子。</p></div></div>
+        <div class="nc rv" data-h="點開：禱告下去"><div class="rv-c"><h3>2　變成「是的」</h3><p style="font-size:20px">祂把自己的「名」放在這裡（8:29）：<br>祂的同在、品格與身分。</p></div></div>
+        <div class="nc hot rv" data-h="點開：到了約翰福音"><div class="rv-c"><h3>3　更斬釘截鐵的「是的」</h3><p class="vs sm">道成了肉身，<mark>住在我們中間</mark>……<cite>約翰福音 1:14</cite></p></div></div>
+        <div class="rv-ctl"><button class="btn pri rv-next">下一個</button><button class="btn rv-all">全部打開</button></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：從所羅門的問題，一路聽到約翰福音的回答。這是今天講到耶穌的地方，慢一點。</p>
+    <p><span class="nk nk-say">說</span>「所羅門在獻殿的禱告裡問：『神果真住在地上嗎？看哪，天和天上的天尚且不足你居住的，何況我所建的這殿呢？』」</p>
+    <p><span class="nk nk-ask">問</span>「如果是你，你會怎麼回答他？」停 5 秒。</p>
+    <p><span class="nk nk-say">說</span>逐一點開。「作者聽見三次回答。一開始，好像是『不可能』：連天都裝不下祂，何況一間房子。」</p>
+    <p><span class="nk nk-say">說</span>「可是禱告下去，變成『是的』：神把自己的名放在這裡。『名』的意思是祂的同在、品格與身分。所以以色列人知道可以在哪裡呼求祂，連以後被擄到遠方，也可以向著這殿禱告，神會垂聽、會赦免。」</p>
+    <p><span class="nk nk-say">說</span>「作者提醒，所羅門的禱告很長，把以後會遇到的各種難處都講了。可是從頭到尾，他沒有求過一件事：讓我們離開這裡，到天上去。他求的是：求你在天上垂聽，在這裡赦免我們、幫助我們。」</p>
+    <p><span class="nk nk-say">說</span>「到了約翰福音，同一個問題，回答更斬釘截鐵：是的。『道成了肉身，住在我們中間。』神真的住在地上了，就在耶穌裡面。」</p>
+    <p><span class="nk nk-stop">停</span>停一下，讓這句話沉一沉。</p>
+    <p><span class="nk nk-go">轉場</span>「神先來了，接下來才輪到人做一件事。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；8:27 的下引號在禱告結束才出現，約 1:14 只引前兩句。約 1:14「住」的原文 ἐσκήνωσεν 字面是「支搭帳幕」，作者在這一章後面也用了這個說法（道成了肉身，在我們中間支搭帳幕）。被擄之地的禱告見王上 8:46–50。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="三 先是神來，人才上去朝見">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">三｜聖殿：天與地交會的地方</span><span class="src">順序</span></header>
+    <h2 class="ttl">先是神來，人才上去朝見</h2>
+    <div class="cols grow" style="--c:1.1fr 1.1fr;--g:34px;align-items:center">
+      <div class="stack" style="--g:18px">
+        <p class="vs">有一件事，我曾求耶和華，我仍要尋求：就是一生一世住在耶和華的殿中，瞻仰他的榮美，在他的殿裡求問。<cite>詩篇 27:4</cite></p>
+        <p class="aq" style="font-size:22px">重點不是給人一個逃離塵世、像天堂的空間；是慶祝上帝在此地、在人間與祂的子民同在。<span class="by">賴特｜大意</span></p>
+      </div>
+      <div class="stack" style="--g:16px">
+        <ol class="lst" style="--g:14px">
+          <li><b>1</b><span><b>神來</b>，住在祂的子民中間</span></li>
+          <li><b>2</b><span><b>人來</b>朝見祂、瞻仰祂、求問祂</span></li>
+          <li><b>3</b><span><b>人被裝備</b>，成為祂的代理人，回到生活裡結果子</span></li>
+        </ol>
+        <p class="mg">來教會，不是逃離禮拜一。<br>是為了禮拜一得著裝備。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：看清楚順序：神先來，人才朝見，然後被差回生活裡。</p>
+    <p><span class="nk nk-say">說</span>「詩篇 27 篇說：『有一件事，我曾求耶和華，我仍要尋求：就是一生一世住在耶和華的殿中，瞻仰他的榮美，在他的殿裡求問。』這不是人往神那裡去嗎？對，但是順序很重要。」</p>
+    <p><span class="nk nk-say">說</span>「第一，神來，住在祂的子民中間。第二，人來朝見祂、瞻仰祂、求問祂。第三，人被裝備，成為祂的代理人，回到生活裡結果子。」</p>
+    <p><span class="nk nk-say">說</span>「所以朝見神，不是我們很努力爬上去，終於見到祂。是祂先搬來住，門打開了，說：進來吧。」</p>
+    <p><span class="nk nk-say">說</span>「所以作者說，重點不是給人一個逃離塵世、像天堂的空間，是慶祝神在此地、在人間與祂的子民同在。來教會，不是逃離禮拜一，是為了禮拜一得著裝備。」</p>
+    <p><span class="nk nk-go">轉場</span>「作者最後把聖殿的意思，收成兩個詞。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>上次最後的練習留了詩 23:6「我且要住在耶和華的殿中，直到永遠」，問大家這節怎麼讀。可以用這一頁接回去：人能住在耶和華的殿中，是因為神先來住在那裡。這個連結是分享者做的，作者在這一章只談到詩 27:4。眉批「禮拜一」也是分享者的話。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="三 遠大於世界，也住在世界裡" data-skip="1">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">三｜聖殿：天與地交會的地方</span><span class="src">兩個詞</span></header>
+    <h2 class="ttl">祂遠大於世界，也住在世界裡</h2>
+    <div class="cols grow" style="--c:1.05fr 1fr;--g:34px;align-items:center">
+      <div class="circle2">
+        <div class="cc"><p class="kk">超越性</p><h3>遠大於<br>這個世界</h3><p class="en">transcendence</p></div>
+        <div class="cc"><p class="kk">內在性</p><h3>就住在<br>這個世界裡</h3><p class="en">immanence</p></div>
+      </div>
+      <div class="stack" style="--g:18px">
+        <p class="aq" style="font-size:24px">連天也裝不下上帝。然而出於恩典、出於立約的憐憫，祂竟然屈尊，住在聖殿裡，側耳聽以色列的禱告。<span class="by">賴特｜大意</span></p>
+        <p class="mg">只有左邊，就變成伊比鳩魯的神：不管我們。<br>只有右邊，世界就被當成神了。<br>聖殿把兩個圈放在一起。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 1.5 分鐘｜這頁要做到：認識兩個神學名詞，並看見聖殿把兩件事放在一起。</p>
+    <p><span class="nk nk-say">說</span>「後來的思想家用兩個詞來說這件事。超越性：神遠大於這個世界，和受造的世界完全不同。內在性：神就住在這個世界裡，豐盛而鮮活。」</p>
+    <p><span class="nk nk-say">說</span>「只有左邊，就變成伊比鳩魯的神，不管我們。只有右邊，世界就被當成神了。聖殿把兩個圈放在一起。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，連天也裝不下神。然而出於恩典，出於立約的憐憫，祂竟然屈尊住在聖殿裡，側耳聽以色列的禱告。」</p>
+    <p><span class="nk nk-go">轉場</span>「不過，聖殿還不是終點。它指向一件更大的事。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「超越性」「內在性」是作者提到的詞；兩邊各自的偏差（自然神論一類、泛神論）是分享者的整理。趕時間可以跳過這頁，直接說轉場那一句。</p>
+  </aside>
+</section>
+
+<section class="slide chap" data-title="四 扉頁：祂的榮光還要充滿" data-skip="1" id="s4">
+  <div class="page">
+    <p class="chap-n">肆</p>
+    <div class="chap-b">
+      <p class="kick">《上帝的歸家》第 2 章 ⦁ 第四段</p>
+      <h2 class="chap-t">祂的榮光還要充滿</h2>
+      <p class="chap-s">四個意想不到的地方</p>
+      <ul class="chap-k"><li class="h">這一段會看到</li><li>同一句應許，出現四次</li><li>「好像水充滿洋海一般」</li><li>一位替困苦人伸冤的王</li></ul>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 30 秒｜這頁要做到：預告第四段。</p>
+    <p><span class="nk nk-say">說</span>「最後一段：祂的榮光還要充滿。同一句應許，在舊約四個意想不到的地方出現。我們會看到『好像水充滿洋海一般』，也會遇見一位替困苦人伸冤的王。」</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 同一句應許，出現四次">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">四個地方</span></header>
+    <h2 class="ttl">同一句應許，出現四次<small>都在你想不到的時候</small></h2>
+    <div class="g4">
+      <div class="nc"><span class="no">賽 11</span><h3>暴力的世代裡，<br>一位王的異象</h3><p class="vs sm" style="font-size:20px;border:0;padding:0">認識耶和華的知識<br>要<mark>充滿遍地</mark></p></div>
+      <div class="nc"><span class="no">哈 2</span><h3>責備惡人的<br>「有禍了」中間</h3><p class="vs sm" style="font-size:20px;border:0;padding:0">認識耶和華榮耀的<br>知識要<mark>充滿遍地</mark></p></div>
+      <div class="nc"><span class="no">民 14</span><h3>百姓想回埃及的<br>那一天</h3><p class="vs sm" style="font-size:20px;border:0;padding:0"><mark>遍地</mark>要被我的榮耀<mark>充滿</mark></p></div>
+      <div class="nc"><span class="no">詩 72</span><h3>求王行公義的<br>那首禱告</h3><p class="vs sm" style="font-size:20px;border:0;padding:0">願他的榮耀<mark>充滿全地</mark></p></div>
+    </div>
+    <div class="cols grow" style="--c:1.45fr 1fr;--g:32px;align-items:center">
+      <p class="aq" style="font-size:25px">大地雖然已經滿了耶和華的榮耀，終將以一種嶄新的方式，被上帝的同在、知識與榮耀充滿。<span class="by">賴特｜大意</span></p>
+      <p class="mg">沒有一次是在<br>風平浪靜的時候說的。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：先看全貌：同一句應許出現四次，而且都在不容易的時候。</p>
+    <p><span class="nk nk-say">說</span>「聖殿裡的榮光指向一件更大的事。作者說，大地雖然已經滿了耶和華的榮耀，終將以一種嶄新的方式，被神的同在、知識與榮耀充滿。」</p>
+    <p><span class="nk nk-say">說</span>「這句應許在舊約出現四次，都在你想不到的時候。以賽亞書 11 章，在暴力的世代裡，一位王的異象。哈巴谷書 2 章，在責備惡人的『有禍了』中間。民數記 14 章，百姓想回埃及的那一天。詩篇 72 篇，為王求公義的禱告。」</p>
+    <p><span class="nk nk-say">說</span>「『嶄新的方式』是什麼意思？我的理解是：現在榮光已經在，只是常常被邪惡和敗壞遮住，不是每個人都看得見。將來，是每個角落都看得見、都認得祂。」</p>
+    <p><span class="nk nk-say">說</span>「沒有一次是在風平浪靜的時候說的。我們一處一處看。」</p>
+    <p><span class="nk nk-go">轉場</span>「先看以賽亞書。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「我的理解是」那一段是分享者的解釋，不是作者的話。四處經文是作者選的；「四次」指作者在這一章談的四處，不是說全舊約只有四處。四處的「充滿」原文都是 מָלֵא 的動詞，是同一條線。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 先知看見的將來：刀變成犁頭">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">新標點和合本</span></header>
+    <h2 class="ttl">先知看見的將來：刀變成犁頭</h2>
+    <div class="cols grow" style="--c:1.2fr 1fr;--g:30px">
+      <div class="stack ctr" style="--g:18px">
+        <p class="vs" style="font-size:27px">他們要將<mark>刀打成犁頭</mark>，把槍打成鐮刀。這國不舉刀攻擊那國；他們也不再學習戰事。<cite>以賽亞書 2:4 下</cite></p>
+        <p class="vs">人人都要坐在自己葡萄樹下和無花果樹下，<mark>無人驚嚇</mark>。<cite>彌迦書 4:4 上</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:14px">
+        <div class="box"><p class="kick">以賽亞書的三步</p>
+          <ul class="lst small" style="--g:8px;margin-top:8px">
+            <li><b>2</b><span>神在列國中施行審判，戰爭止息</span></li>
+            <li><b>9</b><span>「有一嬰孩為我們而生」：一位王坐大衛的寶座，「和平的君」</span></li>
+            <li><b>11</b><span>兩條線合在一起：這位王帶著神的靈，按公義審判</span></li>
+          </ul>
+        </div>
+        <p class="mg">又是「審判」。這一次它的結果，<br>是武器變成農具，沒有人再害怕。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：看見先知盼望的將來很具體：沒有戰爭、沒有驚嚇，由一位王帶來。</p>
+    <p><span class="nk nk-say">說</span>「要讀以賽亞書 11 章，作者說先看前面兩章。第 2 章：『他們要將刀打成犁頭，把槍打成鐮刀。這國不舉刀攻擊那國；他們也不再學習戰事。』彌迦書幾乎一模一樣，還多一句：人人都要坐在自己葡萄樹下和無花果樹下，無人驚嚇。」</p>
+    <p><span class="nk nk-say">說</span>「這個畫面很平凡：有一棵自己的樹，可以坐在下面休息，不用擔心有人來搶、來打。對一個常常打仗的小國家來說，這就是最大的夢想。」</p>
+    <p><span class="nk nk-say">說</span>「以賽亞書有三步。第 2 章，神在列國中施行審判，戰爭止息。第 9 章，『有一嬰孩為我們而生』，聖誕節剛過，這一節大家應該還記得：一位王要坐大衛的寶座，祂叫『和平的君』。第 11 章，兩條線合在一起：這位王帶著神的靈，按公義審判。」</p>
+    <p><span class="nk nk-say">說</span>「注意，這裡又是『審判』。這一次它的結果，是武器變成農具，沒有人再害怕。」</p>
+    <p><span class="nk nk-go">轉場</span>「現在來讀第 11 章。」</p>
+    <p><span class="nk nk-warn">注意</span>有人可能提到正在發生的戰爭。可以一起難過、一起求神來，不要把任何一方直接對號入座。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）。賽 2:2–4 和彌 4:1–3 幾乎完全平行，4:4「無人驚嚇」是彌迦多的。賽 2 章沒有直接提到君王；作者的理由是：耶和華在這裡做的，和賽 11 章、詩 72 篇那位王做的是同一件事。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 經文：以賽亞書 11:6–9">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.25fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="vs" style="font-size:31px"><sup>6</sup>豺狼必與綿羊羔同居，豹子與山羊羔同臥……<sup>9</sup>在我聖山的遍處，這一切都不傷人，不害物；因為<mark>認識耶和華的知識</mark>要充滿遍地，好像<mark>水充滿洋海</mark>一般。<cite>以賽亞書 11:6、9</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:14px">
+        <p class="mg">水怎麼「充滿」洋海？<br>水本來就是海啊。</p>
+        <div class="box" style="padding:12px 18px"><p class="small"><b>和合本兩個「充滿」，原文是兩個字</b></p>
+          <p class="small" style="margin-top:6px"><span lang="he" dir="rtl" style="font-family:var(--f-lat);font-size:25px">מָלְאָה</span>　充滿遍地</p>
+          <p class="small"><span lang="he" dir="rtl" style="font-family:var(--f-lat);font-size:25px">מְכַסִּים</span>　水<b>覆蓋</b>洋海</p></div>
+        <p class="aq" style="font-size:21px">這幅畫說的是豐盛而徹底：神聖的榮耀湧流進整個受造界，每一個部分都認識祂、回應祂，為祂歡欣。<span class="by">賴特｜大意</span></p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：看懂「好像水充滿洋海」：徹底的充滿，帶來真正的認識與和平。</p>
+    <p><span class="nk nk-say">說</span>「我們一起讀。」讀 11 章 6 節和 9 節。「豺狼和綿羊羔住在一起，沒有誰再傷害誰。為什麼？因為認識耶和華的知識要充滿遍地，好像水充滿洋海一般。」</p>
+    <p><span class="nk nk-ask">問</span>「水怎麼『充滿』洋海？水本來就是海啊。」讓大家想一下。</p>
+    <p><span class="nk nk-say">說</span>「這裡要講一下和合本。中文是兩個『充滿』，原文其實是兩個字。前面充滿遍地，是今天一直在看的那個字；後面水充滿洋海，原文是『覆蓋』：像水覆蓋整片海。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，這幅畫講的是豐盛而徹底：神聖的榮耀湧流進整個受造界，每一個部分都認識祂、回應祂，為祂歡欣。打個比方，就是找不到一塊乾的地方。」</p>
+    <p><span class="nk nk-say">說</span>「而且這裡的『認識』，不是多知道一些資料，是知道祂是誰，然後照祂的品格來生活。所以豺狼不再吃羊羔。」</p>
+    <p><span class="nk nk-say">說</span>「請注意順序。不是大家先變乖，神才來；是這位王來了，認識神的知識滿了，大家才停止互相傷害。」</p>
+    <p><span class="nk nk-go">轉場</span>「同一句話，哈巴谷把它用在一個很不一樣的地方。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版），6 節只引前半。原文：賽 11:9 כַּמַּיִם לַיָּם מְכַסִּים，哈 2:14 יְכַסּוּ עַל־יָם，動詞都是 כסה（覆蓋）；英文譯本多譯 as the waters cover the sea。這是和合本與原文有出入、值得點明的地方，由分享者補充。作者另外提到，賽 65:17–25 的「新天新地」再講一次這個異象，焦點放在耶路撒冷。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「遍地」的原文 אֶרֶץ 也可以指「這片土地」。作者和多數譯本讀成全地；民 14:21、詩 72:19 都寫「全」地（כָּל־הָאָרֶץ），意思很清楚。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 經文：哈巴谷書 2:12–14">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.3fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="vs" style="font-size:33px"><sup>12</sup>以人血建城、以罪孽立邑的有禍了！……<sup>14</sup>認識耶和華<mark>榮耀</mark>的知識要充滿遍地，好像水充滿洋海一般。<cite>哈巴谷書 2:12、14</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <p class="kick">比以賽亞書多了兩個字：「榮耀」</p>
+        <div class="box"><p class="small">住過會幕、住過聖殿的那個榮耀，有一天要<b>充滿全地</b>，一切受造物都認識它、照著它活。<span class="tiny">（賴特｜大意）</span></p></div>
+        <p class="mg">先知看見的是血、是罪孽。<br>他沒有假裝沒看見；<br>他緊緊抓住這一句應許。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：看見哈巴谷在最黑暗的地方，抓住同一句應許。</p>
+    <p><span class="nk nk-say">說</span>「哈巴谷面對的是什麼？『以人血建城、以罪孽立邑的有禍了！』有人用別人的血蓋自己的城。講完這個，他突然說：認識耶和華榮耀的知識要充滿遍地，好像水充滿洋海一般。」</p>
+    <p><span class="nk nk-say">說</span>「他比以賽亞書多了兩個字：榮耀。作者說，就是住過會幕、住過聖殿的那個榮耀，有一天要充滿全地，一切受造物都認識它、照著它活。」</p>
+    <p><span class="nk nk-say">說</span>「先知看見的是血，是罪孽。他沒有假裝沒看見，他緊緊抓住這一句應許。」</p>
+    <p><span class="nk nk-say">說</span>「有時候我們手上也只有壞消息。哈巴谷教我們的，不是要很樂觀，是在把壞消息講清楚以後，再把神的應許講一次。」</p>
+    <p><span class="nk nk-go">轉場</span>「再往前翻，這句話還出現在一個更糟的日子。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；省略第 13 節：「眾民所勞碌得來的被火焚燒，列國由勞乏而得的歸於虛空，不都是出於萬軍之耶和華嗎？」作者說，先知彷彿從別的、更歡樂的異象裡「借」了這句應許。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 最糟的一天，最大的應許">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">民數記 13–14</span></header>
+    <h2 class="ttl">最糟的一天，最大的應許</h2>
+    <div class="tline" style="--n:4">
+      <div class="ev"><p style="font-size:19px"><b>探子回來</b><br>十個說：「我們不能上去攻擊那民……」<br>迦勒和約書亞說：「有耶和華與我們同在，不要怕他們！」</p></div>
+      <div class="ev bad"><p style="font-size:19px"><b>百姓說</b><br>「我們不如立一個首領回埃及去吧！」</p></div>
+      <div class="ev"><p style="font-size:19px"><b>摩西代求</b><br>「耶和華不輕易發怒，並有豐盛的慈愛……」</p></div>
+      <div class="ev"><p style="font-size:19px"><b>神回答</b><br>赦免；但那一代不得進去。<br>然後，祂起了一個誓——</p></div>
+    </div>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:30px;align-items:center">
+      <p class="vs" style="font-size:34px">然我指著我的永生起誓，<mark>遍地要被我的榮耀充滿</mark>。<cite>民數記 14:21</cite></p>
+      <div class="stack" style="--g:12px">
+        <p class="mg">百姓擔心進不進得去一塊地。<br>神說的是<b>全地</b>。</p>
+        <p class="aq" style="font-size:20px">悖逆與邪惡，絕對攔不住上帝更大的旨意。<span class="by">賴特｜大意</span></p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：聽懂民數記 14 章的故事：在百姓最悖逆的一天，神起誓要充滿全地。</p>
+    <p><span class="nk nk-say">說</span>「民數記 13、14 章。以色列人快到應許之地了，派十二個探子去看。回來以後，十個說：我們不能上去，那裡的人太強壯。只有迦勒和約書亞說：有耶和華與我們同在，不要怕他們。」</p>
+    <p><span class="nk nk-say">說</span>「百姓哭了一整夜，說：『我們不如立一個首領回埃及去吧！』神的榮光顯現，這一次不是祝福，是警告。摩西為他們代求，用神自己說過的話求祂：『耶和華不輕易發怒，並有豐盛的慈愛。』」</p>
+    <p><span class="nk nk-say">說</span>「神回答：我赦免他們。那一代人不得進去。然後，祂起了一個誓。我們一起讀：『然我指著我的永生起誓，遍地要被我的榮耀充滿。』」</p>
+    <p><span class="nk nk-say">說</span>「百姓擔心的是進不進得去一塊地，神說的是全地。作者說，悖逆與邪惡，絕對攔不住神更大的旨意。不是說百姓的悖逆沒關係，是說它擋不住。」</p>
+    <p><span class="nk nk-say">說</span>「作者還說，帶他們進應許之地，其實只是一小步。神真正要做的，是讓住在那頂會幕裡的榮耀，有一天住滿整個世界。」</p>
+    <p><span class="nk nk-go">轉場</span>「最後一處，也是最溫柔的一處：詩篇 72 篇。」</p>
+    <p><span class="nk nk-warn">注意</span>有人可能問「神叫以色列人去佔別人的地，公平嗎」。這是很認真的問題，這一章沒有處理，不要三言兩語帶過。可以說：「這題值得另外找時間好好談，也可以請教牧者。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；引句出自民 13:31、14:9、14:4、14:18、14:21。14:21 原文是「遍地要被耶和華的榮耀充滿」（כְבוֹד־יְהוָה），和合本因為是神自己說話，譯成「我的榮耀」。「十個」是十二人減去迦勒與約書亞，經文沒有直接寫數字。「慈愛」又是 chesed，和第一段詩 33:5 同一個字。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 經文：詩篇 72 篇">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">新標點和合本</span></header>
+    <div class="cols grow" style="--c:1.35fr 1fr;--g:30px">
+      <div class="vsg">
+        <p class="vs" style="font-size:29px"><sup>12</sup>因為，<mark>窮乏人呼求的時候，他要搭救</mark>；沒有人幫助的困苦人，他也要搭救。……<sup>14</sup>他要救贖他們脫離欺壓和強暴；他們的血在他眼中看為寶貴。<cite>詩篇 72:12、14</cite></p>
+        <p class="vs" style="font-size:29px"><sup>19</sup>……願他的榮耀<mark>充滿全地</mark>！阿們！阿們！<cite>詩篇 72:19 下</cite></p>
+      </div>
+      <div class="stack ctr" style="--g:16px">
+        <p class="mg">萬國都來服他。<br>不是因為他打贏了，是因為<br><b>他搭救了沒有人幫助的人。</b></p>
+        <div class="box"><h3>榮耀怎麼充滿全地？</h3><p class="small">藉著一位王：他替困苦人伸冤，壓碎那欺壓人的。這就是前面那些應許應驗的方式。<span class="tiny">（賴特｜大意）</span></p></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2.5 分鐘｜這頁要做到：看見「榮耀充滿全地」和「替困苦人伸冤」是同一個禱告。</p>
+    <p><span class="nk nk-say">說</span>「詩篇 72 篇是為王禱告的詩，盼望一位照著神的心意作王的人。我們一起讀 12 節和 14 節。」全體一起讀。</p>
+    <p><span class="nk nk-say">說</span>「這位王，萬國都來服他。為什麼？不是因為他打贏了，是因為他搭救了沒有人幫助的人。窮乏人的血，在他眼中看為寶貴。」</p>
+    <p><span class="nk nk-say">說</span>「作者說，這首詩讓人想到所羅門。所羅門蓋了聖殿，讓神的榮耀住進來；這首詩裡的王，向弱勢的人施行公義和憐憫，讓神的榮耀充滿全地。一個是小的，一個是大的。」</p>
+    <p><span class="nk nk-say">說</span>「然後這首詩的最後，唱出今天的主題：『願他的榮耀充滿全地！阿們！阿們！』」</p>
+    <p><span class="nk nk-ask">問</span>「所以神的榮耀會怎麼充滿全地？」讓大家想一下。</p>
+    <p><span class="nk nk-say">說</span>「作者說，藉著一位王：他替困苦人伸冤，壓碎那欺壓人的。這就是前面那些應許應驗的方式。榮耀和公義，在這首詩裡是同一個禱告。我們讀這首詩，會想到耶穌；後面幾章，作者會講祂怎麼來。」</p>
+    <p><span class="nk nk-go">轉場</span>「現在，把今天看過的三個『充滿』放在一起。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；12–14 節省略 13 節。詩題是「所羅門的詩」（liShelomoh，可以是「所羅門的」或「獻給所羅門的」），也是詩篇卷二的最後一首。「會想到耶穌」是分享者的話；作者在這一章只說這些應許要透過將來那位君王應驗，第 5 章才講四福音。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 殿被充滿，是為了全地被充滿">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">小型模型</span></header>
+    <h2 class="ttl">殿被充滿，是為了全地被充滿</h2>
+    <div class="cols grow" style="--c:.62fr 40px .95fr 40px 1.55fr;--g:10px;align-items:center">
+      <div class="box" style="text-align:center;padding:16px 12px"><p class="kick">會幕</p><p class="vs sm" style="border:0;padding:0;margin-top:6px;font-size:19px">榮光就<mark>充滿</mark>了帳幕<cite>出 40:34</cite></p></div>
+      <p class="vsx" style="font-size:40px">→</p>
+      <div class="box" style="text-align:center;padding:42px 14px"><p class="kick">聖殿</p><p class="vs" style="border:0;padding:0;margin-top:6px">榮光<mark>充滿</mark>了殿<cite>王上 8:11</cite></p></div>
+      <p class="vsx" style="font-size:40px">→</p>
+      <div class="box" style="text-align:center;padding:84px 18px;border:2.5px solid var(--red);background:var(--note)"><p class="kick">全地</p><p class="vs" style="border:0;padding:0;margin-top:6px;font-size:36px">榮耀<mark>充滿</mark>全地<cite>民 14:21；詩 72:19</cite></p></div>
+    </div>
+    <div class="cols" style="--c:1.6fr 1fr;--g:30px;align-items:center">
+      <p class="aq" style="font-size:23px">上帝在聖殿中所做的，正是指向祂打算在整個受造界中、為整個受造界所做的事。<span class="by">賴特｜大意</span></p>
+      <p class="mg">同一個字，越來越大。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：把今天的主線收成一張圖：會幕、聖殿、全地，同一個「充滿」。</p>
+    <p><span class="nk nk-say">說</span>「我們今天只追一個字。會幕：榮光就充滿了帳幕。聖殿：榮光充滿了殿。全地：榮耀充滿全地。原文都是同一個字，越來越大。」</p>
+    <p><span class="nk nk-say">說</span>「所以作者說，聖殿是一個小模型。神在聖殿中所做的，正是指向祂打算在整個受造界中、為整個受造界所做的事。殿被充滿，是為了全地被充滿。」</p>
+    <p><span class="nk nk-go">轉場</span>「作者在這一章最後，把這幅圖收成四點。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>圖是分享者畫的。三處的「充滿」原文都是 מָלֵא，主詞都是「耶和華的榮光／榮耀」（同一個詞 כָּבוֹד，和合本有時譯「榮光」，有時譯「榮耀」）。第三格的字句是濃縮，原句見前面幾頁。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="四 作者收成四點">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">四｜祂的榮光還要充滿</span><span class="src">小結</span></header>
+    <h2 class="ttl">作者收成四點</h2>
+    <div class="rvbox grow" style="justify-content:center">
+      <div class="g2" style="gap:14px 18px">
+        <div class="nc rv" data-h="點開：第一"><div class="rv-c"><h3 style="font-size:23px"><span class="red">1</span>　是神來，不是我們去</h3><p style="font-size:20px;margin-top:6px">祂要充滿整個受造界，讓各式各樣的受造物都認識祂。</p></div></div>
+        <div class="nc rv" data-h="點開：第二"><div class="rv-c"><h3 style="font-size:23px"><span class="red">2</span>　這個世界本來是好的</h3><p style="font-size:20px;margin-top:6px">神要除去的是敗壞和死亡。藍本是耶穌的復活。</p></div></div>
+        <div class="nc rv" data-h="點開：第三"><div class="rv-c"><h3 style="font-size:23px"><span class="red">3</span>　形狀像聖殿</h3><p style="font-size:20px;margin-top:6px">會幕和聖殿指向全地；新約說，耶穌的身體就是殿。</p></div></div>
+        <div class="nc rv" data-h="點開：第四"><div class="rv-c"><h3 style="font-size:23px"><span class="red">4</span>　神藉著人來做</h3><p style="font-size:20px;margin-top:6px">照神形像造的男女、亞倫、所羅門，和那位要來的王。</p></div></div>
+      </div>
+      <div class="rv-ctl"><button class="btn pri rv-next">下一個</button><button class="btn rv-all">全部打開</button></div>
+    </div>
+    <div class="cols" style="--c:1.3fr 1fr;--g:30px;align-items:center">
+      <p class="vs sm">但基督已經從死裡復活，成為睡了之人<mark>初熟的果子</mark>。<cite>哥林多前書 15:20</cite></p>
+      <p class="mg">第四點和我們有關：<br>神做這件大事，一直都用人。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：用四點收住這一章，並把第四點接到下一站討論。</p>
+    <p><span class="nk nk-say">說</span>逐一點開。「第一，是神來，不是我們去。祂要充滿整個受造界，讓各式各樣的受造物都認識祂。岩石、兔子、星星怎麼認識神？作者沒有說死。他提醒我們，詩篇早就說過，一切活物都仰望神按時給牠們食物。」</p>
+    <p><span class="nk nk-say">說</span>「作者還說，很多人第一次聽到這件事會很驚訝，就像亞伯拉罕和撒拉聽到自己要生孩子一樣，覺得怎麼可能。保羅引用以賽亞書 11 章以後，稱神是『使人有盼望的神』。」</p>
+    <p><span class="nk nk-say">說</span>「第二，這個世界本來是好的。神要除去的，是敗壞和死亡。藍本就是耶穌的復活：祂的身體從墳墓裡復活，永不再死。保羅說祂是初熟的果子，後面還有。」</p>
+    <p><span class="nk nk-say">說</span>「第三，這些應許的形狀像聖殿。會幕和聖殿指向全地；新約說，耶穌的身體就是殿。所以作者說，耶穌在最後的日子裡一直把焦點放在耶路撒冷的聖殿，不是偶然的。」</p>
+    <p><span class="nk nk-say">說</span>「第四，神藉著人來做。照神形像造的男女、祭司亞倫、所羅門，最後是那位要來的王。神做這件大事，一直都用人。」</p>
+    <p><span class="nk nk-go">轉場</span>「第四點和我們有關。最後一站，就來談這個。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>四點的順序照書上。「耶穌的身體就是殿」見約 2:19–21；林前 15:20 是分享者配的經文，作者只說新創造以耶穌的復活為藍本。「沒有說死」指作者的一句括號說明（無論這對岩石、兔子、樹木或星辰究竟是什麼意思）；活物仰望神賜食物，見詩 104:27、145:15（章節是分享者對的）。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="討論站 3：榮耀與公義" id="d3">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">討論站 3</span><span class="src">大家一起</span></header>
+    <div class="stn grow">
+      <div class="stack" style="--g:18px">
+        <p class="kick">榮耀與公義</p>
+        <p class="qq">在詩篇 72 篇，「榮耀充滿全地」和「替困苦人伸冤」是同一個禱告。在你的學校、職場或家附近，哪裡如果多一點公義和憐憫，別人會更容易看見神？</p>
+        <div class="fu rvbox">
+          <div class="rv" data-h="追問 1（點開）"><span class="rv-c"><b>追問 1</b>那個地方，誰是「沒有人幫助的人」？</span></div>
+          <div class="rv" data-h="追問 2（點開）"><span class="rv-c"><b>追問 2</b>神藉著人做事。在你現在的位置上，可以做的一小步是什麼？</span></div>
+        </div>
+      </div>
+      <div class="stack" style="--g:18px">
+        <div class="timer" data-min="8"><span class="tm-h">討論時間</span><span class="tm-d">08:00</span><div class="row"><button class="btn pri tm-go">開始</button><button class="btn" data-add="-1">−1 分</button><button class="btn" data-add="1">＋1 分</button><button class="btn tm-reset">重來</button></div></div>
+        <div class="sticky"><span class="h">怎麼參與</span>說一個具體的地方就好，<br>不用現在就有解決辦法。</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 8 分鐘｜這頁要做到：把「榮耀充滿全地」接到一個具體的地方、一小步。</p>
+    <p><span class="nk nk-say">說</span>「最後一站。在詩篇 72 篇，『榮耀充滿全地』和『替困苦人伸冤』是同一個禱告。在你的學校、職場或家附近，哪裡如果多一點公義和憐憫，別人會更容易看見神？先安靜想 30 秒。」按「開始」計時。</p>
+    <p><span class="nk nk-stop">停</span>安靜 30 秒，再開口。</p>
+    <p><span class="nk nk-ask">問</span>「有沒有人想說一個地方？說一個具體的地方就好，不用現在就有解決辦法。」有人回應時，先重述，再問「那個地方，誰是『沒有人幫助的人』？」（追問 1）</p>
+    <p><span class="nk nk-say">說</span>冷場的時候，講者先說自己的例子，例如實驗室、學校、公司裡常被忽略的人。</p>
+    <p><span class="nk nk-say">說</span>最後兩分鐘點開追問 2：「神藉著人做事。在你現在的位置上，可以做的一小步是什麼？」</p>
+    <p><span class="nk nk-warn">注意</span>不要讓討論變成「我們要靠自己把神的國建起來」。是神要充滿全地，我們有份。有人覺得自己什麼都做不了，可以說：「看見，也是一小步。」也提醒大家：說到某個需要幫助的人時，不要說出名字和細節。</p>
+    <p><span class="nk nk-stop">停</span>時間到或討論告一段落，就翻下一頁收尾。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>這一站是分享者依作者的第四點和詩篇 72 篇設計的；應用是全書第二部（第 11–14 章）的內容。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="討論站 3 之後：一首還沒奏完的曲子">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">討論站 3</span></header>
+    <div class="cols grow" style="--c:1.25fr 1fr;--g:36px">
+      <div class="stack ctr" style="--g:20px">
+        <p class="big-q" style="font-size:40px">舊約的盼望，<br>像<span class="r">一首還沒奏完的曲子。</span></p>
+        <div class="box dash"><p class="kick">常聽到的說法</p><p class="small"><span style="color:var(--mute);text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2.5px">舊約講神來到地上；新約倒過來，講人怎麼上天堂。</span></p></div>
+        <p class="aq" style="font-size:24px">新約宣告：舊約的應許已經、正在、也必將，藉著耶穌與聖靈應驗。<span class="by">賴特｜大意</span></p>
+      </div>
+      <div class="stack ctr" style="--g:18px">
+        <p class="vs">神的應許，不論有多少，<br><mark>在基督都是是的</mark>。<cite>哥林多後書 1:20 上</cite></p>
+        <p class="mg"><b>已經</b>：道成了肉身，住在我們中間。<br><b>正在</b>：聖靈住在我們裡面。<br><b>必將</b>：祂的榮耀要充滿全地。</p>
+        <p class="mg r">曲子沒有換。我們活在中間的樂章。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1.5 分鐘｜這頁要做到：收第三站，也收這一章：新約沒有換方向，是接著把舊約的應許奏完。</p>
+    <p><span class="nk nk-say">說</span>「謝謝大家。這一章的結尾，作者用了一個很美的比喻：舊約的盼望，像一首還沒奏完的曲子。」</p>
+    <p><span class="nk nk-say">說</span>「我們常聽到一種說法：舊約講神來到地上；新約倒過來，講人怎麼上天堂。作者說這完全錯了。新約宣告的是：舊約的應許已經、正在、也必將，藉著耶穌與聖靈應驗。保羅說：『神的應許，不論有多少，在基督都是是的。』」</p>
+    <p><span class="nk nk-say">說</span>「你有沒有聽過一首歌，停在一個還沒結束的音上，讓人很想聽到下一句？舊約就停在那裡。新約一打開，接的就是那個音。」</p>
+    <p><span class="nk nk-say">說</span>「已經：道成了肉身，住在我們中間。正在：聖靈住在我們裡面。必將：祂的榮耀要充滿全地。曲子沒有換，我們活在中間的樂章，剛才講的那一小步，也在這首曲子裡。」</p>
+    <p><span class="nk nk-go">轉場</span>「不過曲子走到這裡，接下來有一段很悲傷的旋律。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>經文照新標點和合本（神版）；林後 1:20 是分享者配的，作者在這裡沒有引。「尚未奏完的樂曲」「終止式」是作者的比喻；「中間的樂章」和「已經、正在、必將」各配的一句，是分享者的整理。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="下一章預告：榮耀離開了" data-skip="1">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">預告</span><span class="src">下一步</span></header>
+    <h2 class="ttl">可是，榮耀離開了</h2>
+    <div class="cols grow" style="--c:1.25fr 1fr;--g:34px">
+      <div class="stack ctr" style="--g:18px">
+        <p class="vs" style="font-size:28px">耶和華的榮耀從殿的門檻那裡<mark>出去</mark>……<cite>以西結書 10:18</cite></p>
+        <p class="aq" style="font-size:24px">聖殿被毀，上帝離開了家。那麼，祂對以色列、對整個受造界的應許，會怎麼樣呢？<span class="by">賴特｜大意</span></p>
+      </div>
+      <div class="stack ctr" style="--g:14px">
+        <div class="nc"><h3>第 3 章</h3><p style="font-size:19px">創造與聖殿：榮耀前來居住</p></div>
+        <div class="nc hot"><h3>第 4 章</h3><p style="font-size:19px">離去與歸回的榮耀</p></div>
+        <p class="mg">書名叫「歸家」，<br>是因為祂曾經離開過。</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>約 1 分鐘｜這頁要做到：預告後面兩章：榮耀離開，又應許回來。</p>
+    <p><span class="nk nk-say">說</span>「後來聖殿被毀了。以西結看見耶和華的榮耀從殿的門檻那裡出去。作者說，神離開了家。那麼，祂對以色列、對整個受造界的應許，會怎麼樣呢？」</p>
+    <p><span class="nk nk-say">說</span>「這就是後面的內容。第 3 章，創造與聖殿：榮耀前來居住。第 4 章，離去與歸回的榮耀。書名叫『歸家』，是因為祂曾經離開過。」</p>
+    <p><span class="nk nk-go">轉場</span>「回到我們自己：這一週可以做什麼？」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>結 10:18 是分享者配的經文（作者只說「榮耀離去了；上帝離開了家」）；榮耀回來的異象在結 43:1–5。「歸家是因為離開過」是分享者的說法。第 3、4 章的章名依手邊中譯稿的目錄。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="回到生活：三個操練" id="act">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">回到生活</span><span class="src">這一週</span></header>
+    <h2 class="ttl">這一週，試三件小事</h2>
+    <div class="g3 grow">
+      <div class="nc lg"><span class="no">1</span><h3>出門前，說一句</h3><p>「他的榮光充滿全地。」然後說出今天要去的地方：實驗室、辦公室、醫院、家。</p></div>
+      <div class="nc lg"><span class="no">2</span><h3>看新聞，求一句</h3><p>看到不公平的事，先別急著滑過去。用詩篇 96 篇禱告：求祢來，按公義審判世界。</p></div>
+      <div class="nc lg"><span class="no">3</span><h3>找一個人，做一件</h3><p>想一想，身邊誰是「沒有人幫助的」？替他做一件小事。</p></div>
+    </div>
+    <p class="mg" style="align-self:center;font-size:21px">第一件練習「已經充滿」，第二件練習「還要充滿」，第三件練習「神藉著人」。</p>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：給大家三件這一週做得到的小事。</p>
+    <p><span class="nk nk-say">說</span>「三件小事。第一，出門前說一句：『他的榮光充滿全地。』然後說出今天要去的地方，實驗室、辦公室、醫院、家。」</p>
+    <p><span class="nk nk-say">說</span>「第二，看新聞的時候求一句。看到不公平的事，先別急著滑過去，用詩篇 96 篇禱告：求祢來，按公義審判世界。」</p>
+    <p><span class="nk nk-say">說</span>「第三，找一個人，做一件事。身邊誰是『沒有人幫助的』？替他做一件小事，不用讓別人知道。」</p>
+    <p><span class="nk nk-say">說</span>「我自己想先試的是……」講者先說自己會挑哪一件，用一個真實的小例子，大家比較敢跟上。</p>
+    <p><span class="nk nk-say">說</span>「第一件練習『已經充滿』，第二件練習『還要充滿』，第三件練習『神藉著人』。不用三件都做，挑一件。」</p>
+    <p><span class="nk nk-go">轉場</span>「想讀經文的人，我也準備了一張清單。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>「我自己想先試的是……」請分享者填自己的話，這裡沒有代擬。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>三個操練是分享者設計的，不是書中的。第二件的禱告是改寫詩 96:13，不是經文引文。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="回到生活：五節經文，一天一節">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">回到生活</span><span class="src">點一下打勾</span></header>
+    <h2 class="ttl">五節「充滿」，一天一節<small>讀完回來打個勾</small></h2>
+    <div class="cols grow" style="--c:1.5fr 1fr;--g:30px;align-items:center">
+      <div class="stack" style="--g:9px">
+        <button class="chk" aria-pressed="false" style="padding:9px 16px"><span class="bx"></span><span><b>第一天　以賽亞書 6:1–8</b>榮光充滿的時候，以賽亞先看見什麼？</span></button>
+        <button class="chk" aria-pressed="false" style="padding:9px 16px"><span class="bx"></span><span><b>第二天　詩篇 33:1–5</b>今天在哪裡看見祂的慈愛？</span></button>
+        <button class="chk" aria-pressed="false" style="padding:9px 16px"><span class="bx"></span><span><b>第三天　以賽亞書 11:1–9</b>這位王怎麼審判？</span></button>
+        <button class="chk" aria-pressed="false" style="padding:9px 16px"><span class="bx"></span><span><b>第四天　哈巴谷書 2:12–14</b>哪一件事讓我很想放棄盼望？</span></button>
+        <button class="chk" aria-pressed="false" style="padding:9px 16px"><span class="bx"></span><span><b>第五天　詩篇 72:12–19</b>我可以為誰這樣禱告？</span></button>
+      </div>
+      <div class="stack" style="--g:16px">
+        <p class="mg">讀的時候只找一個字：<br>「充滿」。</p>
+        <div class="sticky"><span class="h">試試看</span>五天讀完，你會從「已經充滿」<br>走到「還要充滿」。</div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1 分鐘｜這頁要做到：給想讀經的人一份五天的清單。</p>
+    <p><span class="nk nk-say">說</span>「五節『充滿』，一天一節，每天一個小問題。第一天，以賽亞書 6 章：榮光充滿的時候，以賽亞先看見什麼？第二天，詩篇 33 篇：今天在哪裡看見祂的慈愛？第三天，以賽亞書 11 章：這位王怎麼審判？第四天，哈巴谷書 2 章：哪一件事讓我很想放棄盼望？第五天，詩篇 72 篇：我可以為誰這樣禱告？」</p>
+    <p><span class="nk nk-say">說</span>「讀的時候只找一個字：充滿。五天讀完，你會從『已經充滿』走到『還要充滿』。」</p>
+    <p><span class="nk nk-go">轉場</span>「最後，用一句話收今天的內容。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>可以現場點方框示範，講者視窗裡也點得到。五段經文和小問題是分享者設計的。時間不夠，就請大家拍照帶回去。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="結語：今天的一句話">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">結語</span></header>
+    <div class="stack grow ctr" style="--g:26px;padding:0 30px">
+      <p class="kick">今天的一句話</p>
+      <p class="big-q" style="font-size:42px">祂的榮耀已經充滿全地，<br><span class="r">還要充滿全地。</span></p>
+      <p class="lead" style="font-family:var(--f-serif);line-height:1.65">這個世界不是神不在的地方；我們的盼望，也不是離開這裡。神要來，把歪掉的扶正，讓認識祂的知識充滿遍地，好像水充滿洋海一般。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 1 分鐘｜這頁要做到：用一句話收今天的內容。</p>
+    <p><span class="nk nk-say">說</span>「我們一起唸：祂的榮耀已經充滿全地，還要充滿全地。」</p>
+    <p><span class="nk nk-say">說</span>「這個世界不是神不在的地方；我們的盼望，也不是離開這裡。神要來，把歪掉的扶正，讓認識祂的知識充滿遍地，好像水充滿洋海一般。」</p>
+    <p><span class="nk nk-go">轉場</span>「我們一起禱告。」</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>這兩句是分享者依這一章的主張寫的結語，不是書中的原句。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="結語：同心禱告">
+  <div class="page lg">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">結語</span><span class="src">一起禱告</span></header>
+    <div class="cols grow" style="--c:1fr 240px;--g:30px;align-items:center">
+      <div class="prayer">
+        <p>親愛的天父：謝謝祢，祢的榮光充滿全地，祢的慈愛遍滿大地。祢沒有遠離我們。</p>
+        <p>求祢赦免我們：常常忘記祢就在這裡，也常常對別人的苦難視而不見。求祢潔淨我們，像潔淨以賽亞一樣。</p>
+        <p>主啊，求祢來，把歪掉的扶正。求祢搭救沒有人幫助的人，止息戰爭，安慰受傷的人。</p>
+        <p>也求祢使用我們，在我們的學校、職場和家裡，讓人看見祢的榮耀。</p>
+        <p>願認識祢的知識充滿遍地，好像水充滿洋海一般。奉主耶穌基督的名求，阿們。</p>
+      </div>
+      <p class="mg r">可以一起唸，<br>也可以在心裡跟著。</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm">約 2 分鐘｜這頁要做到：用禱告回應今天的內容。</p>
+    <p><span class="nk nk-say">說</span>「我們一起禱告。你可以跟著螢幕上的禱告一起唸，也可以在心裡跟著。」</p>
+    <p><span class="nk nk-fin">收尾</span>禱告後可以預告下一次的進度，並提醒：今天有任何放不下的問題，或是討論時想到難過的事，歡迎會後來聊。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>這篇禱告是替分享者擬的草稿，不是書中的；請照自己的話改。最後一段用的是賽 11:9 的句子。</p>
+  </aside>
+</section>
+
+<section class="slide" data-title="附錄：本章經文" data-skip="1">
+  <div class="page">
+    <header class="rh"><span>《上帝的歸家》第 2 章</span><span class="sec">附錄</span><span class="src">回家再讀</span></header>
+    <h2 class="ttl">本章經文，回家再讀一次</h2>
+    <div class="g2 grow small" style="gap:5px 34px;align-content:start;font-size:18px">
+      <p><b>賽 6:1–8</b>　榮光充滿全地；以賽亞蒙潔淨</p>
+      <p><b>詩 24:1、33:5、104 篇、119:64</b>　地已經被充滿</p>
+      <p><b>賽 55:6–11</b>　雨雪從天而降；神的話不徒然返回</p>
+      <p><b>詩 96 篇</b>　他來要審判全地，樹木歡呼</p>
+      <p><b>羅 8:18–30</b>　受造之物指望脫離敗壞的轄制</p>
+      <p><b>耶 23:23–24</b>　我豈不充滿天地嗎</p>
+      <p><b>詩 11:4、103:19、115:16；賽 66:1</b>　寶座與腳凳</p>
+      <p><b>賽 57:15</b>　與謙卑的人同居</p>
+      <p><b>出 24:15–18、25:8、40:34–35</b>　上山；會幕；榮光充滿</p>
+      <p><b>王下 2:11、瑪 4:5–6</b>　以利亞升天，還要再來</p>
+      <p><b>王上 8:10–13、27–30</b>　神果真住在地上嗎</p>
+      <p><b>詩 27:4、約 1:14、2:21</b>　住在殿中；道成肉身；身體為殿</p>
+      <p><b>賽 2:2–4、彌 4:1–5、賽 9:6–7</b>　刀打成犁頭；和平的君</p>
+      <p><b>賽 11:1–10、65:17–25</b>　認識耶和華的知識充滿遍地</p>
+      <p><b>哈 2:12–14</b>　認識耶和華榮耀的知識充滿遍地</p>
+      <p><b>民 14:1–23</b>　遍地要被我的榮耀充滿</p>
+      <p><b>詩 72 篇</b>　為困苦人伸冤；榮耀充滿全地</p>
+      <p><b>羅 15:12–13</b>　保羅引以賽亞書 11 章；使人有盼望的神</p>
+      <p class="tiny"><b>補充</b>　詩 73:24、但 12:2、賽 26:19、林前 15:20、林後 1:20、結 10:18、43:1–5</p>
+    </div>
+  </div>
+  <aside class="notes">
+    <p class="ntm"><span class="skip">時間不夠可略過</span>不用講｜這頁要做到：給想回家再讀的人一份經文清單。</p>
+    <p class="ntp"><span class="nk nk-prep">備課</span>清單依這一章提到的經文整理。有些地方作者只引經文、沒有標章節，章節是分享者對的。「補充」那一行，除了詩 73:24 是作者提到的以外，都是分享者另外用到的。</p>
+  </aside>
+</section>
+
+</div>
+</main>
+
+<nav class="bar" aria-label="簡報導覽">
+  <div class="prog"><span id="progFill"></span></div>
+  <button class="nb" id="prevBtn" aria-label="上一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M11 2 L4 8 L11 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="count"><b id="curN">1</b> / <span id="totN">44</span></span>
+  <button class="nb" id="nextBtn" aria-label="下一頁"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2 L12 8 L5 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <span class="bt" id="barTitle"></span>
+  <button class="nb" id="notesBtn" aria-pressed="false">講者備註 <kbd>N</kbd></button>
+  <button class="nb" id="pvBtn" aria-pressed="false">講者視窗 <kbd>P</kbd></button>
+  <button class="nb" id="fsBtn">全螢幕 <kbd>F</kbd></button>
+  <a class="nb" id="helpLink" href="https://hungshinlee.github.io/segullah/sunday-school/slides-guide.html" target="_blank" rel="noopener" title="投影片使用說明（另開分頁）">說明</a>
+</nav>
+<div class="notes-panel" id="notesPanel" hidden></div>
+
+<script>
+(function(){
+  /* ---------- deck ---------- */
+  var $=function(id){return document.getElementById(id);};
+  var deck=$('deck'), slides=[].slice.call(deck.querySelectorAll('.slide')), N=slides.length;
+  var mq=window.matchMedia('(max-width: 760px), (orientation: portrait) and (max-width: 1100px)');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cur=0, S=1;
+  slides.forEach(function(s,k){s.setAttribute('aria-label','第 '+(k+1)+' 頁：'+(s.dataset.title||''));var p=document.createElement('span');p.className='pg';p.setAttribute('aria-hidden','true');p.textContent='P.'+String(k+1).padStart(2,'0');s.appendChild(p);});
+  $('totN').textContent=N;
+
+  function fit(){
+    if(mq.matches){S=1;deck.style.removeProperty('--s');return;}
+    var r=deck.getBoundingClientRect();
+    S=Math.max(.1,Math.min(r.width/1280,r.height/720));
+    deck.style.setProperty('--s',S.toFixed(4));
+  }
+  function render(){
+    var stack=mq.matches;
+    slides.forEach(function(s,k){
+      s.classList.toggle('on',k===cur);s.classList.toggle('before',k<cur);s.classList.toggle('after',k>cur);
+      var hide=!stack&&k!==cur;s.inert=hide;
+      if(hide)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');
+    });
+    $('curN').textContent=cur+1;
+    $('barTitle').textContent=(slides[cur].dataset.title||'')+(slides[cur].dataset.skip?'　· 時間不夠可略過':'');
+    $('progFill').style.width=((cur+1)/N*100)+'%';
+    $('prevBtn').disabled=cur===0;$('nextBtn').disabled=cur===N-1;
+    var nt=slides[cur].querySelector('.notes');
+    $('notesPanel').innerHTML='<b>P.'+(cur+1)+'　'+(slides[cur].dataset.title||'')+'</b>'+(nt?nt.innerHTML:'');
+  }
+  function go(n){
+    cur=Math.max(0,Math.min(N-1,n));render();
+    try{history.replaceState(null,'','#p'+(cur+1));}catch(e){}
+  }
+  function jump(n){
+    if(mq.matches){slides[n].scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}else go(n);
+  }
+  function toggleNotes(){var p=$('notesPanel');p.hidden=!p.hidden;$('notesBtn').setAttribute('aria-pressed',String(!p.hidden));}
+  function toggleFs(){
+    try{
+      if(document.fullscreenElement){var x=document.exitFullscreen();if(x&&x.catch)x.catch(function(){});}
+      else if(document.documentElement.requestFullscreen){var y=document.documentElement.requestFullscreen();if(y&&y.catch)y.catch(function(){});}
+    }catch(e){}
+  }
+  if(!document.fullscreenEnabled)$('fsBtn').hidden=true;
+
+  $('prevBtn').addEventListener('click',function(){go(cur-1);});
+  $('nextBtn').addEventListener('click',function(){go(cur+1);});
+  $('notesBtn').addEventListener('click',toggleNotes);
+  $('fsBtn').addEventListener('click',toggleFs);
+  document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){jump(+b.dataset.go-1);});});
+
+  document.addEventListener('keydown',function(e){
+    if(mq.matches||e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;
+    var onBtn=t&&t.closest&&t.closest('button');
+    switch(e.key){
+      case 'ArrowRight':case 'PageDown':go(cur+1);e.preventDefault();break;
+      case 'ArrowLeft':case 'PageUp':go(cur-1);e.preventDefault();break;
+      case ' ':if(onBtn)return;go(e.shiftKey?cur-1:cur+1);e.preventDefault();break;
+      case 'Home':go(0);e.preventDefault();break;
+      case 'End':go(N-1);e.preventDefault();break;
+      case 'n':case 'N':toggleNotes();break;
+      case 'p':case 'P':openPresenter();break;
+      case 'f':case 'F':toggleFs();break;
+    }
+  });
+  var tx=null,ty=null;
+  deck.addEventListener('touchstart',function(e){if(mq.matches)return;var t=e.touches[0];tx=t.clientX;ty=t.clientY;},{passive:true});
+  deck.addEventListener('touchend',function(e){
+    if(mq.matches||tx===null)return;var t=e.changedTouches[0],dx=t.clientX-tx,dy=t.clientY-ty;tx=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)go(cur+(dx<0?1:-1));
+  },{passive:true});
+  window.addEventListener('resize',fit);
+  var onMode=function(){fit();render();};
+  if(mq.addEventListener)mq.addEventListener('change',onMode);else if(mq.addListener)mq.addListener(onMode);
+
+  /* ---------- reveal：逐條點開（通用：.rvbox 裡的 .rv；.rv-next 下一個、.rv-all 全部打開／收起） ---------- */
+  document.querySelectorAll('.rvbox').forEach(function(box){
+    var items=[].slice.call(box.querySelectorAll('.rv')), nx=box.querySelector('.rv-next'), all=box.querySelector('.rv-all');
+    var lab=nx?nx.textContent:'';
+    function show(it,on){it.classList.toggle('shown',on);it.setAttribute('aria-expanded',String(on));}
+    function left(){return items.filter(function(i){return !i.classList.contains('shown');});}
+    function upd(){var l=left().length;if(nx)nx.textContent=l?lab:'都打開了';if(all)all.textContent=l?'全部打開':'全部收起';}
+    items.forEach(function(it){
+      it.setAttribute('role','button');it.tabIndex=0;show(it,false);
+      it.addEventListener('click',function(){show(it,!it.classList.contains('shown'));upd();});
+      it.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();it.click();}});
+    });
+    if(nx)nx.addEventListener('click',function(){var l=left();if(l.length)show(l[0],true);upd();});
+    if(all)all.addEventListener('click',function(){var open=left().length>0;items.forEach(function(i){show(i,open);});upd();});
+    upd();
+  });
+
+  /* ---------- timer：討論站倒數（通用：.timer[data-min]；.tm-go 開始／暫停、.tm-reset 重來、[data-add] 加減分鐘） ---------- */
+  document.querySelectorAll('.timer').forEach(function(t){
+    var orig=(+t.dataset.min||10)*60, base=orig, rest=base, iv=0, last=0, d=t.querySelector('.tm-d'), goB=t.querySelector('.tm-go'), shown='';
+    function fmt(s){s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+    function show(){
+      var txt=fmt(rest);if(txt!==shown){d.textContent=txt;shown=txt;}
+      var lab=iv?'暫停':(rest>0&&rest<base?'繼續':'開始');if(goB.textContent!==lab)goB.textContent=lab;
+      t.classList.toggle('done',rest<=0);t.classList.toggle('low',rest>0&&rest<=60);
+    }
+    function stop(){if(iv){clearInterval(iv);iv=0;}}
+    function tick(){var n=Date.now();rest-=(n-last)/1000;last=n;if(rest<=0){rest=0;stop();}show();}
+    goB.addEventListener('click',function(){if(iv){tick();stop();}else{if(rest<=0)rest=base;last=Date.now();iv=setInterval(tick,250);}show();});
+    t.querySelector('.tm-reset').addEventListener('click',function(){stop();base=orig;rest=base;show();});
+    t.querySelectorAll('[data-add]').forEach(function(b){b.addEventListener('click',function(){
+      if(iv)tick();
+      var add=(+b.dataset.add)*60;rest=Math.max(0,rest+add);
+      if(add>0&&rest>base)base=rest;
+      show();
+    });});
+    show();
+  });
+
+  /* ---------- checklist：點一下打勾（通用：.chk） ---------- */
+  document.querySelectorAll('.chk').forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',String(c.getAttribute('aria-pressed')!=='true'));});});
+
+  /* ---------- presenter window ---------- */
+  /* 講者視窗（2026-10-25 加）：按 P 或導覽列的「講者視窗」，另開一個視窗放在筆電螢幕上（投影機設成延伸桌面）。
+     視窗裡有：投影中的這一頁（可以直接點按鈕、在格子裡打字，會傳到投影畫面）、下一頁預覽、講者備註、計時。
+     在任一個視窗翻頁，另一個會跟著翻。計時在第一次翻頁時自動開始。
+     這一段從 2026-10-18 主日學那一課的 deck.html 原樣複製，只改了 TALK_MIN。 */
+  var TALK_MIN=90; /* 聚會長度（分鐘）：剩 5 分鐘時計時變黃，超過變紅 */
+  var pv=null, pvCurDoc=null, pvNxDoc=null, pvShown=-1, pvMO=null, pvDue=0, pvIv=0;
+  var pvAcc=0, pvFrom=0, pvIdle=true, pvFs=20;
+  try{var pvFs0=+localStorage.getItem('deck-presenter-fs');if(pvFs0>=14&&pvFs0<=34)pvFs=pvFs0;}catch(e){}
+  var PV_CSS=[
+    '*,*::before,*::after{box-sizing:border-box}',
+    'html,body{height:100%;margin:0}',
+    'body{background:#17171F;color:#FFFDF6;font:16px/1.5 "PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}',
+    '[hidden]{display:none!important}',
+    'button{font:inherit;font-size:14px;font-weight:700;color:#FFFDF6;background:transparent;border:2px solid rgba(255,253,246,.35);height:34px;min-width:38px;padding:0 12px;cursor:pointer;flex:none}',
+    'button:hover:not(:disabled){border-color:#FFE047;color:#FFE047}',
+    'button:disabled{opacity:.3;cursor:default}',
+    'button:focus-visible{outline:3px solid #FFE047;outline-offset:2px}',
+    '#pvRoot{height:100%;display:flex;flex-direction:column}',
+    '.top{flex:none;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:2px solid rgba(255,253,246,.14);white-space:nowrap;min-width:0}',
+    '.pno{flex:none;font-size:22px;font-weight:900;font-variant-numeric:tabular-nums;min-width:4.4em;text-align:center}',
+    '.pno b{color:#FFE047}',
+    '.ttl{font-weight:700;font-size:17px;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:0 1 auto;padding-left:4px}',
+    '.skip{flex:none;background:#E5383B;color:#fff;font-weight:900;font-size:13px;padding:1px 8px;letter-spacing:.06em}',
+    '.sp{flex:1 1 0;min-width:8px}',
+    '.tm{flex:none;font:700 26px/1 ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}',
+    '.tm.warn{color:#FFE047}.tm.over{color:#FF6B6E}',
+    '.tmax{flex:none;color:rgba(255,253,246,.6);font-size:14px}',
+    '.clock{flex:none;color:rgba(255,253,246,.7);font-variant-numeric:tabular-nums;padding-left:12px;border-left:1px solid rgba(255,253,246,.25)}',
+    '.grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;padding:12px 16px 16px}',
+    '.col{display:flex;flex-direction:column;gap:8px;min-height:0;min-width:0}',
+    '.lab{flex:none;display:flex;align-items:center;gap:8px;min-height:28px;font-size:13px;font-weight:700;letter-spacing:.06em;color:rgba(255,253,246,.65);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',
+    '.lab button{height:28px;font-size:13px;padding:0 8px}',
+    '.box{position:relative;overflow:hidden;min-height:0}',
+    '.box iframe{position:absolute;left:0;top:0;width:1280px;height:720px;border:0;transform-origin:0 0;background:#FFFDF6}',
+    '.cur{flex:1}',
+    '.nxrow{flex:none;display:flex;gap:14px;align-items:stretch;margin-top:6px}',
+    '.nx{flex:none;width:48%;aspect-ratio:16/9;cursor:pointer;opacity:.9}',
+    '.nx:hover{opacity:1}',
+    '.nx iframe{pointer-events:none}',
+    '.end{position:absolute;inset:0;display:grid;place-items:center;border:2px dashed rgba(255,253,246,.3);background:#17171F;color:rgba(255,253,246,.6);font-weight:700}',
+    '.nxinfo{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px}',
+    '.nxt{font-weight:700;font-size:16px;line-height:1.45;color:rgba(255,253,246,.9)}',
+    '.navbig{margin-top:auto;display:flex;gap:10px}',
+    '.navbig button{flex:1;height:48px;font-size:16px}',
+    '.pvn{flex:1;min-height:0;overflow:auto;background:#FFFDF6;color:#17171F;padding:14px 18px;line-height:1.75;border-left:6px solid #FFE047}',
+    '.pvn .skip{display:inline-block;margin-right:8px;font-size:.7em;vertical-align:.12em}',
+    '.pvn .none{color:#555463}',
+    '.pvn p{margin:0}.pvn p+p{margin-top:.5em}',
+    '.pvn .ntm{font-weight:700;color:#555463}',
+    '.pvn .ntl{padding-left:1.2em}',
+    '.pvn .ntp{color:#555463;font-size:.92em}',
+    '.nk{display:inline-block;margin-right:8px;padding:0 6px;border:2px solid #17171F;font-size:.7em;font-weight:900;line-height:1.5;letter-spacing:.06em;vertical-align:.14em;white-space:nowrap;color:#17171F}',
+    '.nk-say{background:#D3E9FF}.nk-ask{background:#FFDCD8}.nk-stop{background:#FFE047}.nk-go,.nk-fin{background:#D8F0E3}.nk-prep{background:#ECEBF0}.nk-warn{background:#E5383B;color:#fff}',
+    '@media (max-width:900px){.grid{display:flex;flex-direction:column}.grid>.col:first-child{flex:none}.cur{flex:none;height:34vh}.grid>.col:last-child{flex:1}.nx{display:none}.tmax,.clock{display:none}}'
+  ].join('\n');
+  function pvHTML(){
+    var t=document.title.replace(/[<>&]/g,'');
+    return '<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>講者視窗｜'+t+'</title><style>'+PV_CSS+'</style></head><body><div id="pvRoot">'+
+      '<header class="top">'+
+        '<span class="pno"><b id="pvN">1</b> / '+N+'</span>'+
+        '<span class="ttl" id="pvTitle"></span><span class="skip" id="pvSkip" hidden>時間不夠可略過</span>'+
+        '<span class="sp"></span>'+
+        '<span class="tm" id="pvTime">00:00</span><span class="tmax">/ '+TALK_MIN+':00</span>'+
+        '<button id="pvPause">開始</button><button id="pvReset">歸零</button>'+
+        '<span class="clock" id="pvClock"></span>'+
+      '</header>'+
+      '<main class="grid">'+
+        '<section class="col"><div class="lab">投影中 · 這一頁的按鈕可以直接點，格子可以直接打字</div>'+
+          '<div class="box cur"><iframe id="pvCur" title="投影中的這一頁"></iframe></div>'+
+          '<div class="nxrow">'+
+            '<div class="box nx" id="pvNxBox" title="點一下翻到下一頁"><iframe id="pvNx" title="下一頁預覽" tabindex="-1"></iframe><div class="end" id="pvEnd" hidden>已經是最後一頁</div></div>'+
+            '<div class="nxinfo"><div class="lab">下一頁</div><div class="nxt" id="pvNxLab"></div>'+
+              '<div class="navbig"><button id="pvPrev">◀ 上一頁</button><button id="pvNext">下一頁 ▶</button></div></div>'+
+          '</div></section>'+
+        '<section class="col">'+
+          '<div class="lab">講者備註<span class="sp"></span><button id="pvSm" aria-label="備註字縮小">A−</button><button id="pvLg" aria-label="備註字放大">A＋</button></div>'+
+          '<div class="pvn" id="pvNotes"></div></section>'+
+      '</main></div></body></html>';
+  }
+  function pvAlive(){try{return !!(pv&&!pv.closed&&pv.document.getElementById('pvRoot'));}catch(e){return false;}}
+  function pvFrame(ifr){
+    var d=ifr.contentDocument, h='', defs=document.querySelector('svg.defs');
+    document.querySelectorAll('head style, head link[rel="stylesheet"]').forEach(function(n){h+=n.outerHTML;});
+    h+='<style>html,body{background:transparent!important}.deck{position:fixed;inset:0;--s:1}.slide{transition:none!important;box-shadow:none!important}</style>';
+    d.open();d.write('<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">'+h+'</head><body>'+(defs?defs.outerHTML:'')+'<div class="deck"></div></body></html>');d.close();
+    return d;
+  }
+  function pvFix(c,live){c.classList.add('on');c.classList.remove('before','after');c.removeAttribute('aria-hidden');if(live)c.removeAttribute('inert');else c.setAttribute('inert','');}
+  function pvVals(a,b){
+    var x=a.querySelectorAll('input,textarea,select'), y=b.querySelectorAll('input,textarea,select');
+    for(var i=0;i<x.length&&i<y.length;i++){y[i].value=x[i].value;if(x[i].type==='checkbox'||x[i].type==='radio')y[i].checked=x[i].checked;}
+  }
+  function pvPut(d,k,live){
+    var host=d.querySelector('.deck');if(!host)return;
+    host.textContent='';
+    if(k<0||k>=N)return;
+    var c=d.importNode(slides[k],true);pvVals(slides[k],c);pvFix(c,live);host.appendChild(c);
+  }
+  /* 把投影畫面上這一頁的變化（點了選項、蓋章、打字）同步到講者視窗，只改有變的地方，正在打字的格子不動 */
+  function pvPatch(a,b,d){
+    if(a.nodeType!==1){if(b.nodeValue!==a.nodeValue)b.nodeValue=a.nodeValue;return;}
+    var i,n,at=b.attributes;
+    for(i=at.length-1;i>=0;i--){n=at[i].name;if(!a.hasAttribute(n))b.removeAttribute(n);}
+    at=a.attributes;
+    for(i=0;i<at.length;i++){if(b.getAttribute(at[i].name)!==at[i].value)b.setAttribute(at[i].name,at[i].value);}
+    if(/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)){if(d.activeElement!==b&&b.value!==a.value)b.value=a.value;if(b.checked!==a.checked)b.checked=a.checked;}
+    var x=a.childNodes, y=b.childNodes, same=x.length===y.length;
+    for(i=0;same&&i<x.length;i++)if(x[i].nodeName!==y[i].nodeName)same=false;
+    if(same){for(i=0;i<x.length;i++)pvPatch(x[i],y[i],d);return;}
+    var ae=d.activeElement;if(ae&&ae!==d.body&&b.contains(ae))return;
+    var f=d.createDocumentFragment();for(i=0;i<x.length;i++)f.appendChild(d.importNode(x[i],true));
+    b.textContent='';b.appendChild(f);pvVals(a,b);
+  }
+  function pvSync(){
+    if(!pvAlive())return;
+    var d=pv.document, k=cur;
+    if(k!==pvShown){
+      if(pvShown>=0&&pvIdle){pvIdle=false;pvFrom=Date.now();}
+      pvShown=k;
+      pvPut(pvCurDoc,k,true);pvPut(pvNxDoc,k+1,false);
+      var s=slides[k], nt=s.querySelector('.notes'), el=d.getElementById('pvNotes');
+      d.getElementById('pvN').textContent=k+1;
+      d.getElementById('pvTitle').textContent=s.dataset.title||'';
+      d.getElementById('pvSkip').hidden=!s.dataset.skip;
+      d.getElementById('pvPrev').disabled=k===0;d.getElementById('pvNext').disabled=k===N-1;
+      d.getElementById('pvNxLab').textContent=k<N-1?'P.'+(k+2)+'　'+(slides[k+1].dataset.title||''):'（已經是最後一頁）';
+      d.getElementById('pvEnd').hidden=k<N-1;
+      el.innerHTML=nt&&nt.innerHTML.trim()?nt.innerHTML:'<span class="none">這一頁沒有備註。</span>';
+      el.scrollTop=0;
+      pvTick();
+    }else{
+      var root=pvCurDoc.querySelector('.deck > .slide');
+      if(root){pvPatch(slides[k],root,pvCurDoc);pvFix(root,true);}else pvPut(pvCurDoc,k,true);
+    }
+  }
+  function pvFit(){
+    if(!pvAlive())return;
+    var d=pv.document;
+    ['pvCur','pvNx'].forEach(function(id){
+      var f=d.getElementById(id), b=f.parentNode, w=b.clientWidth, h=b.clientHeight;
+      if(!w||!h)return;
+      var k=Math.min(w/1280,h/720);
+      f.style.transform='translate('+((w-1280*k)/2).toFixed(1)+'px,'+((h-720*k)/2).toFixed(1)+'px) scale('+k.toFixed(4)+')';
+    });
+  }
+  /* 在講者視窗裡點這一頁：找到投影畫面上同一個位置的元素，替它按一下 */
+  function pvTwin(t){
+    var root=pvCurDoc&&pvCurDoc.querySelector('.deck > .slide'), p=[], m=slides[cur], i;
+    if(!root||!t)return null;
+    while(t&&t!==root){var u=t.parentElement;if(!u)return null;p.unshift([].indexOf.call(u.children,t));t=u;}
+    if(t!==root)return null;
+    for(i=0;i<p.length&&m;i++)m=m.children[p[i]];
+    return m||null;
+  }
+  function pvClick(e){
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,label'))return;
+    e.preventDefault();
+    var m=pvTwin(t);if(!m)return;
+    if(typeof m.click==='function')m.click();else m.dispatchEvent(new MouseEvent('click',{bubbles:true,cancelable:true}));
+  }
+  function pvFwd(t){
+    var m=pvTwin(t);if(!m||!('value' in m)||m.value===t.value)return;
+    m.value=t.value;m.dispatchEvent(new Event('input',{bubbles:true}));
+  }
+  function pvKey(e){
+    if(e.altKey||e.ctrlKey||e.metaKey)return;
+    var t=e.target;
+    if(t&&t.closest&&t.closest('input,textarea,select,[contenteditable="true"]'))return;
+    var onBtn=t&&t.closest&&t.closest('button');
+    switch(e.key){
+      case 'ArrowRight':case 'PageDown':go(cur+1);e.preventDefault();break;
+      case 'ArrowLeft':case 'PageUp':go(cur-1);e.preventDefault();break;
+      case ' ':if(onBtn)return;go(e.shiftKey?cur-1:cur+1);e.preventDefault();break;
+      case 'Home':go(0);e.preventDefault();break;
+      case 'End':go(N-1);e.preventDefault();break;
+      case 'f':case 'F':pvFull();break;
+    }
+  }
+  function pvFull(){
+    try{
+      var d=pv.document;
+      if(d.fullscreenElement){var x=d.exitFullscreen();if(x&&x.catch)x.catch(function(){});}
+      else if(d.documentElement.requestFullscreen){var y=d.documentElement.requestFullscreen();if(y&&y.catch)y.catch(function(){});}
+    }catch(e){}
+  }
+  function pvMs(){return pvAcc+(pvFrom?Date.now()-pvFrom:0);}
+  function pvTick(){
+    if(!pvAlive()){if(pv)pvEnd();return;}
+    var d=pv.document, s=Math.floor(pvMs()/1000), m=Math.floor(s/60), el=d.getElementById('pvTime'), c=new Date();
+    el.textContent=String(m).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+    el.className='tm'+(m>=TALK_MIN?' over':m>=TALK_MIN-5?' warn':'');
+    d.getElementById('pvClock').textContent=String(c.getHours()).padStart(2,'0')+':'+String(c.getMinutes()).padStart(2,'0');
+    d.getElementById('pvPause').textContent=pvIdle?'開始':pvFrom?'暫停':'繼續';
+  }
+  function pvToggleTime(){
+    if(pvIdle){pvIdle=false;pvFrom=Date.now();}
+    else if(pvFrom){pvAcc+=Date.now()-pvFrom;pvFrom=0;}
+    else pvFrom=Date.now();
+    pvTick();
+  }
+  function pvResetTime(){pvAcc=0;pvFrom=0;pvIdle=true;pvTick();}
+  function pvSize(dl){
+    pvFs=Math.max(14,Math.min(34,pvFs+dl));
+    try{localStorage.setItem('deck-presenter-fs',String(pvFs));}catch(e){}
+    if(pvAlive())pv.document.getElementById('pvNotes').style.fontSize=pvFs+'px';
+  }
+  function pvSay(msg){
+    var bt=$('barTitle');bt.textContent=msg;
+    setTimeout(function(){if(bt.textContent===msg)render();},6000);
+  }
+  function pvEnd(){
+    if(pvMO){pvMO.disconnect();pvMO=null;}
+    if(pvIv){clearInterval(pvIv);pvIv=0;}
+    if(pvDue){clearTimeout(pvDue);pvDue=0;}
+    pv=null;pvCurDoc=pvNxDoc=null;pvShown=-1;
+    $('pvBtn').setAttribute('aria-pressed','false');
+  }
+  function pvBuild(w){
+    var d=w.document, g=function(id){return d.getElementById(id);};
+    d.open();d.write(pvHTML());d.close();
+    pv=w;pvShown=-1;
+    pvCurDoc=pvFrame(g('pvCur'));pvNxDoc=pvFrame(g('pvNx'));
+    g('pvPrev').addEventListener('click',function(){go(cur-1);});
+    g('pvNext').addEventListener('click',function(){go(cur+1);});
+    g('pvNxBox').addEventListener('click',function(){go(cur+1);});
+    g('pvPause').addEventListener('click',pvToggleTime);
+    g('pvReset').addEventListener('click',pvResetTime);
+    g('pvSm').addEventListener('click',function(){pvSize(-2);});
+    g('pvLg').addEventListener('click',function(){pvSize(2);});
+    d.addEventListener('keydown',pvKey);
+    pvCurDoc.addEventListener('keydown',pvKey);
+    pvCurDoc.addEventListener('click',pvClick,true);
+    pvCurDoc.addEventListener('input',function(e){if(!e.isComposing)pvFwd(e.target);});
+    pvCurDoc.addEventListener('compositionend',function(e){pvFwd(e.target);});
+    pvCurDoc.addEventListener('focusout',function(){setTimeout(pvSync,0);});
+    w.addEventListener('resize',pvFit);
+    pvSize(0);pvSync();pvFit();setTimeout(pvFit,150);
+    pvMO=new MutationObserver(function(){if(!pvDue)pvDue=setTimeout(function(){pvDue=0;pvSync();},40);});
+    pvMO.observe(deck,{subtree:true,childList:true,attributes:true,characterData:true});
+    pvIv=setInterval(pvTick,500);pvTick();
+    $('pvBtn').setAttribute('aria-pressed','true');
+    if(!$('notesPanel').hidden)toggleNotes();
+  }
+  function openPresenter(){
+    if(pvAlive()){try{pv.focus();}catch(e){}return;}
+    if(pv)pvEnd();
+    var w=null;
+    try{w=window.open('','','popup=yes,width=1200,height=760');}catch(e){}
+    if(!w){pvSay('講者視窗被瀏覽器擋住了：請允許這個網頁開彈出式視窗，再按一次 P');return;}
+    try{pvBuild(w);try{w.focus();}catch(e){}}
+    catch(e){try{w.close();}catch(x){}pvEnd();pvSay('這個瀏覽器開不了講者視窗，請改用 Chrome');}
+  }
+  $('pvBtn').addEventListener('click',openPresenter);
+  window.addEventListener('pagehide',function(){try{if(pv&&!pv.closed)pv.close();}catch(e){}});
+  /* ---------- end presenter window ---------- */
+
+  /* ---------- boot ---------- */
+  function fromHash(){var m=(location.hash||'').match(/^#p(\d+)$/);return m?Math.min(N,Math.max(1,+m[1]))-1:0;}
+  function start(d){
+    fit();
+    var n=(d&&typeof d.i==='number')?d.i:fromHash();
+    cur=Math.max(0,Math.min(N-1,n));render();
+    if(mq.matches&&cur>0)slides[cur].scrollIntoView({block:'start'});
+  }
+  try{if(window.claude&&window.claude.hot&&window.claude.hot.snapshot)window.claude.hot.snapshot(function(){return {i:cur};});}catch(e){}
+  var hot=window.claude&&window.claude.hot;
+  if(hot&&hot.ready)hot.ready(start);else start(hot&&hot.data?hot.data:{});
+})();
+</script>
+
+</body>
+</html>
